@@ -1,21 +1,16 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-11-29 05:11 UTC: 3 games, 0 props
+# NHL ([None]) Pinnacle no-vig, read 2026-11-29 07:49 UTC: 2 games, 0 props
 
-## Away Goals (13 Games) @ Home Goals (13 Games)  2026-11-28T21:06:00Z
-- moneyline home : -218 (fair -194)
-- moneyline away : 183 (fair 194)
-- total over 82.5: -104 (fair 104)
-- total under 82.5: -112 (fair -104)
 ## Minnesota Wild @ Chicago Blackhawks  2026-11-29T19:07:00Z
-- moneyline home : 211 (fair 220)
-- moneyline away : -240 (fair -220)
-- spread home 1.5: -128 (fair -119)
-- spread away -1.5: 112 (fair 119)
-- total over 6.0: -109 (fair -103)
-- total under 6.0: -103 (fair 103)
+- moneyline home : 227 (fair 236)
+- moneyline away : -259 (fair -236)
+- spread home 1.5: -123 (fair -114)
+- spread away -1.5: 107 (fair 114)
+- total over 6.0: -104 (fair 102)
+- total under 6.0: -108 (fair -102)
 ## Vancouver Canucks @ Boston Bruins  2026-11-29T22:07:00Z
-- moneyline home : -295 (fair -266)
-- moneyline away : 256 (fair 266)
-- spread home -1.5: -114 (fair -108)
-- spread away 1.5: 102 (fair 108)
-- total over 6.5: -104 (fair 103)
-- total under 6.5: -110 (fair -103)
+- moneyline home : -300 (fair -269)
+- moneyline away : 259 (fair 269)
+- spread home -1.5: -116 (fair -110)
+- spread away 1.5: 104 (fair 110)
+- total over 6.5: -107 (fair 100)
+- total under 6.5: -107 (fair 100)
