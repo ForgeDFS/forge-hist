@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-11-29 15:52 UTC: 7 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-11-29 18:54 UTC: 9 games, 0 props
 
 ## Jacksonville State @ Liberty  2026-12-04T23:00:00Z
 - moneyline home : -540 (fair -449)
@@ -14,6 +14,13 @@
 - spread away 3.5: -114 (fair -105)
 - total over 51.5: -108 (fair 100)
 - total under 51.5: -108 (fair 100)
+## Texas Tech @ Utah  2026-12-05T01:00:00Z
+- moneyline home : -136 (fair -129)
+- moneyline away : 123 (fair 129)
+- spread home -2.5: -113 (fair -105)
+- spread away 2.5: -103 (fair 105)
+- total over 61.5: -104 (fair 104)
+- total under 61.5: -112 (fair -104)
 ## San Diego State @ Boise State  2026-12-05T01:00:00Z
 - moneyline home : -700 (fair -557)
 - moneyline away : 537 (fair 557)
@@ -21,20 +28,27 @@
 - spread away 16.0: -105 (fair 103)
 - total over 58.0: -105 (fair 103)
 - total under 58.0: -111 (fair -103)
-## Texas Tech @ Utah  2026-12-05T01:00:00Z
-- moneyline home : -139 (fair -131)
-- moneyline away : 126 (fair 131)
-- spread home -2.5: -115 (fair -106)
-- spread away 2.5: -101 (fair 106)
-- total over 61.5: -104 (fair 104)
-- total under 61.5: -112 (fair -104)
+## UCLA @ Indiana  2026-12-05T01:00:00Z
+- moneyline home : -613 (fair -499)
+- moneyline away : 480 (fair 499)
+- spread home -14.0: -107 (fair 101)
+- spread away 14.0: -109 (fair -101)
+- total over 39.5: -107 (fair 101)
+- total under 39.5: -109 (fair -101)
+## North Texas @ UTSA  2026-12-05T01:00:00Z
+- moneyline home : -292 (fair -262)
+- moneyline away : 252 (fair 262)
+- spread home -7.0: -116 (fair -107)
+- spread away 7.0: -100 (fair 107)
+- total over 52.0: -107 (fair 101)
+- total under 52.0: -109 (fair -101)
 ## Toledo @ Buffalo  2026-12-05T17:00:00Z
 - moneyline home : 257 (fair 267)
 - moneyline away : -298 (fair -267)
 - spread home 7.5: -110 (fair -102)
 - spread away -7.5: -106 (fair 102)
-- total over 50.0: -105 (fair 103)
-- total under 50.0: -111 (fair -103)
+- total over 50.0: 100 (fair 108)
+- total under 50.0: -117 (fair -108)
 ## Wake Forest @ Miami Florida  2026-12-05T17:00:00Z
 - moneyline home : -157 (fair -147)
 - moneyline away : 141 (fair 147)
@@ -43,9 +57,9 @@
 - total over 58.5: -107 (fair 101)
 - total under 58.5: -109 (fair -101)
 ## Texas @ Georgia  2026-12-05T21:00:00Z
-- moneyline home : -344 (fair -304)
-- moneyline away : 292 (fair 304)
-- spread home -9.5: -108 (fair 100)
-- spread away 9.5: -108 (fair 100)
+- moneyline home : -339 (fair -300)
+- moneyline away : 288 (fair 300)
+- spread home -9.5: -105 (fair 103)
+- spread away 9.5: -111 (fair -103)
 - total over 44.5: -108 (fair 100)
 - total under 44.5: -108 (fair 100)
