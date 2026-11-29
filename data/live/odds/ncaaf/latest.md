@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-11-29 20:57 UTC: 9 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-11-29 21:50 UTC: 10 games, 0 props
 
 ## Jacksonville State @ Liberty  2026-12-04T23:00:00Z
 - moneyline home : -540 (fair -449)
@@ -21,13 +21,6 @@
 - spread away 16.0: -105 (fair 103)
 - total over 58.0: -105 (fair 103)
 - total under 58.0: -111 (fair -103)
-## Texas Tech @ Utah  2026-12-05T01:00:00Z
-- moneyline home : -136 (fair -129)
-- moneyline away : 123 (fair 129)
-- spread home -2.5: -113 (fair -105)
-- spread away 2.5: -103 (fair 105)
-- total over 61.5: -104 (fair 104)
-- total under 61.5: -112 (fair -104)
 ## North Texas @ UTSA  2026-12-05T01:00:00Z
 - moneyline home : -292 (fair -262)
 - moneyline away : 252 (fair 262)
@@ -42,6 +35,20 @@
 - spread away 14.0: -109 (fair -101)
 - total over 39.5: -107 (fair 101)
 - total under 39.5: -109 (fair -101)
+## Texas Tech @ Utah  2026-12-05T01:00:00Z
+- moneyline home : -136 (fair -129)
+- moneyline away : 123 (fair 129)
+- spread home -2.5: -113 (fair -105)
+- spread away 2.5: -103 (fair 105)
+- total over 61.5: -104 (fair 104)
+- total under 61.5: -112 (fair -104)
+## North Dakota State @ New Mexico  2026-12-05T02:00:00Z
+- moneyline home : -280 (fair -252)
+- moneyline away : 242 (fair 252)
+- spread home -7.0: -105 (fair 101)
+- spread away 7.0: -107 (fair -101)
+- total over 40.5: -109 (fair 101)
+- total under 40.5: -111 (fair -101)
 ## Toledo @ Buffalo  2026-12-05T17:00:00Z
 - moneyline home : 257 (fair 267)
 - moneyline away : -298 (fair -267)
