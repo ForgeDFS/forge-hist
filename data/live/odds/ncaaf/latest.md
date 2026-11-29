@@ -1,1 +1,51 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-11-29 13:31 UTC: 0 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-11-29 15:52 UTC: 7 games, 0 props
+
+## Jacksonville State @ Liberty  2026-12-04T23:00:00Z
+- moneyline home : -540 (fair -449)
+- moneyline away : 432 (fair 449)
+- spread home -13.5: -111 (fair -103)
+- spread away 13.5: -105 (fair 103)
+- total over 52.0: -107 (fair 101)
+- total under 52.0: -109 (fair -101)
+## Louisiana Tech @ Georgia Southern  2026-12-05T00:00:00Z
+- moneyline home : -166 (fair -155)
+- moneyline away : 149 (fair 155)
+- spread home -3.5: -103 (fair 105)
+- spread away 3.5: -114 (fair -105)
+- total over 51.5: -108 (fair 100)
+- total under 51.5: -108 (fair 100)
+## San Diego State @ Boise State  2026-12-05T01:00:00Z
+- moneyline home : -700 (fair -557)
+- moneyline away : 537 (fair 557)
+- spread home -16.0: -111 (fair -103)
+- spread away 16.0: -105 (fair 103)
+- total over 58.0: -105 (fair 103)
+- total under 58.0: -111 (fair -103)
+## Texas Tech @ Utah  2026-12-05T01:00:00Z
+- moneyline home : -139 (fair -131)
+- moneyline away : 126 (fair 131)
+- spread home -2.5: -115 (fair -106)
+- spread away 2.5: -101 (fair 106)
+- total over 61.5: -104 (fair 104)
+- total under 61.5: -112 (fair -104)
+## Toledo @ Buffalo  2026-12-05T17:00:00Z
+- moneyline home : 257 (fair 267)
+- moneyline away : -298 (fair -267)
+- spread home 7.5: -110 (fair -102)
+- spread away -7.5: -106 (fair 102)
+- total over 50.0: -105 (fair 103)
+- total under 50.0: -111 (fair -103)
+## Wake Forest @ Miami Florida  2026-12-05T17:00:00Z
+- moneyline home : -157 (fair -147)
+- moneyline away : 141 (fair 147)
+- spread home -3.0: -112 (fair -104)
+- spread away 3.0: -104 (fair 104)
+- total over 58.5: -107 (fair 101)
+- total under 58.5: -109 (fair -101)
+## Texas @ Georgia  2026-12-05T21:00:00Z
+- moneyline home : -344 (fair -304)
+- moneyline away : 292 (fair 304)
+- spread home -9.5: -108 (fair 100)
+- spread away 9.5: -108 (fair 100)
+- total over 44.5: -108 (fair 100)
+- total under 44.5: -108 (fair 100)
