@@ -1,4 +1,4 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-11-29 02:09 UTC: 4 games, 128 props
+# NHL ([None]) Pinnacle no-vig, read 2026-11-29 03:06 UTC: 4 games, 128 props
 
 ## Away Goals (13 Games) @ Home Goals (13 Games)  2026-11-28T21:06:00Z
 - moneyline home : -218 (fair -194)
@@ -6,12 +6,12 @@
 - total over 82.5: -104 (fair 104)
 - total under 82.5: -112 (fair -104)
 ## Edmonton Oilers @ Seattle Kraken  2026-11-29T03:07:00Z
-- moneyline home : 139 (fair 145)
-- moneyline away : -154 (fair -145)
-- spread home 1.5: -174 (fair -160)
-- spread away -1.5: 152 (fair 160)
+- moneyline home : 135 (fair 141)
+- moneyline away : -150 (fair -141)
+- spread home 1.5: -177 (fair -163)
+- spread away -1.5: 155 (fair 163)
 - total over 6.5: 102 (fair 108)
-- total under 6.5: -114 (fair -108)
+- total under 6.5: -115 (fair -108)
 ## Minnesota Wild @ Chicago Blackhawks  2026-11-29T19:07:00Z
 - moneyline home : 211 (fair 220)
 - moneyline away : -240 (fair -220)
