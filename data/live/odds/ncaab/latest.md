@@ -1,6 +1,8 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2026-11-30 08:37 UTC: 4 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2026-11-30 11:13 UTC: 6 games, 0 props
 
+## Florida A&M @ Kennesaw St  2026-12-01T00:00:00Z
 ## SE Missouri State @ Wichita State  2026-12-01T00:30:00Z
+## Washington State @ Murray State  2026-12-01T01:00:00Z
 ## Montana State @ South Dakota  2026-12-01T01:00:00Z
 ## Lindenwood @ Missouri State  2026-12-01T01:00:00Z
 - moneyline home : -322 (fair -277)
