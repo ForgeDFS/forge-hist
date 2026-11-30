@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-11-30 21:44 UTC: 10 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-11-30 23:38 UTC: 10 games, 0 props
 
 ## Jacksonville State @ Liberty  2026-12-04T23:00:00Z
 - moneyline home : -544 (fair -423)
@@ -8,12 +8,12 @@
 - total over 52.0: -102 (fair 107)
 - total under 52.0: -117 (fair -107)
 ## Louisiana Tech @ Georgia Southern  2026-12-05T00:00:00Z
-- moneyline home : -148 (fair -136)
-- moneyline away : 128 (fair 136)
-- spread home -3.0: -101 (fair 106)
-- spread away 3.0: -115 (fair -106)
-- total over 51.5: -109 (fair 100)
-- total under 51.5: -109 (fair 100)
+- moneyline home : -143 (fair -132)
+- moneyline away : 124 (fair 132)
+- spread home -2.5: -115 (fair -106)
+- spread away 2.5: -101 (fair 106)
+- total over 51.5: -110 (fair -101)
+- total under 51.5: -108 (fair 101)
 ## San Diego State @ Boise State  2026-12-05T01:00:00Z
 - moneyline home : -757 (fair -547)
 - moneyline away : 519 (fair 547)
@@ -43,12 +43,12 @@
 - total over 38.0: -107 (fair 102)
 - total under 38.0: -111 (fair -102)
 ## North Dakota State @ New Mexico  2026-12-05T02:00:00Z
-- moneyline home : -285 (fair -247)
-- moneyline away : 234 (fair 247)
-- spread home -7.0: -107 (fair 101)
-- spread away 7.0: -109 (fair -101)
-- total over 39.5: -120 (fair -110)
-- total under 39.5: 101 (fair 110)
+- moneyline home : -304 (fair -261)
+- moneyline away : 247 (fair 261)
+- spread home -7.0: -117 (fair -108)
+- spread away 7.0: 100 (fair 108)
+- total over 40.0: -113 (fair -103)
+- total under 40.0: -106 (fair 103)
 ## Wake Forest @ Miami Florida  2026-12-05T17:00:00Z
 - moneyline home : -168 (fair -153)
 - moneyline away : 144 (fair 153)
