@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-11-30 02:08 UTC: 10 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-11-30 03:31 UTC: 10 games, 0 props
 
 ## Jacksonville State @ Liberty  2026-12-04T23:00:00Z
 - moneyline home : -545 (fair -452)
@@ -21,6 +21,13 @@
 - spread away 7.0: 101 (fair 109)
 - total over 53.0: -107 (fair 101)
 - total under 53.0: -109 (fair -101)
+## Texas Tech @ Utah  2026-12-05T01:00:00Z
+- moneyline home : -136 (fair -129)
+- moneyline away : 123 (fair 129)
+- spread home -2.5: -113 (fair -105)
+- spread away 2.5: -103 (fair 105)
+- total over 61.5: -109 (fair -101)
+- total under 61.5: -107 (fair 101)
 ## UCLA @ Indiana  2026-12-05T01:00:00Z
 - moneyline home : -589 (fair -483)
 - moneyline away : 465 (fair 483)
@@ -35,13 +42,6 @@
 - spread away 16.0: -105 (fair 103)
 - total over 58.0: -105 (fair 103)
 - total under 58.0: -111 (fair -103)
-## Texas Tech @ Utah  2026-12-05T01:00:00Z
-- moneyline home : -136 (fair -129)
-- moneyline away : 123 (fair 129)
-- spread home -2.5: -113 (fair -105)
-- spread away 2.5: -103 (fair 105)
-- total over 61.5: -109 (fair -101)
-- total under 61.5: -107 (fair 101)
 ## North Dakota State @ New Mexico  2026-12-05T02:00:00Z
 - moneyline home : -284 (fair -255)
 - moneyline away : 245 (fair 255)
@@ -57,16 +57,16 @@
 - total over 50.0: 100 (fair 108)
 - total under 50.0: -117 (fair -108)
 ## Wake Forest @ Miami Florida  2026-12-05T17:00:00Z
-- moneyline home : -164 (fair -153)
-- moneyline away : 147 (fair 153)
-- spread home -3.5: -102 (fair 106)
-- spread away 3.5: -115 (fair -106)
+- moneyline home : -161 (fair -151)
+- moneyline away : 145 (fair 151)
+- spread home -3.5: -100 (fair 107)
+- spread away 3.5: -116 (fair -107)
 - total over 58.5: -106 (fair 102)
 - total under 58.5: -110 (fair -102)
 ## Texas @ Georgia  2026-12-05T21:00:00Z
-- moneyline home : -343 (fair -303)
-- moneyline away : 291 (fair 303)
-- spread home -9.5: -107 (fair 101)
-- spread away 9.5: -109 (fair -101)
+- moneyline home : -354 (fair -311)
+- moneyline away : 299 (fair 311)
+- spread home -9.5: -112 (fair -104)
+- spread away 9.5: -104 (fair 104)
 - total over 44.5: -108 (fair 100)
 - total under 44.5: -108 (fair 100)
