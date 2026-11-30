@@ -1,74 +1,34 @@
 {
- "read_utc": "2026-11-30 00:08",
+ "read_utc": "2026-11-30 02:08",
  "league": [
   null
  ],
  "games": [
   {
-   "away": "Incarnate Word",
-   "home": "Grand Canyon",
-   "start": "2026-11-30T01:00:00Z",
+   "away": "SE Missouri State",
+   "home": "Wichita State",
+   "start": "2026-12-01T00:30:00Z",
    "lines": [
     {
      "type": "spread",
      "side": "home",
-     "points": -30.5,
-     "american": -110,
-     "fair_prob": 0.5045,
-     "fair_american": -102
+     "points": -20.0,
+     "american": -117,
+     "fair_prob": 0.5188,
+     "fair_american": -108
     },
     {
      "type": "spread",
      "side": "away",
-     "points": 30.5,
-     "american": -106,
-     "fair_prob": 0.4955,
-     "fair_american": 102
+     "points": 20.0,
+     "american": 100,
+     "fair_prob": 0.4812,
+     "fair_american": 108
     },
     {
      "type": "total",
      "side": "over",
-     "points": 152.5,
-     "american": -109,
-     "fair_prob": 0.4978,
-     "fair_american": 101
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 152.5,
-     "american": -111,
-     "fair_prob": 0.5022,
-     "fair_american": -101
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Norfolk State",
-   "home": "Washington",
-   "start": "2026-11-30T00:30:00Z",
-   "lines": [
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -22.0,
-     "american": -103,
-     "fair_prob": 0.4889,
-     "fair_american": 105
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 22.0,
-     "american": -113,
-     "fair_prob": 0.5111,
-     "fair_american": -105
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 143.5,
+     "points": 150.5,
      "american": -112,
      "fair_prob": 0.5043,
      "fair_american": -102
@@ -76,10 +36,129 @@
     {
      "type": "total",
      "side": "under",
-     "points": 143.5,
+     "points": 150.5,
      "american": -108,
      "fair_prob": 0.4957,
      "fair_american": 102
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "Incarnate Word",
+   "home": "Grand Canyon",
+   "start": "2026-11-30T01:00:00Z",
+   "lines": [],
+   "props": []
+  },
+  {
+   "away": "Montana State",
+   "home": "South Dakota",
+   "start": "2026-12-01T01:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": 156,
+     "fair_prob": 0.3748,
+     "fair_american": 167
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": -187,
+     "fair_prob": 0.6252,
+     "fair_american": -167
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": 4.5,
+     "american": -109,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": -4.5,
+     "american": -109,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 146.5,
+     "american": -109,
+     "fair_prob": 0.4957,
+     "fair_american": 102
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 146.5,
+     "american": -113,
+     "fair_prob": 0.5043,
+     "fair_american": -102
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "Lindenwood",
+   "home": "Missouri State",
+   "start": "2026-12-01T01:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -334,
+     "fair_prob": 0.7411,
+     "fair_american": -286
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 272,
+     "fair_prob": 0.2589,
+     "fair_american": 286
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -7.5,
+     "american": -111,
+     "fair_prob": 0.5067,
+     "fair_american": -103
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 7.5,
+     "american": -105,
+     "fair_prob": 0.4933,
+     "fair_american": 103
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 141.0,
+     "american": -106,
+     "fair_prob": 0.4913,
+     "fair_american": 104
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 141.0,
+     "american": -114,
+     "fair_prob": 0.5087,
+     "fair_american": -104
     }
    ],
    "props": []
