@@ -1,17 +1,10 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-11-29 21:50 UTC: 7 games, 66 props
+# NHL ([None]) Pinnacle no-vig, read 2026-11-30 00:08 UTC: 7 games, 0 props
 
 ## Away Goals (2 Games) @ Home Goals (2 Games)  2026-11-29T19:06:00Z
 - moneyline home : -120 (fair -110)
 - moneyline away : 102 (fair 110)
 - total over 12.5: -111 (fair -103)
 - total under 12.5: -105 (fair 103)
-## Vancouver Canucks @ Boston Bruins  2026-11-29T22:07:00Z
-- moneyline home : -298 (fair -268)
-- moneyline away : 258 (fair 268)
-- spread home -1.5: -120 (fair -113)
-- spread away 1.5: 107 (fair 113)
-- total over 6.5: -101 (fair 105)
-- total under 6.5: -111 (fair -105)
 ## Ottawa Senators @ Nashville Predators  2026-11-30T18:07:00Z
 - moneyline home : 125 (fair 130)
 - moneyline away : -138 (fair -130)
@@ -20,19 +13,26 @@
 - total over 6.0: -105 (fair 101)
 - total under 6.0: -107 (fair -101)
 ## Columbus Blue Jackets @ Pittsburgh Penguins  2026-12-01T00:07:00Z
-- moneyline home : -121 (fair -115)
-- moneyline away : 110 (fair 115)
-- spread home -1.5: 201 (fair 212)
-- spread away 1.5: -239 (fair -212)
-- total over 6.5: -101 (fair 105)
-- total under 6.5: -111 (fair -105)
+- moneyline home : -120 (fair -113)
+- moneyline away : 108 (fair 113)
+- spread home -1.5: 202 (fair 213)
+- spread away 1.5: -241 (fair -213)
+- total over 6.5: 102 (fair 108)
+- total under 6.5: -114 (fair -108)
 ## Carolina Hurricanes @ New York Rangers  2026-12-01T00:07:00Z
-- moneyline home : 170 (fair 177)
-- moneyline away : -191 (fair -177)
-- spread home 1.5: -155 (fair -142)
-- spread away -1.5: 134 (fair 142)
+- moneyline home : 172 (fair 179)
+- moneyline away : -193 (fair -179)
+- spread home 1.5: -152 (fair -140)
+- spread away -1.5: 132 (fair 140)
 - total over 6.0: -113 (fair -106)
 - total under 6.0: 100 (fair 106)
+## Chicago Blackhawks @ Winnipeg Jets  2026-12-01T00:37:00Z
+- moneyline home : -260 (fair -236)
+- moneyline away : 227 (fair 236)
+- spread home -1.5: 103 (fair 109)
+- spread away 1.5: -115 (fair -109)
+- total over 6.0: -120 (fair -112)
+- total under 6.0: 105 (fair 112)
 ## Philadelphia Flyers @ Toronto Maple Leafs  2026-12-01T00:37:00Z
 - moneyline home : -128 (fair -121)
 - moneyline away : 116 (fair 121)
