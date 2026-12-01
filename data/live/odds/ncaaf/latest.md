@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-11-30 23:38 UTC: 10 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-01 01:40 UTC: 10 games, 0 props
 
 ## Jacksonville State @ Liberty  2026-12-04T23:00:00Z
 - moneyline home : -544 (fair -423)
@@ -14,13 +14,13 @@
 - spread away 2.5: -101 (fair 106)
 - total over 51.5: -110 (fair -101)
 - total under 51.5: -108 (fair 101)
-## San Diego State @ Boise State  2026-12-05T01:00:00Z
-- moneyline home : -757 (fair -547)
-- moneyline away : 519 (fair 547)
-- spread home -16.0: -116 (fair -107)
-- spread away 16.0: -100 (fair 107)
-- total over 58.0: -106 (fair 103)
-- total under 58.0: -112 (fair -103)
+## UCLA @ Indiana  2026-12-05T01:00:00Z
+- moneyline home : -646 (fair -484)
+- moneyline away : 459 (fair 484)
+- spread home -14.0: -107 (fair 101)
+- spread away 14.0: -109 (fair -101)
+- total over 38.0: -107 (fair 102)
+- total under 38.0: -111 (fair -102)
 ## Texas Tech @ Utah  2026-12-05T01:00:00Z
 - moneyline home : -139 (fair -129)
 - moneyline away : 121 (fair 129)
@@ -35,13 +35,13 @@
 - spread away 7.0: -102 (fair 105)
 - total over 53.0: -120 (fair -110)
 - total under 53.0: 101 (fair 110)
-## UCLA @ Indiana  2026-12-05T01:00:00Z
-- moneyline home : -646 (fair -484)
-- moneyline away : 459 (fair 484)
-- spread home -14.0: -107 (fair 101)
-- spread away 14.0: -109 (fair -101)
-- total over 38.0: -107 (fair 102)
-- total under 38.0: -111 (fair -102)
+## San Diego State @ Boise State  2026-12-05T01:00:00Z
+- moneyline home : -781 (fair -559)
+- moneyline away : 531 (fair 559)
+- spread home -17.0: -111 (fair -102)
+- spread away 17.0: -106 (fair 102)
+- total over 58.0: -106 (fair 103)
+- total under 58.0: -112 (fair -103)
 ## North Dakota State @ New Mexico  2026-12-05T02:00:00Z
 - moneyline home : -304 (fair -261)
 - moneyline away : 247 (fair 261)
