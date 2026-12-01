@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-01 18:56 UTC: 10 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-01 20:56 UTC: 10 games, 0 props
 
 ## Jacksonville State @ Liberty  2026-12-04T23:00:00Z
 - moneyline home : -540 (fair -421)
@@ -36,12 +36,12 @@
 - total over 61.5: -111 (fair -102)
 - total under 61.5: -107 (fair 102)
 ## UCLA @ Indiana  2026-12-05T01:00:00Z
-- moneyline home : -660 (fair -492)
-- moneyline away : 467 (fair 492)
+- moneyline home : -661 (fair -493)
+- moneyline away : 468 (fair 493)
 - spread home -14.0: -110 (fair -102)
 - spread away 14.0: -106 (fair 102)
-- total over 38.0: -108 (fair 101)
-- total under 38.0: -110 (fair -101)
+- total over 38.0: -113 (fair -103)
+- total under 38.0: -106 (fair 103)
 ## North Dakota State @ New Mexico  2026-12-05T02:00:00Z
 - moneyline home : -299 (fair -258)
 - moneyline away : 244 (fair 258)
