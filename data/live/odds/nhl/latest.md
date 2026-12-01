@@ -1,19 +1,5 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-01 03:40 UTC: 9 games, 0 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-01 06:02 UTC: 9 games, 498 props
 
-## Florida Panthers @ New York Islanders  2026-12-02T00:07:00Z
-- moneyline home : 118 (fair 123)
-- moneyline away : -130 (fair -123)
-- spread home 1.5: -226 (fair -205)
-- spread away -1.5: 195 (fair 205)
-- total over 5.5: -119 (fair -111)
-- total under 5.5: 104 (fair 111)
-## Calgary Flames @ Detroit Red Wings  2026-12-02T00:07:00Z
-- moneyline home : -144 (fair -136)
-- moneyline away : 130 (fair 136)
-- spread home -1.5: 177 (fair 186)
-- spread away 1.5: -204 (fair -186)
-- total over 5.5: -115 (fair -107)
-- total under 5.5: 100 (fair 107)
 ## Vancouver Canucks @ Washington Capitals  2026-12-02T00:07:00Z
 - moneyline home : -321 (fair -287)
 - moneyline away : 276 (fair 287)
@@ -21,6 +7,20 @@
 - spread away 1.5: 113 (fair 119)
 - total over 6.5: -122 (fair -114)
 - total under 6.5: 107 (fair 114)
+## Florida Panthers @ New York Islanders  2026-12-02T00:07:00Z
+- moneyline home : 119 (fair 125)
+- moneyline away : -132 (fair -125)
+- spread home 1.5: -224 (fair -203)
+- spread away -1.5: 194 (fair 203)
+- total over 5.5: -118 (fair -110)
+- total under 5.5: 103 (fair 110)
+## Calgary Flames @ Detroit Red Wings  2026-12-02T00:07:00Z
+- moneyline home : -144 (fair -136)
+- moneyline away : 130 (fair 136)
+- spread home -1.5: 177 (fair 186)
+- spread away 1.5: -204 (fair -186)
+- total over 5.5: -115 (fair -107)
+- total under 5.5: 100 (fair 107)
 ## San Jose Sharks @ New Jersey Devils  2026-12-02T00:37:00Z
 - moneyline home : -259 (fair -236)
 - moneyline away : 227 (fair 236)
@@ -38,10 +38,10 @@
 ## Colorado Avalanche @ Boston Bruins  2026-12-02T01:07:00Z
 - moneyline home : 111 (fair 116)
 - moneyline away : -122 (fair -116)
-- spread home 1.5: -226 (fair -205)
+- spread home 1.5: -227 (fair -205)
 - spread away -1.5: 196 (fair 205)
-- total over 6.0: -120 (fair -112)
-- total under 6.0: 105 (fair 112)
+- total over 6.0: -118 (fair -110)
+- total under 6.0: 103 (fair 110)
 ## Dallas Stars @ Seattle Kraken  2026-12-02T02:47:00Z
 - moneyline home : 151 (fair 158)
 - moneyline away : -169 (fair -158)
