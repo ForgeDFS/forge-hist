@@ -1,4 +1,4 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2026-12-03 06:57 UTC: 15 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2026-12-03 07:40 UTC: 15 games, 0 props
 
 ## Western Illinois @ Indiana  2026-12-03T23:00:00Z
 - spread home -37.0: -112 (fair -104)
@@ -13,33 +13,12 @@
 - total over 148.0: -114 (fair -104)
 - total under 148.0: -106 (fair 104)
 ## Northern Illinois @ Wisc Green Bay  2026-12-04T00:30:00Z
-- moneyline home : -126 (fair -116)
-- moneyline away : 108 (fair 116)
-- spread home -2.0: -104 (fair 104)
-- spread away 2.0: -113 (fair -104)
+- moneyline home : -123 (fair -113)
+- moneyline away : 105 (fair 113)
+- spread home -2.0: -101 (fair 106)
+- spread away 2.0: -115 (fair -106)
 - total over 141.0: -115 (fair -104)
 - total under 141.0: -105 (fair 104)
-## UC Davis @ North Dakota State  2026-12-04T01:00:00Z
-- moneyline home : -186 (fair -168)
-- moneyline away : 158 (fair 168)
-- spread home -4.0: -113 (fair -105)
-- spread away 4.0: -103 (fair 105)
-- total over 141.5: -110 (fair 100)
-- total under 141.5: -110 (fair 100)
-## Washington State @ Southern Illinois  2026-12-04T01:00:00Z
-- moneyline home : -104 (fair 104)
-- moneyline away : -113 (fair -104)
-- spread home 1.0: -109 (fair -101)
-- spread away -1.0: -107 (fair 101)
-- total over 150.5: -110 (fair 100)
-- total under 150.5: -110 (fair 100)
-## Montana @ Northern Arizona  2026-12-04T01:00:00Z
-- moneyline home : -134 (fair -123)
-- moneyline away : 115 (fair 123)
-- spread home -2.0: -111 (fair -103)
-- spread away 2.0: -105 (fair 103)
-- total over 138.5: -110 (fair 100)
-- total under 138.5: -110 (fair 100)
 ## Missouri State @ Arkansas State  2026-12-04T01:00:00Z
 - moneyline home : -551 (fair -440)
 - moneyline away : 420 (fair 440)
@@ -47,13 +26,34 @@
 - spread away 10.0: 101 (fair 109)
 - total over 159.5: -111 (fair -101)
 - total under 159.5: -109 (fair 101)
+## Washington State @ Southern Illinois  2026-12-04T01:00:00Z
+- moneyline home : -101 (fair 107)
+- moneyline away : -116 (fair -107)
+- spread home 1.0: -106 (fair 102)
+- spread away -1.0: -110 (fair -102)
+- total over 150.5: -110 (fair 100)
+- total under 150.5: -110 (fair 100)
 ## Wright State @ Wisc Milwaukee  2026-12-04T01:00:00Z
-- moneyline home : 160 (fair 170)
-- moneyline away : -189 (fair -170)
-- spread home 4.0: -106 (fair 102)
-- spread away -4.0: -110 (fair -102)
+- moneyline home : 163 (fair 173)
+- moneyline away : -192 (fair -173)
+- spread home 4.0: -104 (fair 104)
+- spread away -4.0: -113 (fair -104)
 - total over 148.0: -113 (fair -103)
 - total under 148.0: -107 (fair 103)
+## UC Davis @ North Dakota State  2026-12-04T01:00:00Z
+- moneyline home : -186 (fair -168)
+- moneyline away : 158 (fair 168)
+- spread home -4.0: -113 (fair -105)
+- spread away 4.0: -103 (fair 105)
+- total over 141.5: -110 (fair 100)
+- total under 141.5: -110 (fair 100)
+## Montana @ Northern Arizona  2026-12-04T01:00:00Z
+- moneyline home : -134 (fair -123)
+- moneyline away : 115 (fair 123)
+- spread home -2.0: -111 (fair -103)
+- spread away 2.0: -105 (fair 103)
+- total over 138.5: -110 (fair 100)
+- total under 138.5: -110 (fair 100)
 ## Idaho State @ Southern Utah  2026-12-04T01:30:00Z
 - moneyline home : -142 (fair -130)
 - moneyline away : 122 (fair 130)

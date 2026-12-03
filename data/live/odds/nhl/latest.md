@@ -1,4 +1,4 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-03 06:57 UTC: 12 games, 608 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-03 07:40 UTC: 12 games, 608 props
 
 ## New Jersey Devils @ Ottawa Senators  2026-12-04T00:00:00Z
 - moneyline home : -131 (fair -124)
@@ -8,19 +8,19 @@
 - total over 6.0: -106 (fair 101)
 - total under 6.0: -108 (fair -101)
 ## San Jose Sharks @ New York Rangers  2026-12-04T00:00:00Z
-- moneyline home : -167 (fair -156)
-- moneyline away : 150 (fair 156)
-- spread home -1.5: 150 (fair 158)
-- spread away 1.5: -171 (fair -158)
+- moneyline home : -172 (fair -161)
+- moneyline away : 154 (fair 161)
+- spread home -1.5: 148 (fair 156)
+- spread away 1.5: -169 (fair -156)
 - total over 6.0: -114 (fair -107)
 - total under 6.0: -100 (fair 107)
 ## Florida Panthers @ Toronto Maple Leafs  2026-12-04T00:00:00Z
-- moneyline home : 138 (fair 144)
-- moneyline away : -153 (fair -144)
-- spread home 1.5: -185 (fair -170)
-- spread away -1.5: 162 (fair 170)
+- moneyline home : 135 (fair 141)
+- moneyline away : -150 (fair -141)
+- spread home 1.5: -187 (fair -172)
+- spread away -1.5: 164 (fair 172)
 - total over 6.5: 101 (fair 108)
-- total under 6.5: -115 (fair -108)
+- total under 6.5: -116 (fair -108)
 ## Columbus Blue Jackets @ Carolina Hurricanes  2026-12-04T00:00:00Z
 - moneyline home : -308 (fair -276)
 - moneyline away : 266 (fair 276)
