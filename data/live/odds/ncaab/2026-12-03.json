@@ -1,437 +1,61 @@
 {
- "read_utc": "2026-12-03 15:10",
+ "read_utc": "2026-12-03 17:33",
  "league": [
   null
  ],
  "games": [
   {
-   "away": "Sacramento State",
-   "home": "CS Fullerton",
+   "away": "Utah Valley",
+   "home": "Long Beach State",
    "start": "2026-12-04T03:00:00Z",
    "lines": [
     {
      "type": "moneyline",
      "side": "home",
      "points": null,
-     "american": -295,
-     "fair_prob": 0.7192,
-     "fair_american": -256
+     "american": 234,
+     "fair_prob": 0.2882,
+     "fair_american": 247
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
-     "american": 243,
-     "fair_prob": 0.2808,
-     "fair_american": 256
+     "american": -284,
+     "fair_prob": 0.7118,
+     "fair_american": -247
     },
     {
      "type": "spread",
      "side": "home",
-     "points": -7.0,
-     "american": -106,
-     "fair_prob": 0.4955,
-     "fair_american": 102
-    },
-    {
-     "type": "spread",
-     "side": "away",
      "points": 7.0,
-     "american": -110,
-     "fair_prob": 0.5045,
-     "fair_american": -102
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 167.5,
-     "american": -103,
-     "fair_prob": 0.4838,
-     "fair_american": 107
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 167.5,
-     "american": -118,
-     "fair_prob": 0.5162,
-     "fair_american": -107
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "James Madison",
-   "home": "Elon",
-   "start": "2026-12-04T00:00:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": 129,
-     "fair_prob": 0.4206,
-     "fair_american": 138
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": -151,
-     "fair_prob": 0.5794,
-     "fair_american": -138
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": 2.5,
-     "american": -101,
-     "fair_prob": 0.4844,
-     "fair_american": 106
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": -2.5,
-     "american": -115,
-     "fair_prob": 0.5156,
-     "fair_american": -106
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 148.0,
-     "american": -106,
-     "fair_prob": 0.4913,
-     "fair_american": 104
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 148.0,
-     "american": -114,
-     "fair_prob": 0.5087,
-     "fair_american": -104
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Northern Illinois",
-   "home": "Wisc Green Bay",
-   "start": "2026-12-04T00:30:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -122,
-     "fair_prob": 0.5298,
-     "fair_american": -113
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": 105,
-     "fair_prob": 0.4702,
-     "fair_american": 113
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -2.0,
-     "american": -101,
-     "fair_prob": 0.4834,
-     "fair_american": 107
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 2.0,
-     "american": -116,
-     "fair_prob": 0.5166,
-     "fair_american": -107
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 141.5,
-     "american": -116,
-     "fair_prob": 0.513,
-     "fair_american": -105
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 141.5,
-     "american": -104,
-     "fair_prob": 0.487,
-     "fair_american": 105
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Idaho",
-   "home": "Northern Colorado",
-   "start": "2026-12-04T01:00:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -105,
-     "fair_prob": 0.4933,
-     "fair_american": 103
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": -111,
-     "fair_prob": 0.5067,
-     "fair_american": -103
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -1.0,
-     "american": -100,
-     "fair_prob": 0.4812,
-     "fair_american": 108
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 1.0,
      "american": -117,
      "fair_prob": 0.5188,
      "fair_american": -108
     },
     {
+     "type": "spread",
+     "side": "away",
+     "points": -7.0,
+     "american": 100,
+     "fair_prob": 0.4812,
+     "fair_american": 108
+    },
+    {
      "type": "total",
      "side": "over",
-     "points": 149.5,
-     "american": -110,
-     "fair_prob": 0.5,
-     "fair_american": 100
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 149.5,
-     "american": -110,
-     "fair_prob": 0.5,
-     "fair_american": 100
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "UC Davis",
-   "home": "North Dakota State",
-   "start": "2026-12-04T01:00:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -196,
-     "fair_prob": 0.637,
-     "fair_american": -175
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": 165,
-     "fair_prob": 0.363,
-     "fair_american": 175
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -4.5,
+     "points": 143.0,
      "american": -109,
-     "fair_prob": 0.5022,
-     "fair_american": -101
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 4.5,
-     "american": -107,
      "fair_prob": 0.4978,
      "fair_american": 101
     },
     {
      "type": "total",
-     "side": "over",
-     "points": 141.5,
+     "side": "under",
+     "points": 143.0,
      "american": -111,
      "fair_prob": 0.5022,
      "fair_american": -101
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 141.5,
-     "american": -109,
-     "fair_prob": 0.4978,
-     "fair_american": 101
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Binghamton",
-   "home": "Le Moyne",
-   "start": "2026-12-04T00:00:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -126,
-     "fair_prob": 0.537,
-     "fair_american": -116
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": 108,
-     "fair_prob": 0.463,
-     "fair_american": 116
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -1.5,
-     "american": -114,
-     "fair_prob": 0.511,
-     "fair_american": -104
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 1.5,
-     "american": -104,
-     "fair_prob": 0.489,
-     "fair_american": 104
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 145.5,
-     "american": -115,
-     "fair_prob": 0.5097,
-     "fair_american": -104
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 145.5,
-     "american": -106,
-     "fair_prob": 0.4903,
-     "fair_american": 104
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "California Baptist",
-   "home": "UC San Diego",
-   "start": "2026-12-04T03:30:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -881,
-     "fair_prob": 0.8648,
-     "fair_american": -639
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": 612,
-     "fair_prob": 0.1352,
-     "fair_american": 639
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -12.5,
-     "american": -106,
-     "fair_prob": 0.4955,
-     "fair_american": 102
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 12.5,
-     "american": -110,
-     "fair_prob": 0.5045,
-     "fair_american": -102
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 147.5,
-     "american": -118,
-     "fair_prob": 0.5162,
-     "fair_american": -107
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 147.5,
-     "american": -103,
-     "fair_prob": 0.4838,
-     "fair_american": 107
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Coppin State",
-   "home": "VCU",
-   "start": "2026-12-04T00:00:00Z",
-   "lines": [
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -31.0,
-     "american": -102,
-     "fair_prob": 0.4846,
-     "fair_american": 106
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 31.0,
-     "american": -116,
-     "fair_prob": 0.5154,
-     "fair_american": -106
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 138.5,
-     "american": -103,
-     "fair_prob": 0.4848,
-     "fair_american": 106
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 138.5,
-     "american": -117,
-     "fair_prob": 0.5152,
-     "fair_american": -106
     }
    ],
    "props": []
@@ -493,102 +117,46 @@
    "props": []
   },
   {
-   "away": "UT Rio Grande Valley",
-   "home": "Nicholls State",
-   "start": "2026-12-04T01:00:00Z",
+   "away": "Princeton",
+   "home": "Vermont",
+   "start": "2026-12-03T23:00:00Z",
    "lines": [
     {
      "type": "moneyline",
      "side": "home",
      "points": null,
-     "american": 120,
-     "fair_prob": 0.4358,
-     "fair_american": 129
+     "american": 113,
+     "fair_prob": 0.4521,
+     "fair_american": 121
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
-     "american": -143,
-     "fair_prob": 0.5642,
-     "fair_american": -129
+     "american": -132,
+     "fair_prob": 0.5479,
+     "fair_american": -121
     },
     {
      "type": "spread",
      "side": "home",
-     "points": 2.5,
-     "american": -112,
-     "fair_prob": 0.5066,
-     "fair_american": -103
+     "points": 2.0,
+     "american": -107,
+     "fair_prob": 0.4978,
+     "fair_american": 101
     },
     {
      "type": "spread",
      "side": "away",
-     "points": -2.5,
-     "american": -106,
-     "fair_prob": 0.4934,
-     "fair_american": 103
+     "points": -2.0,
+     "american": -109,
+     "fair_prob": 0.5022,
+     "fair_american": -101
     },
     {
      "type": "total",
      "side": "over",
-     "points": 141.0,
-     "american": -114,
-     "fair_prob": 0.5064,
-     "fair_american": -103
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 141.0,
-     "american": -108,
-     "fair_prob": 0.4936,
-     "fair_american": 103
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Weber State",
-   "home": "Utah Tech",
-   "start": "2026-12-04T02:00:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -225,
-     "fair_prob": 0.6668,
-     "fair_american": -200
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": 189,
-     "fair_prob": 0.3332,
-     "fair_american": 200
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -5.0,
-     "american": -115,
-     "fair_prob": 0.5156,
-     "fair_american": -106
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 5.0,
-     "american": -101,
-     "fair_prob": 0.4844,
-     "fair_american": 106
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 158.5,
+     "points": 138.0,
      "american": -108,
      "fair_prob": 0.4957,
      "fair_american": 102
@@ -596,7 +164,7 @@
     {
      "type": "total",
      "side": "under",
-     "points": 158.5,
+     "points": 138.0,
      "american": -112,
      "fair_prob": 0.5043,
      "fair_american": -102
@@ -605,14 +173,30 @@
    "props": []
   },
   {
-   "away": "Western Illinois",
-   "home": "Indiana",
-   "start": "2026-12-03T23:00:00Z",
+   "away": "Eastern Washington",
+   "home": "Portland State",
+   "start": "2026-12-04T03:00:00Z",
    "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -217,
+     "fair_prob": 0.6588,
+     "fair_american": -193
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 182,
+     "fair_prob": 0.3412,
+     "fair_american": 193
+    },
     {
      "type": "spread",
      "side": "home",
-     "points": -37.0,
+     "points": -5.0,
      "american": -106,
      "fair_prob": 0.4955,
      "fair_american": 102
@@ -620,7 +204,7 @@
     {
      "type": "spread",
      "side": "away",
-     "points": 37.0,
+     "points": 5.0,
      "american": -110,
      "fair_prob": 0.5045,
      "fair_american": -102
@@ -628,74 +212,338 @@
     {
      "type": "total",
      "side": "over",
-     "points": 143.5,
-     "american": -104,
-     "fair_prob": 0.487,
-     "fair_american": 105
+     "points": 154.5,
+     "american": -105,
+     "fair_prob": 0.4892,
+     "fair_american": 104
     },
     {
      "type": "total",
      "side": "under",
-     "points": 143.5,
-     "american": -116,
-     "fair_prob": 0.513,
-     "fair_american": -105
+     "points": 154.5,
+     "american": -115,
+     "fair_prob": 0.5108,
+     "fair_american": -104
     }
    ],
    "props": []
   },
   {
-   "away": "Utah Valley",
-   "home": "Long Beach State",
-   "start": "2026-12-04T03:00:00Z",
+   "away": "Coppin State",
+   "home": "VCU",
+   "start": "2026-12-04T00:00:00Z",
+   "lines": [
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -30.5,
+     "american": -110,
+     "fair_prob": 0.5045,
+     "fair_american": -102
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 30.5,
+     "american": -106,
+     "fair_prob": 0.4955,
+     "fair_american": 102
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 138.5,
+     "american": -102,
+     "fair_prob": 0.4817,
+     "fair_american": 108
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 138.5,
+     "american": -119,
+     "fair_prob": 0.5183,
+     "fair_american": -108
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "UC Davis",
+   "home": "North Dakota State",
+   "start": "2026-12-04T01:00:00Z",
    "lines": [
     {
      "type": "moneyline",
      "side": "home",
      "points": null,
-     "american": 238,
-     "fair_prob": 0.2848,
-     "fair_american": 251
+     "american": -203,
+     "fair_prob": 0.6457,
+     "fair_american": -182
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
-     "american": -289,
-     "fair_prob": 0.7152,
-     "fair_american": -251
+     "american": 172,
+     "fair_prob": 0.3543,
+     "fair_american": 182
     },
     {
      "type": "spread",
      "side": "home",
-     "points": 7.0,
-     "american": -115,
-     "fair_prob": 0.5144,
-     "fair_american": -106
+     "points": -4.5,
+     "american": -114,
+     "fair_prob": 0.5134,
+     "fair_american": -105
     },
     {
      "type": "spread",
      "side": "away",
-     "points": -7.0,
+     "points": 4.5,
+     "american": -102,
+     "fair_prob": 0.4866,
+     "fair_american": 105
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 141.5,
+     "american": -111,
+     "fair_prob": 0.5022,
+     "fair_american": -101
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 141.5,
+     "american": -109,
+     "fair_prob": 0.4978,
+     "fair_american": 101
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "Idaho",
+   "home": "Northern Colorado",
+   "start": "2026-12-04T01:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -107,
+     "fair_prob": 0.4978,
+     "fair_american": 101
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": -109,
+     "fair_prob": 0.5022,
+     "fair_american": -101
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -1.0,
      "american": -102,
      "fair_prob": 0.4856,
      "fair_american": 106
     },
     {
+     "type": "spread",
+     "side": "away",
+     "points": 1.0,
+     "american": -115,
+     "fair_prob": 0.5144,
+     "fair_american": -106
+    },
+    {
      "type": "total",
      "side": "over",
-     "points": 143.0,
+     "points": 149.5,
+     "american": -106,
+     "fair_prob": 0.4913,
+     "fair_american": 104
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 149.5,
+     "american": -114,
+     "fair_prob": 0.5087,
+     "fair_american": -104
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "James Madison",
+   "home": "Elon",
+   "start": "2026-12-04T00:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": 130,
+     "fair_prob": 0.4189,
+     "fair_american": 139
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": -152,
+     "fair_prob": 0.5811,
+     "fair_american": -139
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": 2.5,
+     "american": -101,
+     "fair_prob": 0.4834,
+     "fair_american": 107
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": -2.5,
+     "american": -116,
+     "fair_prob": 0.5166,
+     "fair_american": -107
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 148.0,
+     "american": -106,
+     "fair_prob": 0.4913,
+     "fair_american": 104
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 148.0,
+     "american": -114,
+     "fair_prob": 0.5087,
+     "fair_american": -104
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "Missouri State",
+   "home": "Arkansas State",
+   "start": "2026-12-04T01:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -559,
+     "fair_prob": 0.8169,
+     "fair_american": -446
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 426,
+     "fair_prob": 0.1831,
+     "fair_american": 446
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -10.0,
+     "american": -118,
+     "fair_prob": 0.5211,
+     "fair_american": -109
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 10.0,
+     "american": 101,
+     "fair_prob": 0.4789,
+     "fair_american": 109
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 159.5,
+     "american": -108,
+     "fair_prob": 0.4957,
+     "fair_american": 102
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 159.5,
+     "american": -112,
+     "fair_prob": 0.5043,
+     "fair_american": -102
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "UT Rio Grande Valley",
+   "home": "Nicholls State",
+   "start": "2026-12-04T01:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": 124,
+     "fair_prob": 0.43,
+     "fair_american": 133
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": -145,
+     "fair_prob": 0.57,
+     "fair_american": -133
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": 2.5,
      "american": -109,
+     "fair_prob": 0.5022,
+     "fair_american": -101
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": -2.5,
+     "american": -107,
      "fair_prob": 0.4978,
      "fair_american": 101
     },
     {
      "type": "total",
-     "side": "under",
-     "points": 143.0,
+     "side": "over",
+     "points": 141.0,
      "american": -111,
      "fair_prob": 0.5022,
      "fair_american": -101
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 141.0,
+     "american": -109,
+     "fair_prob": 0.4978,
+     "fair_american": 101
     }
    ],
    "props": []
@@ -709,49 +557,105 @@
      "type": "moneyline",
      "side": "home",
      "points": null,
-     "american": -585,
-     "fair_prob": 0.8223,
-     "fair_american": -463
+     "american": -574,
+     "fair_prob": 0.82,
+     "fair_american": -456
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
-     "american": 442,
-     "fair_prob": 0.1777,
-     "fair_american": 463
+     "american": 435,
+     "fair_prob": 0.18,
+     "fair_american": 456
     },
     {
      "type": "spread",
      "side": "home",
      "points": -10.0,
-     "american": -107,
-     "fair_prob": 0.4978,
-     "fair_american": 101
+     "american": -105,
+     "fair_prob": 0.4933,
+     "fair_american": 103
     },
     {
      "type": "spread",
      "side": "away",
      "points": 10.0,
-     "american": -109,
-     "fair_prob": 0.5022,
-     "fair_american": -101
+     "american": -111,
+     "fair_prob": 0.5067,
+     "fair_american": -103
     },
     {
      "type": "total",
      "side": "over",
      "points": 142.5,
-     "american": -110,
-     "fair_prob": 0.5,
-     "fair_american": 100
+     "american": -105,
+     "fair_prob": 0.4882,
+     "fair_american": 105
     },
     {
      "type": "total",
      "side": "under",
      "points": 142.5,
-     "american": -110,
-     "fair_prob": 0.5,
-     "fair_american": 100
+     "american": -116,
+     "fair_prob": 0.5118,
+     "fair_american": -105
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "Cal Poly SLO",
+   "home": "Cal State Northridge",
+   "start": "2026-12-04T03:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -202,
+     "fair_prob": 0.6436,
+     "fair_american": -181
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 170,
+     "fair_prob": 0.3564,
+     "fair_american": 181
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -4.5,
+     "american": -111,
+     "fair_prob": 0.5067,
+     "fair_american": -103
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 4.5,
+     "american": -105,
+     "fair_prob": 0.4933,
+     "fair_american": 103
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 173.0,
+     "american": -115,
+     "fair_prob": 0.5108,
+     "fair_american": -104
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 173.0,
+     "american": -105,
+     "fair_prob": 0.4892,
+     "fair_american": 104
     }
    ],
    "props": []
@@ -813,6 +717,230 @@
    "props": []
   },
   {
+   "away": "Montana",
+   "home": "Northern Arizona",
+   "start": "2026-12-04T01:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -117,
+     "fair_prob": 0.5188,
+     "fair_american": -108
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": -100,
+     "fair_prob": 0.4812,
+     "fair_american": 108
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -1.0,
+     "american": -111,
+     "fair_prob": 0.5067,
+     "fair_american": -103
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 1.0,
+     "american": -105,
+     "fair_prob": 0.4933,
+     "fair_american": 103
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 137.0,
+     "american": -115,
+     "fair_prob": 0.5097,
+     "fair_american": -104
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 137.0,
+     "american": -106,
+     "fair_prob": 0.4903,
+     "fair_american": 104
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "Grambling",
+   "home": "Howard",
+   "start": "2026-12-04T01:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -473,
+     "fair_prob": 0.7947,
+     "fair_american": -387
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 369,
+     "fair_prob": 0.2053,
+     "fair_american": 387
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -9.5,
+     "american": -103,
+     "fair_prob": 0.4889,
+     "fair_american": 105
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 9.5,
+     "american": -113,
+     "fair_prob": 0.5111,
+     "fair_american": -105
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 144.5,
+     "american": -110,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 144.5,
+     "american": -110,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "Sacramento State",
+   "home": "CS Fullerton",
+   "start": "2026-12-04T03:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -299,
+     "fair_prob": 0.7217,
+     "fair_american": -259
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 246,
+     "fair_prob": 0.2783,
+     "fair_american": 259
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -7.0,
+     "american": -108,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 7.0,
+     "american": -108,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 167.5,
+     "american": -101,
+     "fair_prob": 0.4795,
+     "fair_american": 109
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 167.5,
+     "american": -120,
+     "fair_prob": 0.5205,
+     "fair_american": -109
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "Wright State",
+   "home": "Wisc Milwaukee",
+   "start": "2026-12-04T01:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": 150,
+     "fair_prob": 0.385,
+     "fair_american": 160
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": -177,
+     "fair_prob": 0.615,
+     "fair_american": -160
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": 4.0,
+     "american": -113,
+     "fair_prob": 0.5111,
+     "fair_american": -105
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": -4.0,
+     "american": -103,
+     "fair_prob": 0.4889,
+     "fair_american": 105
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 148.0,
+     "american": -110,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 148.0,
+     "american": -110,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    }
+   ],
+   "props": []
+  },
+  {
    "away": "Idaho State",
    "home": "Southern Utah",
    "start": "2026-12-04T01:30:00Z",
@@ -821,33 +949,33 @@
      "type": "moneyline",
      "side": "home",
      "points": null,
-     "american": -148,
-     "fair_prob": 0.5742,
-     "fair_american": -135
+     "american": -146,
+     "fair_prob": 0.5718,
+     "fair_american": -134
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
-     "american": 126,
-     "fair_prob": 0.4258,
-     "fair_american": 135
+     "american": 125,
+     "fair_prob": 0.4282,
+     "fair_american": 134
     },
     {
      "type": "spread",
      "side": "home",
      "points": -3.0,
-     "american": -104,
-     "fair_prob": 0.4911,
-     "fair_american": 104
+     "american": -103,
+     "fair_prob": 0.4889,
+     "fair_american": 105
     },
     {
      "type": "spread",
      "side": "away",
      "points": 3.0,
-     "american": -112,
-     "fair_prob": 0.5089,
-     "fair_american": -104
+     "american": -113,
+     "fair_prob": 0.5111,
+     "fair_american": -105
     },
     {
      "type": "total",
@@ -869,57 +997,265 @@
    "props": []
   },
   {
-   "away": "Grambling",
-   "home": "Howard",
-   "start": "2026-12-04T01:00:00Z",
+   "away": "Northern Illinois",
+   "home": "Wisc Green Bay",
+   "start": "2026-12-04T00:30:00Z",
    "lines": [
     {
      "type": "moneyline",
      "side": "home",
      "points": null,
-     "american": -493,
-     "fair_prob": 0.8006,
-     "fair_american": -402
+     "american": -121,
+     "fair_prob": 0.5276,
+     "fair_american": -112
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
-     "american": 383,
-     "fair_prob": 0.1994,
-     "fair_american": 402
+     "american": 104,
+     "fair_prob": 0.4724,
+     "fair_american": 112
     },
     {
      "type": "spread",
      "side": "home",
-     "points": -9.5,
-     "american": -109,
-     "fair_prob": 0.5022,
-     "fair_american": -101
+     "points": -2.0,
+     "american": -100,
+     "fair_prob": 0.4812,
+     "fair_american": 108
     },
     {
      "type": "spread",
      "side": "away",
-     "points": 9.5,
-     "american": -107,
-     "fair_prob": 0.4978,
-     "fair_american": 101
+     "points": 2.0,
+     "american": -117,
+     "fair_prob": 0.5188,
+     "fair_american": -108
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 141.5,
+     "american": -116,
+     "fair_prob": 0.513,
+     "fair_american": -105
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 141.5,
+     "american": -104,
+     "fair_prob": 0.487,
+     "fair_american": 105
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "Binghamton",
+   "home": "Le Moyne",
+   "start": "2026-12-04T00:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -140,
+     "fair_prob": 0.562,
+     "fair_american": -128
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 120,
+     "fair_prob": 0.438,
+     "fair_american": 128
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -2.0,
+     "american": -116,
+     "fair_prob": 0.5166,
+     "fair_american": -107
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 2.0,
+     "american": -101,
+     "fair_prob": 0.4834,
+     "fair_american": 107
     },
     {
      "type": "total",
      "side": "over",
      "points": 145.5,
-     "american": -111,
-     "fair_prob": 0.5022,
-     "fair_american": -101
+     "american": -121,
+     "fair_prob": 0.5227,
+     "fair_american": -110
     },
     {
      "type": "total",
      "side": "under",
      "points": 145.5,
+     "american": -100,
+     "fair_prob": 0.4773,
+     "fair_american": 110
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "California Baptist",
+   "home": "UC San Diego",
+   "start": "2026-12-04T03:30:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -901,
+     "fair_prob": 0.8668,
+     "fair_american": -651
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 623,
+     "fair_prob": 0.1332,
+     "fair_american": 651
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -12.5,
+     "american": -106,
+     "fair_prob": 0.4955,
+     "fair_american": 102
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 12.5,
+     "american": -110,
+     "fair_prob": 0.5045,
+     "fair_american": -102
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 147.5,
+     "american": -116,
+     "fair_prob": 0.513,
+     "fair_american": -105
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 147.5,
+     "american": -104,
+     "fair_prob": 0.487,
+     "fair_american": 105
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "Western Illinois",
+   "home": "Indiana",
+   "start": "2026-12-03T23:00:00Z",
+   "lines": [
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -37.0,
+     "american": -106,
+     "fair_prob": 0.4955,
+     "fair_american": 102
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 37.0,
+     "american": -110,
+     "fair_prob": 0.5045,
+     "fair_american": -102
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 143.5,
+     "american": -104,
+     "fair_prob": 0.487,
+     "fair_american": 105
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 143.5,
+     "american": -116,
+     "fair_prob": 0.513,
+     "fair_american": -105
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "Weber State",
+   "home": "Utah Tech",
+   "start": "2026-12-04T02:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -241,
+     "fair_prob": 0.6802,
+     "fair_american": -213
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 201,
+     "fair_prob": 0.3198,
+     "fair_american": 213
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -5.5,
+     "american": -114,
+     "fair_prob": 0.5134,
+     "fair_american": -105
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 5.5,
+     "american": -102,
+     "fair_prob": 0.4866,
+     "fair_american": 105
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 158.5,
      "american": -109,
      "fair_prob": 0.4978,
      "fair_american": 101
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 158.5,
+     "american": -111,
+     "fair_prob": 0.5022,
+     "fair_american": -101
     }
    ],
    "props": []
@@ -933,23 +1269,23 @@
      "type": "moneyline",
      "side": "home",
      "points": null,
-     "american": -121,
-     "fair_prob": 0.5252,
+     "american": -120,
+     "fair_prob": 0.5255,
      "fair_american": -111
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
-     "american": 102,
-     "fair_prob": 0.4748,
+     "american": 103,
+     "fair_prob": 0.4745,
      "fair_american": 111
     },
     {
      "type": "spread",
      "side": "home",
      "points": -1.5,
-     "american": -110,
+     "american": -109,
      "fair_prob": 0.5022,
      "fair_american": -101
     },
@@ -957,361 +1293,25 @@
      "type": "spread",
      "side": "away",
      "points": 1.5,
-     "american": -108,
-     "fair_prob": 0.4978,
-     "fair_american": 101
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 161.5,
-     "american": -121,
-     "fair_prob": 0.5202,
-     "fair_american": -108
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 161.5,
-     "american": -102,
-     "fair_prob": 0.4798,
-     "fair_american": 108
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Eastern Washington",
-   "home": "Portland State",
-   "start": "2026-12-04T03:00:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -230,
-     "fair_prob": 0.6713,
-     "fair_american": -204
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": 193,
-     "fair_prob": 0.3287,
-     "fair_american": 204
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -5.5,
-     "american": -103,
-     "fair_prob": 0.4878,
-     "fair_american": 105
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 5.5,
-     "american": -114,
-     "fair_prob": 0.5122,
-     "fair_american": -105
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 154.5,
-     "american": -110,
-     "fair_prob": 0.5,
-     "fair_american": 100
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 154.5,
-     "american": -110,
-     "fair_prob": 0.5,
-     "fair_american": 100
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Missouri State",
-   "home": "Arkansas State",
-   "start": "2026-12-04T01:00:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -542,
-     "fair_prob": 0.813,
-     "fair_american": -435
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": 415,
-     "fair_prob": 0.187,
-     "fair_american": 435
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -10.0,
-     "american": -116,
-     "fair_prob": 0.5166,
-     "fair_american": -107
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 10.0,
-     "american": -101,
-     "fair_prob": 0.4834,
-     "fair_american": 107
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 159.5,
-     "american": -111,
-     "fair_prob": 0.5022,
-     "fair_american": -101
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 159.5,
-     "american": -109,
-     "fair_prob": 0.4978,
-     "fair_american": 101
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Princeton",
-   "home": "Vermont",
-   "start": "2026-12-03T23:00:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": 112,
-     "fair_prob": 0.4517,
-     "fair_american": 121
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": -134,
-     "fair_prob": 0.5483,
-     "fair_american": -121
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": 2.0,
-     "american": -108,
-     "fair_prob": 0.4978,
-     "fair_american": 101
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": -2.0,
-     "american": -110,
-     "fair_prob": 0.5022,
-     "fair_american": -101
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 137.5,
-     "american": -106,
-     "fair_prob": 0.4893,
-     "fair_american": 104
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 137.5,
-     "american": -116,
-     "fair_prob": 0.5107,
-     "fair_american": -104
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Cal Poly SLO",
-   "home": "Cal State Northridge",
-   "start": "2026-12-04T03:00:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -216,
-     "fair_prob": 0.6584,
-     "fair_american": -193
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": 182,
-     "fair_prob": 0.3416,
-     "fair_american": 193
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -5.5,
-     "american": 101,
-     "fair_prob": 0.4799,
-     "fair_american": 108
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 5.5,
-     "american": -117,
-     "fair_prob": 0.5201,
-     "fair_american": -108
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 173.0,
-     "american": -114,
-     "fair_prob": 0.5087,
-     "fair_american": -104
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 173.0,
-     "american": -106,
-     "fair_prob": 0.4913,
-     "fair_american": 104
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Montana",
-   "home": "Northern Arizona",
-   "start": "2026-12-04T01:00:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -116,
-     "fair_prob": 0.5166,
-     "fair_american": -107
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": -101,
-     "fair_prob": 0.4834,
-     "fair_american": 107
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -1.0,
-     "american": -110,
-     "fair_prob": 0.5045,
-     "fair_american": -102
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 1.0,
-     "american": -106,
-     "fair_prob": 0.4955,
-     "fair_american": 102
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 138.0,
-     "american": -106,
-     "fair_prob": 0.4913,
-     "fair_american": 104
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 138.0,
-     "american": -114,
-     "fair_prob": 0.5087,
-     "fair_american": -104
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Wright State",
-   "home": "Wisc Milwaukee",
-   "start": "2026-12-04T01:00:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": 148,
-     "fair_prob": 0.3884,
-     "fair_american": 157
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": -174,
-     "fair_prob": 0.6116,
-     "fair_american": -157
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": 4.0,
-     "american": -115,
-     "fair_prob": 0.5156,
-     "fair_american": -106
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": -4.0,
-     "american": -101,
-     "fair_prob": 0.4844,
-     "fair_american": 106
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 148.0,
-     "american": -113,
-     "fair_prob": 0.5065,
-     "fair_american": -103
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 148.0,
      "american": -107,
-     "fair_prob": 0.4935,
-     "fair_american": 103
+     "fair_prob": 0.4978,
+     "fair_american": 101
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 162.5,
+     "american": -110,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 162.5,
+     "american": -110,
+     "fair_prob": 0.5,
+     "fair_american": 100
     }
    ],
    "props": []
