@@ -1,17 +1,10 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-03 02:25 UTC: 13 games, 100 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-03 04:25 UTC: 13 games, 0 props
 
 ## Away Goals (3 Games) @ Home Goals (3 Games)  2026-12-03T00:29:00Z
 - moneyline home : -147 (fair -135)
 - moneyline away : 126 (fair 135)
 - total over 18.5: -125 (fair -115)
 - total under 18.5: 107 (fair 115)
-## Winnipeg Jets @ Utah Mammoth  2026-12-03T02:30:00Z
-- moneyline home : -113 (fair -107)
-- moneyline away : 102 (fair 107)
-- spread home -1.5: 208 (fair 218)
-- spread away 1.5: -242 (fair -218)
-- total over 6.0: -107 (fair -101)
-- total under 6.0: -105 (fair 101)
 ## Columbus Blue Jackets @ Carolina Hurricanes  2026-12-04T00:00:00Z
 - moneyline home : -308 (fair -276)
 - moneyline away : 266 (fair 276)
@@ -41,19 +34,19 @@
 - total over 6.0: -106 (fair 101)
 - total under 6.0: -108 (fair -101)
 ## San Jose Sharks @ New York Rangers  2026-12-04T00:00:00Z
-- moneyline home : -170 (fair -159)
-- moneyline away : 152 (fair 159)
+- moneyline home : -169 (fair -158)
+- moneyline away : 152 (fair 158)
 - spread home -1.5: 149 (fair 156)
 - spread away 1.5: -169 (fair -156)
-- total over 6.0: -114 (fair -106)
-- total under 6.0: -101 (fair 106)
+- total over 6.0: -114 (fair -107)
+- total under 6.0: -100 (fair 107)
 ## New York Islanders @ Philadelphia Flyers  2026-12-04T00:30:00Z
-- moneyline home : -103 (fair 102)
-- moneyline away : -107 (fair -102)
-- spread home 1.5: -272 (fair -243)
-- spread away -1.5: 232 (fair 243)
-- total over 6.0: 101 (fair 108)
-- total under 6.0: -115 (fair -108)
+- moneyline home : -106 (fair -101)
+- moneyline away : -104 (fair 101)
+- spread home -1.5: 236 (fair 247)
+- spread away 1.5: -277 (fair -247)
+- total over 6.0: -100 (fair 107)
+- total under 6.0: -114 (fair -107)
 ## Buffalo Sabres @ Calgary Flames  2026-12-04T01:00:00Z
 - moneyline home : 135 (fair 141)
 - moneyline away : -150 (fair -141)
@@ -82,9 +75,16 @@
 - spread away -1.5: 190 (fair 199)
 - total over 6.0: -103 (fair 104)
 - total under 6.0: -111 (fair -104)
+## Utah Mammoth @ Vegas Golden Knights  2026-12-04T03:00:00Z
+- moneyline home : -179 (fair -167)
+- moneyline away : 160 (fair 167)
+- spread home -1.5: 141 (fair 148)
+- spread away 1.5: -160 (fair -148)
+- total over 6.5: -101 (fair 106)
+- total under 6.5: -114 (fair -106)
 ## Dallas Stars @ Seattle Kraken  2026-12-04T03:00:00Z
-- moneyline home : 165 (fair 172)
-- moneyline away : -185 (fair -172)
+- moneyline home : 167 (fair 174)
+- moneyline away : -186 (fair -174)
 - spread home 1.5: -160 (fair -148)
 - spread away -1.5: 141 (fair 148)
 - total over 6.0: -100 (fair 107)
