@@ -1,31 +1,5 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2026-12-04 09:34 UTC: 10 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2026-12-04 12:12 UTC: 10 games, 0 props
 
-## Rider @ Canisius  2026-12-05T00:00:00Z
-- moneyline home : -160 (fair -145)
-- moneyline away : 136 (fair 145)
-- spread home -3.0: -112 (fair -104)
-- spread away 3.0: -104 (fair 104)
-- total over 140.5: -107 (fair 103)
-- total under 140.5: -113 (fair -103)
-## Connecticut @ Illinois  2026-12-05T00:00:00Z
-- moneyline home : -224 (fair -199)
-- moneyline away : 188 (fair 199)
-- spread home -5.0: -116 (fair -107)
-- spread away 5.0: -100 (fair 107)
-- total over 161.5: -118 (fair -107)
-- total under 161.5: -103 (fair 107)
-## Quinnipiac @ Iona  2026-12-05T00:00:00Z
-- moneyline home : -166 (fair -150)
-- moneyline away : 141 (fair 150)
-- spread home -3.5: -109 (fair -101)
-- spread away 3.5: -107 (fair 101)
-- total over 132.5: -111 (fair -101)
-- total under 132.5: -109 (fair 101)
-## Harvard @ Duke  2026-12-05T00:00:00Z
-- spread home -33.0: 102 (fair 110)
-- spread away 33.0: -119 (fair -110)
-- total over 141.5: -111 (fair -101)
-- total under 141.5: -109 (fair 101)
 ## Manhattan @ Fairfield  2026-12-05T00:00:00Z
 - moneyline home : -358 (fair -304)
 - moneyline away : 289 (fair 304)
@@ -33,6 +7,46 @@
 - spread away 8.0: -111 (fair -103)
 - total over 142.5: -120 (fair -109)
 - total under 142.5: -101 (fair 109)
+## Connecticut @ Illinois  2026-12-05T00:00:00Z
+- moneyline home : -221 (fair -197)
+- moneyline away : 186 (fair 197)
+- spread home -5.0: -115 (fair -106)
+- spread away 5.0: -102 (fair 106)
+- total over 161.5: -118 (fair -107)
+- total under 161.5: -103 (fair 107)
+## Sacred Heart @ Marist  2026-12-05T00:00:00Z
+- moneyline home : -158 (fair -144)
+- moneyline away : 135 (fair 144)
+- spread home -3.5: -103 (fair 105)
+- spread away 3.5: -113 (fair -105)
+- total over 143.0: -112 (fair -102)
+- total under 143.0: -108 (fair 102)
+## Harvard @ Duke  2026-12-05T00:00:00Z
+- spread home -32.5: -107 (fair 101)
+- spread away 32.5: -109 (fair -101)
+- total over 141.5: -106 (fair 104)
+- total under 141.5: -115 (fair -104)
+## Rider @ Canisius  2026-12-05T00:00:00Z
+- moneyline home : -156 (fair -142)
+- moneyline away : 133 (fair 142)
+- spread home -3.0: -110 (fair -102)
+- spread away 3.0: -106 (fair 102)
+- total over 140.5: -107 (fair 103)
+- total under 140.5: -113 (fair -103)
+## Merrimack @ Siena  2026-12-05T00:00:00Z
+- moneyline home : -194 (fair -174)
+- moneyline away : 164 (fair 174)
+- spread home -4.5: -110 (fair -102)
+- spread away 4.5: -106 (fair 102)
+- total over 150.5: -109 (fair 101)
+- total under 150.5: -111 (fair -101)
+## Quinnipiac @ Iona  2026-12-05T00:00:00Z
+- moneyline home : -163 (fair -148)
+- moneyline away : 138 (fair 148)
+- spread home -3.5: -106 (fair 102)
+- spread away 3.5: -110 (fair -102)
+- total over 132.5: -111 (fair -101)
+- total under 132.5: -109 (fair 101)
 ## Kansas State @ Seton Hall  2026-12-05T00:00:00Z
 - moneyline home : -382 (fair -323)
 - moneyline away : 307 (fair 323)
@@ -40,20 +54,6 @@
 - spread away 9.0: -112 (fair -104)
 - total over 146.5: -110 (fair 100)
 - total under 146.5: -110 (fair 100)
-## Sacred Heart @ Marist  2026-12-05T00:00:00Z
-- moneyline home : -161 (fair -146)
-- moneyline away : 137 (fair 146)
-- spread home -3.5: -105 (fair 103)
-- spread away 3.5: -111 (fair -103)
-- total over 143.0: -110 (fair 100)
-- total under 143.0: -110 (fair 100)
-## Merrimack @ Siena  2026-12-05T00:00:00Z
-- moneyline home : -199 (fair -178)
-- moneyline away : 168 (fair 178)
-- spread home -4.5: -113 (fair -105)
-- spread away 4.5: -103 (fair 105)
-- total over 150.5: -109 (fair 101)
-- total under 150.5: -111 (fair -101)
 ## Bradley @ North Texas  2026-12-05T01:00:00Z
 - moneyline home : -442 (fair -365)
 - moneyline away : 348 (fair 365)
@@ -62,9 +62,9 @@
 - total over 130.0: -117 (fair -106)
 - total under 130.0: -104 (fair 106)
 ## Hawaii @ Loyola Marymount  2026-12-05T03:00:00Z
-- moneyline home : -163 (fair -148)
-- moneyline away : 139 (fair 148)
-- spread home -4.0: -104 (fair 104)
-- spread away 4.0: -112 (fair -104)
+- moneyline home : -158 (fair -144)
+- moneyline away : 135 (fair 144)
+- spread home -4.0: -102 (fair 106)
+- spread away 4.0: -115 (fair -106)
 - total over 145.0: -111 (fair -101)
 - total under 145.0: -109 (fair 101)
