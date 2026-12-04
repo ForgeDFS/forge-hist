@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-03 21:41 UTC: 10 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-04 00:02 UTC: 10 games, 0 props
 
 ## Jacksonville State @ Liberty  2026-12-04T23:00:00Z
 - moneyline home : -499 (fair -407)
@@ -8,12 +8,19 @@
 - total over 51.0: -105 (fair 103)
 - total under 51.0: -112 (fair -103)
 ## Louisiana Tech @ Georgia Southern  2026-12-05T00:00:00Z
-- moneyline home : -160 (fair -148)
-- moneyline away : 141 (fair 148)
-- spread home -3.0: -111 (fair -104)
-- spread away 3.0: -103 (fair 104)
+- moneyline home : -161 (fair -149)
+- moneyline away : 142 (fair 149)
+- spread home -3.0: -113 (fair -105)
+- spread away 3.0: -102 (fair 105)
 - total over 52.5: 102 (fair 110)
 - total under 52.5: -119 (fair -110)
+## San Diego State @ Boise State  2026-12-05T01:00:00Z
+- moneyline home : -758 (fair -571)
+- moneyline away : 546 (fair 571)
+- spread home -17.0: -112 (fair -105)
+- spread away 17.0: -102 (fair 105)
+- total over 57.5: -110 (fair -102)
+- total under 57.5: -106 (fair 102)
 ## Texas Tech @ Utah  2026-12-05T01:00:00Z
 - moneyline home : -139 (fair -130)
 - moneyline away : 123 (fair 130)
@@ -21,13 +28,6 @@
 - spread away 2.5: -101 (fair 106)
 - total over 61.5: -109 (fair -101)
 - total under 61.5: -107 (fair 101)
-## San Diego State @ Boise State  2026-12-05T01:00:00Z
-- moneyline home : -765 (fair -574)
-- moneyline away : 549 (fair 574)
-- spread home -17.0: -114 (fair -106)
-- spread away 17.0: -101 (fair 106)
-- total over 57.5: -110 (fair -102)
-- total under 57.5: -106 (fair 102)
 ## North Dakota State @ New Mexico  2026-12-05T02:00:00Z
 - moneyline home : -346 (fair -298)
 - moneyline away : 284 (fair 298)
@@ -64,9 +64,9 @@
 - total over 38.0: -104 (fair 104)
 - total under 38.0: -112 (fair -104)
 ## North Texas @ UTSA  2026-12-06T01:00:00Z
-- moneyline home : -240 (fair -215)
-- moneyline away : 205 (fair 215)
-- spread home -6.5: -104 (fair 103)
-- spread away 6.5: -110 (fair -103)
-- total over 55.0: -109 (fair -101)
-- total under 55.0: -107 (fair 101)
+- moneyline home : -217 (fair -197)
+- moneyline away : 188 (fair 197)
+- spread home -5.5: -104 (fair 103)
+- spread away 5.5: -110 (fair -103)
+- total over 57.0: -107 (fair 101)
+- total under 57.0: -109 (fair -101)
