@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-05 05:11 UTC: 5 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-05 07:50 UTC: 5 games, 0 props
 
 ## Toledo @ Buffalo  2026-12-05T17:00:00Z
 - moneyline home : 262 (fair 275)
@@ -29,9 +29,9 @@
 - total over 57.0: -116 (fair -107)
 - total under 57.0: -101 (fair 107)
 ## UCLA @ Indiana  2026-12-06T01:00:00Z
-- moneyline home : -697 (fair -533)
-- moneyline away : 510 (fair 533)
-- spread home -14.0: -108 (fair -101)
-- spread away 14.0: -106 (fair 101)
-- total over 38.0: -116 (fair -107)
-- total under 38.0: -101 (fair 107)
+- moneyline home : -691 (fair -530)
+- moneyline away : 507 (fair 530)
+- spread home -14.0: -106 (fair 101)
+- spread away 14.0: -108 (fair -101)
+- total over 38.0: -109 (fair -101)
+- total under 38.0: -107 (fair 101)
