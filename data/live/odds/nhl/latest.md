@@ -1,4 +1,4 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-05 10:29 UTC: 11 games, 672 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-05 10:52 UTC: 11 games, 672 props
 
 ## Florida Panthers @ Montreal Canadiens  2026-12-05T18:07:00Z
 - moneyline home : -106 (fair -101)
@@ -49,13 +49,6 @@
 - spread away 1.5: -103 (fair 104)
 - total over 6.5: -113 (fair -107)
 - total under 6.5: 101 (fair 107)
-## Colorado Avalanche @ New York Rangers  2026-12-06T00:07:00Z
-- moneyline home : 128 (fair 134)
-- moneyline away : -142 (fair -134)
-- spread home 1.5: -208 (fair -187)
-- spread away -1.5: 177 (fair 187)
-- total over 6.0: -110 (fair -104)
-- total under 6.0: -102 (fair 104)
 ## Tampa Bay Lightning @ Ottawa Senators  2026-12-06T00:07:00Z
 - moneyline home : -123 (fair -117)
 - moneyline away : 112 (fair 117)
@@ -63,6 +56,13 @@
 - spread away 1.5: -242 (fair -215)
 - total over 5.5: -115 (fair -108)
 - total under 5.5: 102 (fair 108)
+## Colorado Avalanche @ New York Rangers  2026-12-06T00:07:00Z
+- moneyline home : 128 (fair 134)
+- moneyline away : -142 (fair -134)
+- spread home 1.5: -208 (fair -187)
+- spread away -1.5: 177 (fair 187)
+- total over 6.0: -110 (fair -104)
+- total under 6.0: -102 (fair 104)
 ## Philadelphia Flyers @ Minnesota Wild  2026-12-06T01:07:00Z
 - moneyline home : -219 (fair -202)
 - moneyline away : 194 (fair 202)

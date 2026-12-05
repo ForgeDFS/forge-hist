@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-05 10:29 UTC: 5 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-05 10:52 UTC: 5 games, 0 props
 
 ## Toledo @ Buffalo  2026-12-05T17:00:00Z
 - moneyline home : 262 (fair 275)
