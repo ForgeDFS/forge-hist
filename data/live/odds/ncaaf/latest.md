@@ -1,5 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-05 03:12 UTC: 5 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-05 05:11 UTC: 5 games, 0 props
 
+## Toledo @ Buffalo  2026-12-05T17:00:00Z
+- moneyline home : 262 (fair 275)
+- moneyline away : -315 (fair -275)
+- spread home 7.5: -106 (fair 101)
+- spread away -7.5: -108 (fair -101)
+- total over 50.0: -102 (fair 106)
+- total under 50.0: -115 (fair -106)
 ## Wake Forest @ Miami Florida  2026-12-05T17:00:00Z
 - moneyline home : -154 (fair -143)
 - moneyline away : 136 (fair 143)
@@ -7,13 +14,6 @@
 - spread away 3.0: -106 (fair 101)
 - total over 57.5: -112 (fair -104)
 - total under 57.5: -104 (fair 104)
-## Toledo @ Buffalo  2026-12-05T17:00:00Z
-- moneyline home : 265 (fair 278)
-- moneyline away : -319 (fair -278)
-- spread home 7.5: -104 (fair 103)
-- spread away -7.5: -110 (fair -103)
-- total over 50.0: -102 (fair 106)
-- total under 50.0: -115 (fair -106)
 ## Texas @ Georgia  2026-12-05T21:00:00Z
 - moneyline home : -328 (fair -284)
 - moneyline away : 271 (fair 284)
