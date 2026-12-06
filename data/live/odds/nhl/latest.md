@@ -1,4 +1,4 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-06 20:37 UTC: 10 games, 534 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-06 21:58 UTC: 10 games, 534 props
 
 ## Away Goals (6 Games) @ Home Goals (6 Games)  2026-12-06T20:06:00Z
 - moneyline home : -111 (fair -103)
@@ -6,19 +6,12 @@
 - total over 38.5: -112 (fair -104)
 - total under 38.5: -104 (fair 104)
 ## Nashville Predators @ St. Louis Blues  2026-12-06T22:07:00Z
-- moneyline home : -151 (fair -142)
-- moneyline away : 136 (fair 142)
-- spread home -1.5: 169 (fair 178)
-- spread away 1.5: -194 (fair -178)
-- total over 6.0: -108 (fair -102)
-- total under 6.0: -104 (fair 102)
-## Ottawa Senators @ Montreal Canadiens  2026-12-07T00:07:00Z
-- moneyline home : -119 (fair -113)
-- moneyline away : 108 (fair 113)
-- spread home -1.5: 202 (fair 212)
-- spread away 1.5: -235 (fair -212)
-- total over 6.0: -103 (fair 103)
-- total under 6.0: -109 (fair -103)
+- moneyline home : -125 (fair -118)
+- moneyline away : 113 (fair 118)
+- spread home -1.5: 188 (fair 197)
+- spread away 1.5: -217 (fair -197)
+- total over 6.5: -109 (fair -103)
+- total under 6.5: -103 (fair 103)
 ## Edmonton Oilers @ Chicago Blackhawks  2026-12-07T00:07:00Z
 - moneyline home : 187 (fair 194)
 - moneyline away : -210 (fair -194)
@@ -26,13 +19,13 @@
 - spread away -1.5: 120 (fair 126)
 - total over 6.0: -105 (fair 101)
 - total under 6.0: -107 (fair -101)
-## Winnipeg Jets @ Anaheim Ducks  2026-12-07T01:07:00Z
-- moneyline home : -140 (fair -132)
-- moneyline away : 127 (fair 132)
-- spread home -1.5: 167 (fair 175)
-- spread away 1.5: -191 (fair -175)
-- total over 6.5: -129 (fair -121)
-- total under 6.5: 115 (fair 121)
+## Ottawa Senators @ Montreal Canadiens  2026-12-07T00:07:00Z
+- moneyline home : -121 (fair -114)
+- moneyline away : 109 (fair 114)
+- spread home -1.5: 200 (fair 210)
+- spread away 1.5: -232 (fair -210)
+- total over 6.0: -103 (fair 103)
+- total under 6.0: -109 (fair -103)
 ## Buffalo Sabres @ Seattle Kraken  2026-12-07T01:07:00Z
 - moneyline home : 148 (fair 154)
 - moneyline away : -164 (fair -154)
@@ -40,6 +33,13 @@
 - spread away -1.5: 152 (fair 160)
 - total over 6.5: -117 (fair -110)
 - total under 6.5: 104 (fair 110)
+## Winnipeg Jets @ Anaheim Ducks  2026-12-07T01:07:00Z
+- moneyline home : -140 (fair -132)
+- moneyline away : 127 (fair 132)
+- spread home -1.5: 167 (fair 175)
+- spread away 1.5: -191 (fair -175)
+- total over 6.5: -129 (fair -121)
+- total under 6.5: 115 (fair 121)
 ## Colorado Avalanche @ New York Islanders  2026-12-07T18:07:00Z
 - moneyline home : 130 (fair 135)
 - moneyline away : -143 (fair -135)

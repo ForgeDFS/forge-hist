@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-06 20:37 UTC: 4 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-06 21:58 UTC: 4 games, 0 props
 
 ## Iowa @ Tennessee  2026-12-19T01:00:00Z
 - moneyline home : -237 (fair -217)
