@@ -1,4 +1,4 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-06 02:47 UTC: 7 games, 222 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-06 03:20 UTC: 8 games, 102 props
 
 ## Away Goals (12 Games) @ Home Goals (12 Games)  2026-12-05T18:06:00Z
 - moneyline home : -144 (fair -132)
@@ -6,19 +6,6 @@
 - total over 75.5: -122 (fair -113)
 - total under 75.5: 106 (fair 113)
 ## Dallas Stars @ Vancouver Canucks  2026-12-06T03:07:00Z
-- moneyline home : 312 (fair 324)
-- moneyline away : -368 (fair -324)
-- spread home 1.5: 124 (fair 131)
-- spread away -1.5: -140 (fair -131)
-- total over 6.0: -118 (fair -111)
-- total under 6.0: 105 (fair 111)
-## Utah Mammoth @ Los Angeles Kings  2026-12-06T03:07:00Z
-- moneyline home : -107 (fair -102)
-- moneyline away : -103 (fair 102)
-- spread home -1.5: 224 (fair 234)
-- spread away 1.5: -262 (fair -234)
-- total over 6.0: -110 (fair -104)
-- total under 6.0: -102 (fair 104)
 ## San Jose Sharks @ Pittsburgh Penguins  2026-12-06T20:07:00Z
 - moneyline home : -137 (fair -129)
 - moneyline away : 124 (fair 129)
@@ -40,6 +27,13 @@
 - spread away -1.5: 126 (fair 133)
 - total over 6.0: -112 (fair -104)
 - total under 6.0: -103 (fair 104)
+## Ottawa Senators @ Montreal Canadiens  2026-12-07T00:07:00Z
+- moneyline home : -124 (fair -117)
+- moneyline away : 112 (fair 117)
+- spread home -1.5: 202 (fair 212)
+- spread away 1.5: -235 (fair -212)
+- total over 6.0: -111 (fair -104)
+- total under 6.0: -103 (fair 104)
 ## Buffalo Sabres @ Seattle Kraken  2026-12-07T01:07:00Z
 - moneyline home : 135 (fair 141)
 - moneyline away : -150 (fair -141)
@@ -47,3 +41,10 @@
 - spread away -1.5: 165 (fair 173)
 - total over 6.5: -108 (fair -101)
 - total under 6.5: -106 (fair 101)
+## Winnipeg Jets @ Anaheim Ducks  2026-12-07T01:07:00Z
+- moneyline home : -133 (fair -126)
+- moneyline away : 120 (fair 126)
+- spread home -1.5: 180 (fair 189)
+- spread away 1.5: -207 (fair -189)
+- total over 6.5: -129 (fair -119)
+- total under 6.5: 112 (fair 119)
