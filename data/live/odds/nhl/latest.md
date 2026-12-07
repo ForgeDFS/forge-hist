@@ -1,38 +1,10 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-06 23:56 UTC: 9 games, 440 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-07 01:56 UTC: 5 games, 0 props
 
 ## Away Goals (6 Games) @ Home Goals (6 Games)  2026-12-06T20:06:00Z
 - moneyline home : -111 (fair -103)
 - moneyline away : -105 (fair 103)
 - total over 38.5: -112 (fair -104)
 - total under 38.5: -104 (fair 104)
-## Ottawa Senators @ Montreal Canadiens  2026-12-07T00:07:00Z
-- moneyline home : -115 (fair -110)
-- moneyline away : 105 (fair 110)
-- spread home -1.5: 208 (fair 218)
-- spread away 1.5: -242 (fair -218)
-- total over 6.0: 106 (fair 112)
-- total under 6.0: -119 (fair -112)
-## Edmonton Oilers @ Chicago Blackhawks  2026-12-07T00:07:00Z
-- moneyline home : 183 (fair 191)
-- moneyline away : -206 (fair -191)
-- spread home 1.5: -139 (fair -130)
-- spread away -1.5: 123 (fair 130)
-- total over 6.0: -105 (fair 101)
-- total under 6.0: -107 (fair -101)
-## Winnipeg Jets @ Anaheim Ducks  2026-12-07T01:07:00Z
-- moneyline home : -147 (fair -139)
-- moneyline away : 133 (fair 139)
-- spread home -1.5: 162 (fair 170)
-- spread away 1.5: -185 (fair -170)
-- total over 6.5: -121 (fair -114)
-- total under 6.5: 108 (fair 114)
-## Buffalo Sabres @ Seattle Kraken  2026-12-07T01:07:00Z
-- moneyline home : 148 (fair 154)
-- moneyline away : -164 (fair -154)
-- spread home 1.5: -172 (fair -159)
-- spread away -1.5: 151 (fair 159)
-- total over 6.5: -111 (fair -105)
-- total under 6.5: -101 (fair 105)
 ## Colorado Avalanche @ New York Islanders  2026-12-07T18:07:00Z
 - moneyline home : 130 (fair 135)
 - moneyline away : -143 (fair -135)

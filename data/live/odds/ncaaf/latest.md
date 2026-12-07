@@ -1,24 +1,24 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-06 23:56 UTC: 4 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-07 01:56 UTC: 4 games, 0 props
 
 ## Iowa @ Tennessee  2026-12-19T01:00:00Z
-- moneyline home : -219 (fair -201)
-- moneyline away : 193 (fair 201)
-- spread home -5.5: -104 (fair 104)
-- spread away 5.5: -113 (fair -104)
-- total over 37.5: -110 (fair -102)
-- total under 37.5: -106 (fair 102)
+- moneyline home : -201 (fair -186)
+- moneyline away : 179 (fair 186)
+- spread home -4.0: -109 (fair -101)
+- spread away 4.0: -107 (fair 101)
+- total over 37.5: -109 (fair -101)
+- total under 37.5: -107 (fair 101)
 ## Texas Tech @ Miami Florida  2026-12-19T17:00:00Z
-- moneyline home : -252 (fair -229)
-- moneyline away : 220 (fair 229)
-- spread home -6.0: -119 (fair -110)
-- spread away 6.0: 102 (fair 110)
+- moneyline home : -250 (fair -227)
+- moneyline away : 218 (fair 227)
+- spread home -6.0: -117 (fair -108)
+- spread away 6.0: 101 (fair 108)
 - total over 63.5: -106 (fair 102)
 - total under 63.5: -110 (fair -102)
 ## Indiana @ BYU  2026-12-19T20:30:00Z
-- moneyline home : 109 (fair 114)
-- moneyline away : -121 (fair -114)
-- spread home 2.5: -119 (fair -110)
-- spread away -2.5: 102 (fair 110)
+- moneyline home : -103 (fair 102)
+- moneyline away : -107 (fair -102)
+- spread home 1.0: -115 (fair -106)
+- spread away -1.0: -102 (fair 106)
 - total over 44.0: -107 (fair 101)
 - total under 44.0: -109 (fair -101)
 ## Boise State @ Texas  2026-12-20T00:30:00Z
