@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-07 06:05 UTC: 4 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-07 08:49 UTC: 4 games, 0 props
 
 ## Indiana @ BYU  2026-12-19T01:00:00Z
 - moneyline home : -103 (fair 102)
