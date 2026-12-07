@@ -1,24 +1,24 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-07 08:49 UTC: 4 games, 0 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-07 11:32 UTC: 4 games, 0 props
 
 ## Colorado Avalanche @ New York Islanders  2026-12-07T18:07:00Z
-- moneyline home : 135 (fair 141)
-- moneyline away : -150 (fair -141)
-- spread home 1.5: -190 (fair -172)
-- spread away -1.5: 163 (fair 172)
-- total over 6.5: 104 (fair 110)
-- total under 6.5: -117 (fair -110)
-## New Jersey Devils @ New York Rangers  2026-12-08T00:07:00Z
 - moneyline home : 139 (fair 145)
 - moneyline away : -154 (fair -145)
-- spread home 1.5: -193 (fair -175)
-- spread away -1.5: 165 (fair 175)
-- total over 6.0: -111 (fair -105)
+- spread home 1.5: -186 (fair -168)
+- spread away -1.5: 159 (fair 168)
+- total over 6.5: 106 (fair 112)
+- total under 6.5: -119 (fair -112)
+## New Jersey Devils @ New York Rangers  2026-12-08T00:07:00Z
+- moneyline home : 137 (fair 143)
+- moneyline away : -153 (fair -143)
+- spread home 1.5: -195 (fair -176)
+- spread away -1.5: 166 (fair 176)
+- total over 6.0: -112 (fair -105)
 - total under 6.0: -101 (fair 105)
 ## Columbus Blue Jackets @ Tampa Bay Lightning  2026-12-08T00:07:00Z
-- moneyline home : -143 (fair -135)
-- moneyline away : 129 (fair 135)
-- spread home -1.5: 174 (fair 184)
-- spread away 1.5: -205 (fair -184)
+- moneyline home : -148 (fair -140)
+- moneyline away : 134 (fair 140)
+- spread home -1.5: 170 (fair 180)
+- spread away 1.5: -199 (fair -180)
 - total over 6.0: -101 (fair 105)
 - total under 6.0: -111 (fair -105)
 ## Washington Capitals @ Vancouver Canucks  2026-12-08T02:07:00Z
