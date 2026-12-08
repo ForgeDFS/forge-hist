@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-08 07:57 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-08 10:42 UTC: 40 games, 0 props
 
 ## Navy @ Army  2026-12-12T20:00:00Z
 - moneyline home : 111 (fair 116)
@@ -36,10 +36,10 @@
 - total over 65.5: -109 (fair -101)
 - total under 65.5: -107 (fair 101)
 ## Cincinnati @ Alabama  2026-12-18T19:30:00Z
-- moneyline home : -521 (fair -435)
-- moneyline away : 419 (fair 435)
-- spread home -13.0: -109 (fair -101)
-- spread away 13.0: -107 (fair 101)
+- moneyline home : -464 (fair -394)
+- moneyline away : 379 (fair 394)
+- spread home -11.0: -107 (fair 101)
+- spread away 11.0: -109 (fair -101)
 - total over 54.5: -108 (fair 100)
 - total under 54.5: -108 (fair 100)
 ## Indiana @ BYU  2026-12-19T01:00:00Z
@@ -50,12 +50,12 @@
 - total over 44.0: -107 (fair 101)
 - total under 44.0: -109 (fair -101)
 ## Iowa @ Tennessee  2026-12-19T17:00:00Z
-- moneyline home : -197 (fair -182)
-- moneyline away : 175 (fair 182)
-- spread home -4.0: -107 (fair 101)
-- spread away 4.0: -109 (fair -101)
-- total over 37.0: -106 (fair 102)
-- total under 37.0: -110 (fair -102)
+- moneyline home : -199 (fair -184)
+- moneyline away : 177 (fair 184)
+- spread home -4.0: -108 (fair 100)
+- spread away 4.0: -108 (fair 100)
+- total over 37.0: -105 (fair 103)
+- total under 37.0: -111 (fair -103)
 ## Boise State @ Texas  2026-12-19T20:30:00Z
 - moneyline home : -1336 (fair -933)
 - moneyline away : 903 (fair 933)
@@ -274,9 +274,9 @@
 - total over 44.5: -107 (fair 101)
 - total under 44.5: -109 (fair -101)
 ## Iowa State @ LSU  2027-01-03T00:30:00Z
-- moneyline home : -265 (fair -240)
-- moneyline away : 231 (fair 240)
-- spread home -7.0: -109 (fair -101)
-- spread away 7.0: -107 (fair 101)
-- total over 52.0: -106 (fair 102)
-- total under 52.0: -110 (fair -102)
+- moneyline home : -233 (fair -213)
+- moneyline away : 205 (fair 213)
+- spread home -6.0: -111 (fair -103)
+- spread away 6.0: -105 (fair 103)
+- total over 52.0: -107 (fair 101)
+- total under 52.0: -109 (fair -101)
