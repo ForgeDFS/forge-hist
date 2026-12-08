@@ -1,10 +1,24 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-08 04:18 UTC: 9 games, 0 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-08 05:08 UTC: 9 games, 0 props
 
+## Philadelphia Flyers @ Winnipeg Jets  2026-12-09T00:07:00Z
+- moneyline home : -136 (fair -129)
+- moneyline away : 123 (fair 129)
+- spread home -1.5: 184 (fair 193)
+- spread away 1.5: -212 (fair -193)
+- total over 6.0: 101 (fair 108)
+- total under 6.0: -116 (fair -108)
+## Anaheim Ducks @ Ottawa Senators  2026-12-09T00:07:00Z
+- moneyline home : -193 (fair -179)
+- moneyline away : 172 (fair 179)
+- spread home -1.5: 130 (fair 137)
+- spread away 1.5: -147 (fair -137)
+- total over 6.5: -105 (fair 102)
+- total under 6.5: -109 (fair -102)
 ## Boston Bruins @ Florida Panthers  2026-12-09T00:07:00Z
-- moneyline home : -147 (fair -139)
-- moneyline away : 133 (fair 139)
-- spread home -1.5: 175 (fair 183)
-- spread away 1.5: -200 (fair -183)
+- moneyline home : -145 (fair -137)
+- moneyline away : 131 (fair 137)
+- spread home -1.5: 178 (fair 187)
+- spread away 1.5: -205 (fair -187)
 - total over 6.0: -102 (fair 105)
 - total under 6.0: -112 (fair -105)
 ## Vegas Golden Knights @ Montreal Canadiens  2026-12-09T00:07:00Z
@@ -14,20 +28,6 @@
 - spread away 1.5: -276 (fair -245)
 - total over 6.0: -111 (fair -104)
 - total under 6.0: -103 (fair 104)
-## Anaheim Ducks @ Ottawa Senators  2026-12-09T00:07:00Z
-- moneyline home : -193 (fair -179)
-- moneyline away : 172 (fair 179)
-- spread home -1.5: 130 (fair 137)
-- spread away 1.5: -147 (fair -137)
-- total over 6.5: -105 (fair 102)
-- total under 6.5: -109 (fair -102)
-## Philadelphia Flyers @ Winnipeg Jets  2026-12-09T00:07:00Z
-- moneyline home : -136 (fair -129)
-- moneyline away : 123 (fair 129)
-- spread home -1.5: 184 (fair 193)
-- spread away 1.5: -212 (fair -193)
-- total over 6.0: 101 (fair 108)
-- total under 6.0: -116 (fair -108)
 ## Chicago Blackhawks @ Pittsburgh Penguins  2026-12-09T00:37:00Z
 - moneyline home : -204 (fair -189)
 - moneyline away : 181 (fair 189)
