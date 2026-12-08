@@ -1,12 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-08 05:08 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-08 07:57 UTC: 40 games, 0 props
 
 ## Navy @ Army  2026-12-12T20:00:00Z
 - moneyline home : 111 (fair 116)
 - moneyline away : -123 (fair -116)
 - spread home 1.0: -101 (fair 107)
 - spread away -1.0: -116 (fair -107)
-- total over 37.0: -116 (fair -107)
-- total under 37.0: -101 (fair 107)
+- total over 37.0: -114 (fair -105)
+- total under 37.0: -102 (fair 105)
 ## Kennesaw State @ Tulsa  2026-12-15T22:30:00Z
 - moneyline home : -263 (fair -238)
 - moneyline away : 229 (fair 238)
@@ -120,10 +120,10 @@
 - total over 53.5: -107 (fair 101)
 - total under 53.5: -109 (fair -101)
 ## Stanford @ Oregon State  2026-12-24T00:30:00Z
-- moneyline home : -131 (fair -124)
-- moneyline away : 118 (fair 124)
+- moneyline home : -129 (fair -122)
+- moneyline away : 117 (fair 122)
 - spread home -2.5: -105 (fair 103)
-- spread away 2.5: -111 (fair -103)
+- spread away 2.5: -112 (fair -103)
 - total over 66.0: -103 (fair 105)
 - total under 66.0: -113 (fair -105)
 ## Liberty @ New Mexico  2026-12-24T02:00:00Z
