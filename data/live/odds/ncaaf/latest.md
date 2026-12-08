@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-08 17:28 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-08 18:46 UTC: 40 games, 0 props
 
 ## Navy @ Army  2026-12-12T20:00:00Z
 - moneyline home : 112 (fair 119)
@@ -8,10 +8,10 @@
 - total over 37.0: -119 (fair -109)
 - total under 37.0: 100 (fair 109)
 ## Kennesaw State @ Tulsa  2026-12-15T22:30:00Z
-- moneyline home : -263 (fair -238)
-- moneyline away : 229 (fair 238)
-- spread home -7.0: 100 (fair 108)
-- spread away 7.0: -117 (fair -108)
+- moneyline home : -289 (fair -260)
+- moneyline away : 250 (fair 260)
+- spread home -7.0: -113 (fair -105)
+- spread away 7.0: -103 (fair 105)
 - total over 53.5: -111 (fair -103)
 - total under 53.5: -105 (fair 103)
 ## North Texas @ Buffalo  2026-12-16T02:00:00Z
@@ -22,12 +22,12 @@
 - total over 58.5: -108 (fair 100)
 - total under 58.5: -108 (fair 100)
 ## Fresno State @ South Alabama  2026-12-17T00:30:00Z
-- moneyline home : 196 (fair 204)
-- moneyline away : -222 (fair -204)
-- spread home 6.5: -116 (fair -107)
-- spread away -6.5: -101 (fair 107)
-- total over 55.5: -109 (fair -101)
-- total under 55.5: -107 (fair 101)
+- moneyline home : 189 (fair 197)
+- moneyline away : -213 (fair -197)
+- spread home 5.5: -108 (fair 100)
+- spread away -5.5: -108 (fair 100)
+- total over 55.5: -110 (fair -102)
+- total under 55.5: -106 (fair 102)
 ## Connecticut @ Florida Atlantic  2026-12-18T16:00:00Z
 - moneyline home : 134 (fair 140)
 - moneyline away : -149 (fair -140)
@@ -36,10 +36,10 @@
 - total over 65.5: -109 (fair -101)
 - total under 65.5: -107 (fair 101)
 ## Cincinnati @ Alabama  2026-12-18T19:30:00Z
-- moneyline home : -505 (fair -424)
-- moneyline away : 408 (fair 424)
-- spread home -13.0: -108 (fair 100)
-- spread away 13.0: -108 (fair 100)
+- moneyline home : -520 (fair -434)
+- moneyline away : 418 (fair 434)
+- spread home -13.0: -113 (fair -105)
+- spread away 13.0: -103 (fair 105)
 - total over 54.5: -108 (fair 100)
 - total under 54.5: -108 (fair 100)
 ## Indiana @ BYU  2026-12-19T01:00:00Z
@@ -68,8 +68,8 @@
 - moneyline away : 221 (fair 230)
 - spread home -6.5: -116 (fair -107)
 - spread away 6.5: -101 (fair 107)
-- total over 64.5: -110 (fair -102)
-- total under 64.5: -106 (fair 102)
+- total over 64.5: -106 (fair 102)
+- total under 64.5: -110 (fair -102)
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
 - moneyline home : 147 (fair 153)
 - moneyline away : -164 (fair -153)
@@ -92,10 +92,10 @@
 - total over 56.0: -103 (fair 105)
 - total under 56.0: -113 (fair -105)
 ## Toledo @ Georgia Southern  2026-12-22T22:00:00Z
-- moneyline home : -275 (fair -249)
-- moneyline away : 239 (fair 249)
-- spread home -7.5: -102 (fair 105)
-- spread away 7.5: -114 (fair -105)
+- moneyline home : -297 (fair -266)
+- moneyline away : 255 (fair 266)
+- spread home -7.5: -112 (fair -104)
+- spread away 7.5: -104 (fair 104)
 - total over 51.5: -101 (fair 107)
 - total under 51.5: -116 (fair -107)
 ## Arizona State @ Washington  2026-12-23T01:30:00Z
@@ -211,12 +211,12 @@
 - total over 55.5: -110 (fair -102)
 - total under 55.5: -106 (fair 102)
 ## Louisville @ Auburn  2026-12-30T16:30:00Z
-- moneyline home : -249 (fair -227)
-- moneyline away : 218 (fair 227)
-- spread home -7.0: -106 (fair 102)
-- spread away 7.0: -110 (fair -102)
-- total over 50.0: -110 (fair -102)
-- total under 50.0: -106 (fair 102)
+- moneyline home : -265 (fair -240)
+- moneyline away : 231 (fair 240)
+- spread home -7.0: -116 (fair -107)
+- spread away 7.0: -101 (fair 107)
+- total over 50.0: -109 (fair -101)
+- total under 50.0: -107 (fair 101)
 ## Penn State @ Kentucky  2026-12-30T20:00:00Z
 - moneyline home : -148 (fair -139)
 - moneyline away : 133 (fair 139)
