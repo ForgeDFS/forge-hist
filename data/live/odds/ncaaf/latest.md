@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-08 13:26 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-08 15:27 UTC: 40 games, 0 props
 
 ## Navy @ Army  2026-12-12T20:00:00Z
 - moneyline home : 109 (fair 116)
@@ -64,10 +64,10 @@
 - total over 51.5: -106 (fair 102)
 - total under 51.5: -110 (fair -102)
 ## Texas Tech @ Miami Florida  2026-12-20T00:30:00Z
-- moneyline home : -241 (fair -221)
-- moneyline away : 212 (fair 221)
-- spread home -6.5: -109 (fair -101)
-- spread away 6.5: -107 (fair 101)
+- moneyline home : -253 (fair -230)
+- moneyline away : 221 (fair 230)
+- spread home -6.5: -116 (fair -107)
+- spread away 6.5: -101 (fair 107)
 - total over 64.5: -110 (fair -102)
 - total under 64.5: -106 (fair 102)
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
