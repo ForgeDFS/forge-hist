@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-09 14:40 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-09 16:42 UTC: 40 games, 0 props
 
 ## Navy @ Army  2026-12-12T20:00:00Z
 - moneyline home : 121 (fair 128)
@@ -44,10 +44,10 @@
 - total under 54.5: -108 (fair 100)
 ## Indiana @ BYU  2026-12-19T01:00:00Z
 ## Iowa @ Tennessee  2026-12-19T17:00:00Z
-- moneyline home : -199 (fair -184)
-- moneyline away : 177 (fair 184)
-- spread home -4.0: -108 (fair 100)
-- spread away 4.0: -108 (fair 100)
+- moneyline home : -203 (fair -188)
+- moneyline away : 180 (fair 188)
+- spread home -4.0: -111 (fair -103)
+- spread away 4.0: -105 (fair 103)
 - total over 37.0: -105 (fair 103)
 - total under 37.0: -111 (fair -103)
 ## Boise State @ Texas  2026-12-19T20:30:00Z
@@ -65,10 +65,10 @@
 - total over 64.5: -106 (fair 102)
 - total under 64.5: -110 (fair -102)
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
-- moneyline home : 147 (fair 153)
-- moneyline away : -164 (fair -153)
-- spread home 3.0: -102 (fair 106)
-- spread away -3.0: -115 (fair -106)
+- moneyline home : 144 (fair 150)
+- moneyline away : -160 (fair -150)
+- spread home 3.0: -104 (fair 104)
+- spread away -3.0: -112 (fair -104)
 - total over 53.0: -107 (fair 101)
 - total under 53.0: -109 (fair -101)
 ## Western Michigan @ Texas State  2026-12-21T19:30:00Z
@@ -205,12 +205,12 @@
 - total over 55.5: -110 (fair -102)
 - total under 55.5: -106 (fair 102)
 ## Louisville @ Auburn  2026-12-30T16:30:00Z
-- moneyline home : -265 (fair -240)
-- moneyline away : 231 (fair 240)
-- spread home -7.0: -116 (fair -107)
-- spread away 7.0: -101 (fair 107)
-- total over 50.0: -109 (fair -101)
-- total under 50.0: -107 (fair 101)
+- moneyline home : -252 (fair -229)
+- moneyline away : 220 (fair 229)
+- spread home -7.0: -108 (fair 100)
+- spread away 7.0: -108 (fair 100)
+- total over 50.0: -110 (fair -102)
+- total under 50.0: -106 (fair 102)
 ## Penn State @ Kentucky  2026-12-30T20:00:00Z
 - moneyline home : -148 (fair -139)
 - moneyline away : 133 (fair 139)
