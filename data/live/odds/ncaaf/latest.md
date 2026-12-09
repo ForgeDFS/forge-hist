@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-09 16:42 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-09 18:44 UTC: 40 games, 0 props
 
 ## Navy @ Army  2026-12-12T20:00:00Z
 - moneyline home : 121 (fair 128)
@@ -58,12 +58,12 @@
 - total over 51.5: -105 (fair 103)
 - total under 51.5: -111 (fair -103)
 ## Texas Tech @ Miami Florida  2026-12-20T00:30:00Z
-- moneyline home : -272 (fair -246)
-- moneyline away : 236 (fair 246)
-- spread home -7.0: -113 (fair -104)
-- spread away 7.0: -104 (fair 104)
-- total over 64.5: -106 (fair 102)
-- total under 64.5: -110 (fair -102)
+- moneyline home : -268 (fair -243)
+- moneyline away : 233 (fair 243)
+- spread home -7.0: -111 (fair -103)
+- spread away 7.0: -105 (fair 103)
+- total over 64.5: -113 (fair -105)
+- total under 64.5: -103 (fair 105)
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
 - moneyline home : 144 (fair 150)
 - moneyline away : -160 (fair -150)
@@ -149,10 +149,10 @@
 - total over 42.5: -109 (fair -101)
 - total under 42.5: -107 (fair 101)
 ## James Madison @ Pittsburgh  2026-12-26T19:00:00Z
-- moneyline home : 122 (fair 128)
-- moneyline away : -135 (fair -128)
-- spread home 2.5: -104 (fair 104)
-- spread away -2.5: -113 (fair -104)
+- moneyline home : 133 (fair 139)
+- moneyline away : -148 (fair -139)
+- spread home 3.0: -109 (fair -101)
+- spread away -3.0: -107 (fair 101)
 - total over 51.5: -108 (fair 100)
 - total under 51.5: -108 (fair 100)
 ## Illinois @ North Carolina  2026-12-26T20:30:00Z
@@ -191,10 +191,10 @@
 - total over 45.5: -107 (fair 101)
 - total under 45.5: -109 (fair -101)
 ## Oklahoma State @ Clemson  2026-12-29T22:30:00Z
-- moneyline home : 113 (fair 118)
-- moneyline away : -125 (fair -118)
-- spread home 2.5: -111 (fair -103)
-- spread away -2.5: -105 (fair 103)
+- moneyline home : 111 (fair 116)
+- moneyline away : -123 (fair -116)
+- spread home 2.5: -113 (fair -105)
+- spread away -2.5: -103 (fair 105)
 - total over 52.0: -109 (fair -101)
 - total under 52.0: -107 (fair 101)
 ## Houston @ Oregon  2026-12-30T02:00:00Z
