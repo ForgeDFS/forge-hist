@@ -1,23 +1,23 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-09 07:02 UTC: 3 games, 172 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-09 09:47 UTC: 3 games, 172 props
 
 ## Detroit Red Wings @ New Jersey Devils  2026-12-10T00:07:00Z
-- moneyline home : -210 (fair -194)
-- moneyline away : 187 (fair 194)
-- spread home -1.5: 123 (fair 131)
-- spread away 1.5: -142 (fair -131)
+- moneyline home : -218 (fair -201)
+- moneyline away : 193 (fair 201)
+- spread home -1.5: 117 (fair 124)
+- spread away 1.5: -134 (fair -124)
 - total over 6.0: -105 (fair 101)
 - total under 6.0: -107 (fair -101)
 ## Toronto Maple Leafs @ Dallas Stars  2026-12-10T00:37:00Z
-- moneyline home : -181 (fair -169)
-- moneyline away : 162 (fair 169)
-- spread home -1.5: 139 (fair 147)
-- spread away 1.5: -161 (fair -147)
-- total over 5.5: -119 (fair -112)
-- total under 5.5: 106 (fair 112)
+- moneyline home : -184 (fair -171)
+- moneyline away : 164 (fair 171)
+- spread home -1.5: 137 (fair 145)
+- spread away 1.5: -158 (fair -145)
+- total over 6.0: 101 (fair 107)
+- total under 6.0: -113 (fair -107)
 ## San Jose Sharks @ Los Angeles Kings  2026-12-10T02:37:00Z
-- moneyline home : -207 (fair -191)
-- moneyline away : 184 (fair 191)
-- spread home -1.5: 125 (fair 132)
-- spread away 1.5: -141 (fair -132)
+- moneyline home : -208 (fair -192)
+- moneyline away : 185 (fair 192)
+- spread home -1.5: 124 (fair 130)
+- spread away 1.5: -139 (fair -130)
 - total over 6.5: 104 (fair 111)
 - total under 6.5: -119 (fair -111)
