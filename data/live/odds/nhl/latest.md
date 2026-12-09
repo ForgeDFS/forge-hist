@@ -1,4 +1,4 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-09 04:42 UTC: 4 games, 0 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-09 04:52 UTC: 4 games, 0 props
 
 ## Away Goals (10 Games) @ Home Goals (10 Games)  2026-12-09T00:06:00Z
 - moneyline home : -275 (fair -241)

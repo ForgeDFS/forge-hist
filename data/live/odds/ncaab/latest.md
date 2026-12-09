@@ -1,4 +1,4 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2026-12-09 04:42 UTC: 24 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2026-12-09 04:52 UTC: 24 games, 0 props
 
 ## Washington State @ Weber State  2026-12-09T19:00:00Z
 - moneyline home : 268 (fair 282)
