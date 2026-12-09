@@ -1,12 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-09 12:33 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-09 14:40 UTC: 40 games, 0 props
 
 ## Navy @ Army  2026-12-12T20:00:00Z
-- moneyline home : 120 (fair 128)
-- moneyline away : -138 (fair -128)
-- spread home 2.5: -107 (fair 101)
-- spread away -2.5: -109 (fair -101)
-- total over 37.0: -114 (fair -104)
-- total under 37.0: -104 (fair 104)
+- moneyline home : 121 (fair 128)
+- moneyline away : -137 (fair -128)
+- spread home 2.5: -106 (fair 101)
+- spread away -2.5: -108 (fair -101)
+- total over 37.0: -110 (fair -102)
+- total under 37.0: -106 (fair 102)
 ## Kennesaw State @ Tulsa  2026-12-15T22:30:00Z
 - moneyline home : -289 (fair -260)
 - moneyline away : 250 (fair 260)
@@ -43,12 +43,6 @@
 - total over 54.5: -108 (fair 100)
 - total under 54.5: -108 (fair 100)
 ## Indiana @ BYU  2026-12-19T01:00:00Z
-- moneyline home : -123 (fair -116)
-- moneyline away : 111 (fair 116)
-- spread home -2.0: -103 (fair 105)
-- spread away 2.0: -114 (fair -105)
-- total over 44.0: -107 (fair 101)
-- total under 44.0: -109 (fair -101)
 ## Iowa @ Tennessee  2026-12-19T17:00:00Z
 - moneyline home : -199 (fair -184)
 - moneyline away : 177 (fair 184)
