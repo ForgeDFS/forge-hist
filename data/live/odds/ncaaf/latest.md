@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-10 17:44 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-10 19:43 UTC: 40 games, 0 props
 
 ## Navy @ Army  2026-12-12T20:00:00Z
 - moneyline home : 132 (fair 139)
@@ -8,19 +8,19 @@
 - total over 37.0: -110 (fair -102)
 - total under 37.0: -106 (fair 102)
 ## Kennesaw State @ Tulsa  2026-12-15T22:30:00Z
-- moneyline home : -291 (fair -261)
-- moneyline away : 251 (fair 261)
-- spread home -7.0: -114 (fair -105)
-- spread away 7.0: -102 (fair 105)
+- moneyline home : -287 (fair -258)
+- moneyline away : 248 (fair 258)
+- spread home -7.0: -112 (fair -104)
+- spread away 7.0: -104 (fair 104)
 - total over 53.5: -109 (fair -101)
 - total under 53.5: -107 (fair 101)
 ## North Texas @ Buffalo  2026-12-16T02:00:00Z
-- moneyline home : 364 (fair 378)
-- moneyline away : -442 (fair -378)
-- spread home 11.0: -101 (fair 107)
-- spread away -11.0: -116 (fair -107)
-- total over 58.5: -108 (fair 100)
-- total under 58.5: -108 (fair 100)
+- moneyline home : 362 (fair 376)
+- moneyline away : -440 (fair -376)
+- spread home 11.0: -100 (fair 108)
+- spread away -11.0: -117 (fair -108)
+- total over 58.0: -103 (fair 105)
+- total under 58.0: -114 (fair -105)
 ## Fresno State @ South Alabama  2026-12-17T00:30:00Z
 - moneyline home : 169 (fair 176)
 - moneyline away : -189 (fair -176)
@@ -205,12 +205,12 @@
 - total over 55.5: -110 (fair -102)
 - total under 55.5: -106 (fair 102)
 ## Louisville @ Auburn  2026-12-30T16:30:00Z
-- moneyline home : -252 (fair -229)
-- moneyline away : 220 (fair 229)
-- spread home -7.0: -108 (fair 100)
-- spread away 7.0: -108 (fair 100)
-- total over 50.0: -110 (fair -102)
-- total under 50.0: -106 (fair 102)
+- moneyline home : -260 (fair -236)
+- moneyline away : 227 (fair 236)
+- spread home -7.0: -112 (fair -104)
+- spread away 7.0: -104 (fair 104)
+- total over 50.0: -109 (fair -101)
+- total under 50.0: -107 (fair 101)
 ## Penn State @ Kentucky  2026-12-30T20:00:00Z
 - moneyline home : -148 (fair -139)
 - moneyline away : 133 (fair 139)
@@ -254,10 +254,10 @@
 - total over 37.5: -108 (fair 100)
 - total under 37.5: -108 (fair 100)
 ## Memphis @ Louisiana Tech  2027-01-02T20:30:00Z
-- moneyline home : -111 (fair -105)
-- moneyline away : 100 (fair 105)
-- spread home -1.0: -107 (fair 101)
-- spread away 1.0: -109 (fair -101)
+- moneyline home : -113 (fair -108)
+- moneyline away : 103 (fair 108)
+- spread home -1.0: -110 (fair -102)
+- spread away 1.0: -106 (fair 102)
 - total over 59.5: -109 (fair -101)
 - total under 59.5: -107 (fair 101)
 ## Ohio @ North Dakota State  2027-01-02T21:30:00Z
