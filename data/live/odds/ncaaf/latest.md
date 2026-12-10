@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-10 01:13 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-10 03:13 UTC: 40 games, 0 props
 
 ## Navy @ Army  2026-12-12T20:00:00Z
 - moneyline home : 121 (fair 128)
@@ -197,10 +197,10 @@
 - total over 45.5: -107 (fair 101)
 - total under 45.5: -109 (fair -101)
 ## Oklahoma State @ Clemson  2026-12-29T22:30:00Z
-- moneyline home : 109 (fair 114)
-- moneyline away : -120 (fair -114)
-- spread home 2.5: -116 (fair -107)
-- spread away -2.5: -101 (fair 107)
+- moneyline home : 111 (fair 116)
+- moneyline away : -122 (fair -116)
+- spread home 2.5: -113 (fair -105)
+- spread away -2.5: -103 (fair 105)
 - total over 52.0: -109 (fair -101)
 - total under 52.0: -107 (fair 101)
 ## Houston @ Oregon  2026-12-30T02:00:00Z
