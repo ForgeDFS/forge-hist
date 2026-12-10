@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-09 23:13 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-10 01:13 UTC: 40 games, 0 props
 
 ## Navy @ Army  2026-12-12T20:00:00Z
 - moneyline home : 121 (fair 128)
@@ -22,10 +22,10 @@
 - total over 58.5: -108 (fair 100)
 - total under 58.5: -108 (fair 100)
 ## Fresno State @ South Alabama  2026-12-17T00:30:00Z
-- moneyline home : 185 (fair 193)
-- moneyline away : -209 (fair -193)
-- spread home 5.5: -111 (fair -103)
-- spread away -5.5: -105 (fair 103)
+- moneyline home : 169 (fair 176)
+- moneyline away : -189 (fair -176)
+- spread home 4.0: -108 (fair 100)
+- spread away -4.0: -108 (fair 100)
 - total over 55.5: -110 (fair -102)
 - total under 55.5: -106 (fair 102)
 ## Connecticut @ Florida Atlantic  2026-12-18T16:00:00Z
@@ -155,10 +155,10 @@
 - total over 42.5: -109 (fair -101)
 - total under 42.5: -107 (fair 101)
 ## James Madison @ Pittsburgh  2026-12-26T19:00:00Z
-- moneyline home : 133 (fair 139)
-- moneyline away : -148 (fair -139)
-- spread home 3.0: -109 (fair -101)
-- spread away -3.0: -107 (fair 101)
+- moneyline home : 132 (fair 138)
+- moneyline away : -147 (fair -138)
+- spread home 3.0: -110 (fair -102)
+- spread away -3.0: -106 (fair 102)
 - total over 51.5: -108 (fair 100)
 - total under 51.5: -108 (fair 100)
 ## Illinois @ North Carolina  2026-12-26T20:30:00Z
@@ -183,10 +183,10 @@
 - total over 41.5: -108 (fair 100)
 - total under 41.5: -108 (fair 100)
 ## Duke @ Arizona  2026-12-28T22:00:00Z
-- moneyline home : -197 (fair -182)
-- moneyline away : 175 (fair 182)
-- spread home -5.5: 101 (fair 109)
-- spread away 5.5: -118 (fair -109)
+- moneyline home : -205 (fair -190)
+- moneyline away : 182 (fair 190)
+- spread home -5.5: -104 (fair 104)
+- spread away 5.5: -112 (fair -104)
 - total over 51.0: -106 (fair 102)
 - total under 51.0: -110 (fair -102)
 ## East Carolina @ South Carolina  2026-12-29T19:00:00Z
@@ -197,10 +197,10 @@
 - total over 45.5: -107 (fair 101)
 - total under 45.5: -109 (fair -101)
 ## Oklahoma State @ Clemson  2026-12-29T22:30:00Z
-- moneyline home : 111 (fair 116)
-- moneyline away : -123 (fair -116)
-- spread home 2.5: -113 (fair -105)
-- spread away -2.5: -103 (fair 105)
+- moneyline home : 109 (fair 114)
+- moneyline away : -120 (fair -114)
+- spread home 2.5: -116 (fair -107)
+- spread away -2.5: -101 (fair 107)
 - total over 52.0: -109 (fair -101)
 - total under 52.0: -107 (fair 101)
 ## Houston @ Oregon  2026-12-30T02:00:00Z
