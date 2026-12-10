@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-10 05:44 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-10 08:25 UTC: 40 games, 0 props
 
 ## Navy @ Army  2026-12-12T20:00:00Z
 - moneyline home : 121 (fair 128)
@@ -33,8 +33,8 @@
 - moneyline away : -145 (fair -137)
 - spread home 3.0: -117 (fair -108)
 - spread away -3.0: 100 (fair 108)
-- total over 65.5: -110 (fair -102)
-- total under 65.5: -106 (fair 102)
+- total over 65.5: -104 (fair 104)
+- total under 65.5: -112 (fair -104)
 ## Cincinnati @ Alabama  2026-12-18T19:30:00Z
 - moneyline home : -549 (fair -455)
 - moneyline away : 438 (fair 455)
