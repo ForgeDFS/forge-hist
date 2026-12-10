@@ -1,0 +1,40 @@
+name: watch
+# (2026-12-10, Drew: "I have to wait 15 minutes before it will produce my lineups? That should not be.") Every 20 s: if FORGE has a request
+# the relay has not started on yet -- a FORGE LINEUPS / entries / refill commit on forge-os main (owner path) or an open "forge-req" issue
+# (FORGE accounts) -- and no relay run is waiting, start relay.yml now (mode=request: an ordinary tick that does not hand off the chain).
+# Never starts one while a relay run is queued (a newer queued run would cancel it). Prints times only. One copy at a time, ~5 h each.
+on:
+  schedule:
+    - cron: "3 14,19 * * *"
+    - cron: "3 0 * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [".github/workflows/watch.yml"]
+concurrency: { group: watch, cancel-in-progress: true }
+permissions: { actions: write, contents: read }
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    steps:
+      - env: { GH_TOKEN: "${{ github.token }}", OS_TOKEN: "${{ secrets.FORGE_OS_TOKEN }}", R: "${{ github.repository }}" }
+        run: |
+          set +e; END=$(( $(date +%s) + 300*60 )); LAST=0
+          while [ "$(date +%s)" -lt "$END" ]; do
+            SINCE=$(date -u -d '3 hours ago' +%FT%TZ)
+            # newest request time: owner-path commits + open account request issues (needs Issues: read on FORGE_OS_TOKEN)
+            C=$(GH_TOKEN="$OS_TOKEN" gh api "repos/ForgeDFS/forge-os/commits?per_page=30&since=$SINCE" -q '[.[]|select(.commit.message|test("^(FORGE LINEUPS |entries to fill: |fill earlier upload )"))|.commit.committer.date]|max // ""' 2>/dev/null)
+            I=$(GH_TOKEN="$OS_TOKEN" gh api "repos/ForgeDFS/forge-os/issues?state=open&per_page=50" -q '[.[]|select(.title|startswith("forge-req "))|.created_at]|max // ""' 2>/dev/null)
+            NEW=$(printf '%s\n%s\n' "$C" "$I" | sort | tail -1)
+            if [ -n "$NEW" ]; then
+              Q=$(gh run list -R "$R" -w relay.yml -L 6 --json status -q '[.[]|select(.status=="queued" or .status=="pending" or .status=="waiting" or .status=="requested")]|length' 2>/dev/null)
+              S=$(gh run list -R "$R" -w relay.yml -L 6 --json status,startedAt -q '[.[]|select(.status=="in_progress" or .status=="completed")|.startedAt]|max // "1970-01-01T00:00:00Z"' 2>/dev/null)
+              # a run that started at least 60 s after the request cloned it; otherwise the request still needs a run
+              if [ "${Q:-1}" = "0" ] && [ $(( $(date -u -d "$NEW" +%s) + 60 )) -gt "$(date -u -d "${S:-1970-01-01T00:00:00Z}" +%s)" ] && [ $(( $(date +%s) - LAST )) -ge 90 ]; then
+                gh api -X POST "repos/$R/actions/workflows/relay.yml/dispatches" -f ref=main -f "inputs[mode]=request" > /dev/null && { LAST=$(date +%s); echo "$(date -u +%H:%M:%SZ) relay started for a request made $NEW"; }
+              fi
+            fi
+            sleep 20
+          done
+          H=$((10#$(date -u +%H))); if [ $H -ge 14 ] || [ $H -lt 5 ]; then gh api -X POST "repos/$R/actions/workflows/watch.yml/dispatches" -f ref=main > /dev/null && echo "next copy started"; fi
