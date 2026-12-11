@@ -1,5 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-11 09:58 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-11 12:47 UTC: 41 games, 0 props
 
+## Mercer @ Montana State  2026-12-12T02:00:00Z
+- moneyline home : -935 (fair -561)
+- moneyline away : 521 (fair 561)
+- spread home -17.5: -104 (fair 107)
+- spread away 17.5: -119 (fair -107)
+- total over 53.5: -109 (fair 101)
+- total under 53.5: -111 (fair -101)
 ## Navy @ Army  2026-12-12T20:00:00Z
 - moneyline home : 132 (fair 139)
 - moneyline away : -149 (fair -139)
