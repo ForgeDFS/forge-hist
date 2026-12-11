@@ -1,8 +1,8 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-11 19:02 UTC: 41 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-11 21:01 UTC: 41 games, 0 props
 
 ## Mercer @ Montana State  2026-12-12T02:00:00Z
-- moneyline home : -997 (fair -611)
-- moneyline away : 572 (fair 611)
+- moneyline home : -993 (fair -610)
+- moneyline away : 571 (fair 610)
 - spread home -17.5: -120 (fair -109)
 - spread away 17.5: -101 (fair 109)
 - total over 56.5: -111 (fair -101)
@@ -15,10 +15,10 @@
 - total over 37.0: -107 (fair 101)
 - total under 37.0: -109 (fair -101)
 ## Kennesaw State @ Tulsa  2026-12-15T22:30:00Z
-- moneyline home : -285 (fair -256)
-- moneyline away : 246 (fair 256)
-- spread home -7.0: -111 (fair -103)
-- spread away 7.0: -105 (fair 103)
+- moneyline home : -263 (fair -238)
+- moneyline away : 229 (fair 238)
+- spread home -7.0: -101 (fair 106)
+- spread away 7.0: -115 (fair -106)
 - total over 53.5: -111 (fair -103)
 - total under 53.5: -105 (fair 103)
 ## North Texas @ Buffalo  2026-12-16T02:00:00Z
@@ -50,10 +50,10 @@
 - total over 54.5: -108 (fair 100)
 - total under 54.5: -108 (fair 100)
 ## Indiana @ BYU  2026-12-19T01:00:00Z
-- moneyline home : -126 (fair -119)
-- moneyline away : 114 (fair 119)
-- spread home -1.0: -118 (fair -109)
-- spread away 1.0: 101 (fair 109)
+- moneyline home : -125 (fair -118)
+- moneyline away : 113 (fair 118)
+- spread home -1.0: -117 (fair -108)
+- spread away 1.0: -100 (fair 108)
 - total over 44.0: -107 (fair 101)
 - total under 44.0: -109 (fair -101)
 ## Iowa @ Tennessee  2026-12-19T17:00:00Z
@@ -204,6 +204,12 @@
 - total over 45.5: -107 (fair 101)
 - total under 45.5: -109 (fair -101)
 ## Oklahoma State @ Clemson  2026-12-29T22:30:00Z
+- moneyline home : -113 (fair -107)
+- moneyline away : 102 (fair 107)
+- spread home -1.0: -110 (fair -102)
+- spread away 1.0: -106 (fair 102)
+- total over 52.0: -108 (fair 100)
+- total under 52.0: -108 (fair 100)
 ## Houston @ Oregon  2026-12-30T02:00:00Z
 - moneyline home : -183 (fair -171)
 - moneyline away : 164 (fair 171)
@@ -244,8 +250,8 @@
 - moneyline away : -106 (fair -101)
 - spread home 1.0: -115 (fair -106)
 - spread away -1.0: -101 (fair 106)
-- total over 61.0: -110 (fair -102)
-- total under 61.0: -106 (fair 102)
+- total over 60.5: -110 (fair -102)
+- total under 60.5: -106 (fair 102)
 ## Baylor @ Missouri  2027-01-01T00:30:00Z
 - moneyline home : -154 (fair -145)
 - moneyline away : 139 (fair 145)
