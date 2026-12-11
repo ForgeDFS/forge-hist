@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-11 08:00 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-11 09:58 UTC: 40 games, 0 props
 
 ## Navy @ Army  2026-12-12T20:00:00Z
 - moneyline home : 132 (fair 139)
