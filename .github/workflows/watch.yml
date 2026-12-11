@@ -4,7 +4,7 @@ name: watch
 # an open "forge-req" issue (FORGE accounts) or a FORGE LINEUPS / entries / refill commit on forge-os main (owner path) -- and running it at
 # once with forge-os tools/pulse_run.sh requests (account intake + tools/forge_requests.py = the production build/fill + commit + publish).
 # Progress for the page: forge-lab branch reqstatus (request id, state, times). The scheduled relay keeps everything else and only takes a
-# request this worker has not taken within 10 minutes (FORGE_REQ_MIN_AGE_MIN=10). One worker at a time; each copy ~5.6 h, then the next.
+# request this worker has not taken within 10 minutes (FORGE_REQ_MIN_AGE_MIN=10). One worker at a time; each copy ~2.8 h, then the next.
 on:
   schedule:
     - cron: "11,41 * * * *"
@@ -17,14 +17,14 @@ permissions: { actions: write, contents: read }
 jobs:
   worker:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 200   # (2026-12-11, Drew-approved) <= 210: post-lock observer bound of the production-record grace model (tools/external_writers.py)
     steps:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: work
         env: { OS_TOKEN: "${{ secrets.FORGE_OS_TOKEN }}", HIST_TOKEN: "${{ github.token }}", R: "${{ github.repository }}" }
         run: |
-          set +e; END=$(( $(date +%s) + 335*60 ))
+          set +e; END=$(( $(date +%s) + 165*60 ))   # setup (~3) + loop 165 + a last request (capped 30 min by timeout 1800) < job limit 200
           if [ -z "$OS_TOKEN" ]; then echo "secret FORGE_OS_TOKEN not set"; exit 0; fi
           export GH_TOKEN="$OS_TOKEN"
           { git clone -q --depth 1 "https://x-access-token:${OS_TOKEN}@github.com/ForgeDFS/forge-os.git" fo
