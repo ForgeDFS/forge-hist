@@ -1,12 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-11 14:59 UTC: 41 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-11 16:59 UTC: 41 games, 0 props
 
 ## Mercer @ Montana State  2026-12-12T02:00:00Z
-- moneyline home : -912 (fair -576)
-- moneyline away : 539 (fair 576)
-- spread home -17.5: -103 (fair 107)
-- spread away 17.5: -118 (fair -107)
-- total over 53.5: -109 (fair 101)
-- total under 53.5: -111 (fair -101)
+- moneyline home : -947 (fair -591)
+- moneyline away : 553 (fair 591)
+- spread home -17.5: -111 (fair -101)
+- spread away 17.5: -109 (fair 101)
+- total over 55.5: -110 (fair 100)
+- total under 55.5: -110 (fair 100)
 ## Navy @ Army  2026-12-12T20:00:00Z
 - moneyline home : 132 (fair 139)
 - moneyline away : -149 (fair -139)
@@ -72,10 +72,10 @@
 - total over 64.5: -110 (fair -102)
 - total under 64.5: -106 (fair 102)
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
-- moneyline home : 148 (fair 154)
-- moneyline away : -165 (fair -154)
-- spread home 3.0: -101 (fair 107)
-- spread away -3.0: -116 (fair -107)
+- moneyline home : 154 (fair 161)
+- moneyline away : -172 (fair -161)
+- spread home 3.5: -114 (fair -105)
+- spread away -3.5: -103 (fair 105)
 - total over 53.0: -107 (fair 101)
 - total under 53.0: -109 (fair -101)
 ## Western Michigan @ Texas State  2026-12-21T19:30:00Z
@@ -100,19 +100,19 @@
 - total over 51.5: -101 (fair 107)
 - total under 51.5: -116 (fair -107)
 ## Arizona State @ Washington  2026-12-23T01:30:00Z
-- moneyline home : -208 (fair -192)
-- moneyline away : 185 (fair 192)
-- spread home -5.0: -113 (fair -104)
-- spread away 5.0: -104 (fair 104)
+- moneyline home : -213 (fair -197)
+- moneyline away : 189 (fair 197)
+- spread home -5.0: -115 (fair -106)
+- spread away 5.0: -101 (fair 106)
 - total over 50.0: -108 (fair 100)
 - total under 50.0: -108 (fair 100)
 ## UL Lafayette @ Jacksonville State  2026-12-23T19:00:00Z
-- moneyline home : 120 (fair 125)
-- moneyline away : -132 (fair -125)
-- spread home 2.5: -104 (fair 104)
-- spread away -2.5: -112 (fair -104)
-- total over 51.5: -102 (fair 105)
-- total under 51.5: -114 (fair -105)
+- moneyline home : 119 (fair 124)
+- moneyline away : -131 (fair -124)
+- spread home 2.5: -105 (fair 103)
+- spread away -2.5: -111 (fair -103)
+- total over 51.5: -101 (fair 107)
+- total under 51.5: -116 (fair -107)
 ## UTSA @ Air Force  2026-12-23T22:30:00Z
 - moneyline home : -306 (fair -274)
 - moneyline away : 263 (fair 274)
@@ -206,10 +206,10 @@
 - total over 55.5: -110 (fair -102)
 - total under 55.5: -106 (fair 102)
 ## Louisville @ Auburn  2026-12-30T16:30:00Z
-- moneyline home : -260 (fair -236)
-- moneyline away : 227 (fair 236)
-- spread home -7.0: -112 (fair -104)
-- spread away 7.0: -104 (fair 104)
+- moneyline home : -265 (fair -240)
+- moneyline away : 231 (fair 240)
+- spread home -7.0: -115 (fair -106)
+- spread away 7.0: -101 (fair 106)
 - total over 50.0: -109 (fair -101)
 - total under 50.0: -107 (fair 101)
 ## Penn State @ Kentucky  2026-12-30T20:00:00Z
@@ -241,12 +241,12 @@
 - total over 58.5: -107 (fair 101)
 - total under 58.5: -109 (fair -101)
 ## Baylor @ Missouri  2027-01-01T00:30:00Z
-- moneyline home : -162 (fair -152)
-- moneyline away : 146 (fair 152)
-- spread home -3.5: -104 (fair 104)
-- spread away 3.5: -112 (fair -104)
-- total over 42.0: -107 (fair 101)
-- total under 42.0: -109 (fair -101)
+- moneyline home : -154 (fair -145)
+- moneyline away : 139 (fair 145)
+- spread home -3.0: -114 (fair -105)
+- spread away 3.0: -103 (fair 105)
+- total over 42.0: -108 (fair 100)
+- total under 42.0: -109 (fair -100)
 ## Oklahoma @ Wisconsin  2027-01-02T17:00:00Z
 - moneyline home : 166 (fair 173)
 - moneyline away : -186 (fair -173)
@@ -255,12 +255,6 @@
 - total over 37.5: -108 (fair 100)
 - total under 37.5: -108 (fair 100)
 ## Memphis @ Louisiana Tech  2027-01-02T20:30:00Z
-- moneyline home : -113 (fair -108)
-- moneyline away : 103 (fair 108)
-- spread home -1.0: -110 (fair -102)
-- spread away 1.0: -106 (fair 102)
-- total over 59.5: -109 (fair -101)
-- total under 59.5: -107 (fair 101)
 ## Ohio @ North Dakota State  2027-01-02T21:30:00Z
 - moneyline home : -435 (fair -373)
 - moneyline away : 359 (fair 373)
