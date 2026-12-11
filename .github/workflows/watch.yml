@@ -1,40 +1,50 @@
 name: watch
-# (2026-12-10, Drew: "I have to wait 15 minutes before it will produce my lineups? That should not be.") Every 20 s: if FORGE has a request
-# the relay has not started on yet -- a FORGE LINEUPS / entries / refill commit on forge-os main (owner path) or an open "forge-req" issue
-# (FORGE accounts) -- and no relay run is waiting, start relay.yml now (mode=request: an ordinary tick that does not hand off the chain).
-# Never starts one while a relay run is queued (a newer queued run would cancel it). Prints times only. One copy at a time, ~5 h each.
+# (2026-12-10, Drew: "Clicking FORGE LINEUPS must trigger execution immediately ... The scheduled relay must not be a prerequisite.")
+# The on-demand FORGE worker: a warm runner (forge-os cloned and dependencies installed ONCE), checking every 10 s for a new FORGE request --
+# an open "forge-req" issue (FORGE accounts) or a FORGE LINEUPS / entries / refill commit on forge-os main (owner path) -- and running it at
+# once with forge-os tools/pulse_run.sh requests (account intake + tools/forge_requests.py = the production build/fill + commit + publish).
+# Progress for the page: forge-lab branch reqstatus (request id, state, times). The scheduled relay keeps everything else and only takes a
+# request this worker has not taken within 10 minutes (FORGE_REQ_MIN_AGE_MIN=10). One worker at a time; each copy ~5.6 h, then the next.
 on:
   schedule:
-    - cron: "3 14,19 * * *"
-    - cron: "3 0 * * *"
+    - cron: "11,41 * * * *"
   workflow_dispatch: {}
   push:
     branches: [main]
     paths: [".github/workflows/watch.yml"]
-concurrency: { group: watch, cancel-in-progress: true }
+concurrency: { group: watch, cancel-in-progress: false }
 permissions: { actions: write, contents: read }
 jobs:
-  watch:
+  worker:
     runs-on: ubuntu-latest
-    timeout-minutes: 320
+    timeout-minutes: 350
     steps:
-      - env: { GH_TOKEN: "${{ github.token }}", OS_TOKEN: "${{ secrets.FORGE_OS_TOKEN }}", R: "${{ github.repository }}" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: work
+        env: { OS_TOKEN: "${{ secrets.FORGE_OS_TOKEN }}", HIST_TOKEN: "${{ github.token }}", R: "${{ github.repository }}" }
         run: |
-          set +e; END=$(( $(date +%s) + 300*60 )); LAST=0
+          set +e; END=$(( $(date +%s) + 335*60 ))
+          if [ -z "$OS_TOKEN" ]; then echo "secret FORGE_OS_TOKEN not set"; exit 0; fi
+          export GH_TOKEN="$OS_TOKEN"
+          { git clone -q --depth 1 "https://x-access-token:${OS_TOKEN}@github.com/ForgeDFS/forge-os.git" fo
+            git clone -q --depth 1 --filter=blob:none --sparse https://github.com/ForgeDFS/forge-hist fh && git -C fh sparse-checkout set data/live
+            git -C fo config user.name "Claude"; git -C fo config user.email "noreply@anthropic.com"
+            (cd fo && pip install -q -r .github/requirements-pulse.txt cryptography requests)
+            gh api repos/ForgeDFS/forge-lab/git/ref/heads/reqstatus > /dev/null 2>&1 || gh api -X POST repos/ForgeDFS/forge-lab/git/refs -f ref=refs/heads/reqstatus -f sha="$(gh api repos/ForgeDFS/forge-lab/git/ref/heads/main -q .object.sha)" > /dev/null
+          } > /dev/null 2>&1
+          echo "$(date -u +%H:%M:%SZ) worker ready"
+          LAST=$(date -u -d '30 minutes ago' +%FT%TZ); TRIED=0
           while [ "$(date +%s)" -lt "$END" ]; do
-            SINCE=$(date -u -d '3 hours ago' +%FT%TZ)
-            # newest request time: owner-path commits + open account request issues (needs Issues: read on FORGE_OS_TOKEN)
-            C=$(GH_TOKEN="$OS_TOKEN" gh api "repos/ForgeDFS/forge-os/commits?per_page=30&since=$SINCE" -q '[.[]|select(.commit.message|test("^(FORGE LINEUPS |entries to fill: |fill earlier upload )"))|.commit.committer.date]|max // ""' 2>/dev/null)
-            I=$(GH_TOKEN="$OS_TOKEN" gh api "repos/ForgeDFS/forge-os/issues?state=open&per_page=50" -q '[.[]|select(.title|startswith("forge-req "))|.created_at]|max // ""' 2>/dev/null)
-            NEW=$(printf '%s\n%s\n' "$C" "$I" | sort | tail -1)
-            if [ -n "$NEW" ]; then
-              Q=$(gh run list -R "$R" -w relay.yml -L 6 --json status -q '[.[]|select(.status=="queued" or .status=="pending" or .status=="waiting" or .status=="requested")]|length' 2>/dev/null)
-              S=$(gh run list -R "$R" -w relay.yml -L 6 --json status,startedAt -q '[.[]|select(.status=="in_progress" or .status=="completed")|.startedAt]|max // "1970-01-01T00:00:00Z"' 2>/dev/null)
-              # a run that started at least 60 s after the request cloned it; otherwise the request still needs a run
-              if [ "${Q:-1}" = "0" ] && [ $(( $(date -u -d "$NEW" +%s) + 60 )) -gt "$(date -u -d "${S:-1970-01-01T00:00:00Z}" +%s)" ] && [ $(( $(date +%s) - LAST )) -ge 90 ]; then
-                gh api -X POST "repos/$R/actions/workflows/relay.yml/dispatches" -f ref=main -f "inputs[mode]=request" > /dev/null && { LAST=$(date +%s); echo "$(date -u +%H:%M:%SZ) relay started for a request made $NEW"; }
-              fi
+            C=$(gh api "repos/ForgeDFS/forge-os/commits?per_page=30&since=$(date -u -d '2 hours ago' +%FT%TZ)" -q '[.[]|select(.commit.message|test("^(FORGE LINEUPS |entries to fill: |fill earlier upload )"))|.commit.committer.date]|max // ""' 2>/dev/null)
+            I=$(gh api "repos/ForgeDFS/forge-os/issues?state=open&per_page=50" -q '[.[]|select(.title|startswith("forge-req "))]|length' 2>/dev/null)
+            NEWC=0; [ -n "$C" ] && [ "$(date -u -d "$C" +%s)" -gt "$(date -u -d "$LAST" +%s)" ] && NEWC=1
+            WAITI=0; [ "${I:-0}" -gt 0 ] && [ $(( $(date +%s) - TRIED )) -ge 60 ] && WAITI=1
+            if [ "$NEWC" = 1 ] || [ "$WAITI" = 1 ]; then
+              S=$(date -u +%FT%TZ); TRIED=$(date +%s)
+              { cd fo && git fetch -q origin main && git reset -q --hard origin/main && FORGE_HIST_DIR="$GITHUB_WORKSPACE/fh" timeout 1800 bash tools/pulse_run.sh requests; cd "$GITHUB_WORKSPACE"; } > /dev/null 2>&1
+              echo "$(date -u +%H:%M:%SZ) requests handled (picked up $S; owner commit ${C:-none}, open account requests ${I:-0})"; LAST="$S"
             fi
-            sleep 20
+            sleep 10
           done
-          H=$((10#$(date -u +%H))); if [ $H -ge 14 ] || [ $H -lt 5 ]; then gh api -X POST "repos/$R/actions/workflows/watch.yml/dispatches" -f ref=main > /dev/null && echo "next copy started"; fi
+          GH_TOKEN="$HIST_TOKEN" gh api -X POST "repos/$R/actions/workflows/watch.yml/dispatches" -f ref=main > /dev/null && echo "next worker started"

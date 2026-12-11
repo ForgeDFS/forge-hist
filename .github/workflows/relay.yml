@@ -26,6 +26,7 @@ jobs:
           EV: ${{ github.event_name }}
           SCHED: ${{ github.event.schedule }}
           IN_MODE: ${{ github.event.inputs.mode }}
+          FORGE_REQ_MIN_AGE_MIN: "10"   # (2026-12-10) new FORGE requests belong to the on-demand worker (watch.yml); the relay takes one only after 10 min
         run: |
           if [ -z "$GH_TOKEN" ]; then echo "secret FORGE_OS_TOKEN not set"; exit 0; fi
           MODE=tick; [ "$EV" = "workflow_dispatch" ] && MODE="${IN_MODE:-drop}"; [ "$MODE" = request ] && MODE=tick; [ "$EV" = "push" ] && MODE=drop; [ "$SCHED" = "5 14,17,20 * * *" ] && MODE=drop
