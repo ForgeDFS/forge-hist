@@ -1,10 +1,10 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-11 12:47 UTC: 41 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-11 14:59 UTC: 41 games, 0 props
 
 ## Mercer @ Montana State  2026-12-12T02:00:00Z
-- moneyline home : -935 (fair -561)
-- moneyline away : 521 (fair 561)
-- spread home -17.5: -104 (fair 107)
-- spread away 17.5: -119 (fair -107)
+- moneyline home : -912 (fair -576)
+- moneyline away : 539 (fair 576)
+- spread home -17.5: -103 (fair 107)
+- spread away 17.5: -118 (fair -107)
 - total over 53.5: -109 (fair 101)
 - total under 53.5: -111 (fair -101)
 ## Navy @ Army  2026-12-12T20:00:00Z
@@ -15,12 +15,12 @@
 - total over 37.0: -109 (fair -101)
 - total under 37.0: -107 (fair 101)
 ## Kennesaw State @ Tulsa  2026-12-15T22:30:00Z
-- moneyline home : -287 (fair -258)
-- moneyline away : 248 (fair 258)
-- spread home -7.0: -112 (fair -104)
-- spread away 7.0: -104 (fair 104)
-- total over 53.5: -109 (fair -101)
-- total under 53.5: -107 (fair 101)
+- moneyline home : -285 (fair -256)
+- moneyline away : 246 (fair 256)
+- spread home -7.0: -111 (fair -103)
+- spread away 7.0: -105 (fair 103)
+- total over 53.5: -111 (fair -103)
+- total under 53.5: -105 (fair 103)
 ## North Texas @ Buffalo  2026-12-16T02:00:00Z
 - moneyline home : 362 (fair 376)
 - moneyline away : -440 (fair -376)
