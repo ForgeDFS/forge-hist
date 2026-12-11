@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-10 23:59 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-11 02:07 UTC: 40 games, 0 props
 
 ## Navy @ Army  2026-12-12T20:00:00Z
 - moneyline home : 132 (fair 139)
@@ -106,6 +106,12 @@
 - total over 50.0: -108 (fair 100)
 - total under 50.0: -108 (fair 100)
 ## UL Lafayette @ Jacksonville State  2026-12-23T19:00:00Z
+- moneyline home : 120 (fair 125)
+- moneyline away : -132 (fair -125)
+- spread home 2.5: -104 (fair 104)
+- spread away -2.5: -112 (fair -104)
+- total over 51.5: -102 (fair 105)
+- total under 51.5: -114 (fair -105)
 ## UTSA @ Air Force  2026-12-23T22:30:00Z
 - moneyline home : -306 (fair -274)
 - moneyline away : 263 (fair 274)
