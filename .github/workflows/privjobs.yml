@@ -1,0 +1,44 @@
+name: privjobs
+# (2026-12-11, Drew: "Find and implement a permanent, no-cost fallback for every essential FORGE workflow currently failing in the private
+# forge-os repository.") GitHub no longer starts Actions jobs in the private repo forge-os (billing block since 2026-12-07 22:32Z); public-repo
+# minutes are free. This job runs forge-os's private DATA workflows from their own files (forge-os tools/privjobs.py): standings ingest
+# (tick.yml + ingest.yml) whenever inbox/standings holds files, and the request jobs (fetch_now, dk_backfill, dk_results_probe, learn,
+# nba_logs, nba_fetch, probe_odds) whenever their request file gets a new commit. It never runs a production-record writer.
+# Every 10 min (relaynext.yml restarts it when GitHub skips the cron); `.github/privjobs_now` push or workflow_dispatch runs it at once.
+# Public logs show nothing but ok / failed: all output goes to /dev/null; the run log and status are in forge-os requests/privjobs/ (private).
+on:
+  schedule: [{ cron: "3,13,23,33,43,53 * * * *" }]
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [".github/privjobs_now"]
+concurrency: { group: privjobs, cancel-in-progress: false }
+permissions: { contents: read }
+jobs:
+  privjobs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: run
+        env:
+          GH_TOKEN: ${{ secrets.FORGE_OS_TOKEN }}
+          ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+          PRIVJOBS_RUN_ID: ${{ github.run_id }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "secret FORGE_OS_TOKEN not set"; exit 1; fi
+          R=1; D=""
+          {
+            pip install -q pyyaml
+            git clone -q --depth 1 --filter=blob:none --sparse "https://x-access-token:${GH_TOKEN}@github.com/ForgeDFS/forge-os.git" probe \
+              && git -C probe sparse-checkout set tools inbox/standings requests/privjobs .github/workflows \
+              && D=$(cd probe && python3 tools/privjobs.py due --api) && R=0
+            if [ "$R" = 0 ] && [ -n "$D" ]; then
+              R=1
+              git clone -q --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/ForgeDFS/forge-os.git" fo \
+                && sudo mkdir -p /home/claude && sudo chown "$USER" /home/claude && ln -sfn "$GITHUB_WORKSPACE/fo" /home/claude/forge \
+                && bash fo/tools/privjobs_run.sh && R=0
+            fi
+          } > /dev/null 2>&1
+          if [ "$R" = 0 ]; then echo "privjobs: ok ($( [ -n "$D" ] && echo "$D" | wc -l || echo 0 ) job(s) due)"; else echo "privjobs: FAILED (details: forge-os requests/privjobs/status.json)"; exit 1; fi
