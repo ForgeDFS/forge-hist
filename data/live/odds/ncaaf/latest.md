@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-10 21:43 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-10 23:59 UTC: 40 games, 0 props
 
 ## Navy @ Army  2026-12-12T20:00:00Z
 - moneyline home : 132 (fair 139)
@@ -57,10 +57,10 @@
 - total over 37.0: -104 (fair 104)
 - total under 37.0: -112 (fair -104)
 ## Boise State @ Texas  2026-12-19T20:30:00Z
-- moneyline home : -1296 (fair -911)
-- moneyline away : 881 (fair 911)
-- spread home -20.5: -110 (fair -102)
-- spread away 20.5: -106 (fair 102)
+- moneyline home : -1277 (fair -900)
+- moneyline away : 871 (fair 900)
+- spread home -20.5: -107 (fair 101)
+- spread away 20.5: -109 (fair -101)
 - total over 51.5: -105 (fair 103)
 - total under 51.5: -111 (fair -103)
 ## Texas Tech @ Miami Florida  2026-12-20T00:30:00Z
@@ -71,10 +71,10 @@
 - total over 64.5: -110 (fair -102)
 - total under 64.5: -106 (fair 102)
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
-- moneyline home : 144 (fair 150)
-- moneyline away : -160 (fair -150)
-- spread home 3.0: -104 (fair 104)
-- spread away -3.0: -112 (fair -104)
+- moneyline home : 148 (fair 154)
+- moneyline away : -165 (fair -154)
+- spread home 3.0: -101 (fair 107)
+- spread away -3.0: -116 (fair -107)
 - total over 53.0: -107 (fair 101)
 - total under 53.0: -109 (fair -101)
 ## Western Michigan @ Texas State  2026-12-21T19:30:00Z
@@ -106,12 +106,6 @@
 - total over 50.0: -108 (fair 100)
 - total under 50.0: -108 (fair 100)
 ## UL Lafayette @ Jacksonville State  2026-12-23T19:00:00Z
-- moneyline home : -114 (fair -108)
-- moneyline away : 103 (fair 108)
-- spread home -1.0: -108 (fair 100)
-- spread away 1.0: -108 (fair 100)
-- total over 51.5: -111 (fair -102)
-- total under 51.5: -106 (fair 102)
 ## UTSA @ Air Force  2026-12-23T22:30:00Z
 - moneyline home : -306 (fair -274)
 - moneyline away : 263 (fair 274)
@@ -240,10 +234,10 @@
 - total over 58.5: -107 (fair 101)
 - total under 58.5: -109 (fair -101)
 ## Baylor @ Missouri  2027-01-01T00:30:00Z
-- moneyline home : -168 (fair -157)
-- moneyline away : 151 (fair 157)
-- spread home -3.5: -107 (fair 101)
-- spread away 3.5: -109 (fair -101)
+- moneyline home : -162 (fair -152)
+- moneyline away : 146 (fair 152)
+- spread home -3.5: -104 (fair 104)
+- spread away 3.5: -112 (fair -104)
 - total over 42.0: -107 (fair 101)
 - total under 42.0: -109 (fair -101)
 ## Oklahoma @ Wisconsin  2027-01-02T17:00:00Z
