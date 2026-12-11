@@ -1,28 +1,63 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2026-12-11 02:07 UTC: 4 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2026-12-11 04:12 UTC: 9 games, 0 props
 
-## Nicholls State @ Rice  2026-12-11T01:00:00Z
-- moneyline home : -863 (fair -630)
-- moneyline away : 603 (fair 630)
-- spread home -12.5: -110 (fair -101)
-- spread away 12.5: -107 (fair 101)
-- total over 146.0: -111 (fair -101)
-- total under 146.0: -109 (fair 101)
-## NC Asheville @ St. Thomas  2026-12-11T01:00:00Z
-- moneyline home : -638 (fair -497)
-- moneyline away : 475 (fair 497)
-- spread home -11.0: -103 (fair 105)
-- spread away 11.0: -114 (fair -105)
-- total over 153.0: -118 (fair -107)
-- total under 153.0: -103 (fair 107)
-## CS Fullerton @ Idaho State  2026-12-11T02:00:00Z
+## Denver @ Texas San Antonio  2026-12-11T17:00:00Z
+- moneyline home : -155 (fair -141)
+- moneyline away : 132 (fair 141)
+- spread home -2.5: -118 (fair -109)
+- spread away 2.5: 101 (fair 109)
+- total over 146.5: -109 (fair 101)
+- total under 146.5: -111 (fair -101)
+## NC Greensboro @ NC State  2026-12-12T00:00:00Z
+- spread home -24.5: -113 (fair -105)
+- spread away 24.5: -103 (fair 105)
+- total over 152.0: -109 (fair 101)
+- total under 152.0: -111 (fair -101)
+## Tennessee State @ Western Illinois  2026-12-12T00:00:00Z
+- moneyline home : 552 (fair 577)
+- moneyline away : -771 (fair -577)
+- spread home 12.0: -114 (fair -105)
+- spread away -12.0: -103 (fair 105)
+- total over 144.5: -109 (fair 101)
+- total under 144.5: -111 (fair -101)
+## Tennessee @ Purdue  2026-12-12T01:00:00Z
+- moneyline home : 108 (fair 116)
+- moneyline away : -126 (fair -116)
+- spread home 2.0: -112 (fair -104)
+- spread away -2.0: -104 (fair 104)
+- total over 136.0: -112 (fair -102)
+- total under 136.0: -108 (fair 102)
+## Grand Canyon @ Memphis  2026-12-12T01:00:00Z
+- moneyline home : -120 (fair -111)
+- moneyline away : 103 (fair 111)
+- spread home -1.5: -108 (fair 100)
+- spread away 1.5: -108 (fair 100)
+- total over 160.0: -107 (fair 103)
+- total under 160.0: -113 (fair -103)
+## Wyoming @ Colorado State  2026-12-12T01:00:00Z
 - moneyline home : -106 (fair 102)
 - moneyline away : -110 (fair -102)
-- spread home 1.0: -111 (fair -103)
-- spread away -1.0: -105 (fair 103)
-- total over 167.0: -108 (fair 102)
-- total under 167.0: -112 (fair -102)
-## SE Louisiana @ California  2026-12-11T03:00:00Z
-- spread home -19.0: -105 (fair 103)
-- spread away 19.0: -111 (fair -103)
-- total over 143.0: -107 (fair 103)
-- total under 143.0: -113 (fair -103)
+- spread home -1.0: -101 (fair 106)
+- spread away 1.0: -115 (fair -106)
+- total over 149.0: -114 (fair -104)
+- total under 149.0: -106 (fair 104)
+## Wichita State @ Kansas State  2026-12-12T01:30:00Z
+- moneyline home : 248 (fair 261)
+- moneyline away : -302 (fair -261)
+- spread home 7.0: -105 (fair 103)
+- spread away -7.0: -111 (fair -103)
+- total over 155.0: -107 (fair 103)
+- total under 155.0: -113 (fair -103)
+## Northern Iowa @ Cal Irvine  2026-12-12T03:00:00Z
+- moneyline home : -681 (fair -524)
+- moneyline away : 501 (fair 524)
+- spread home -11.0: -114 (fair -105)
+- spread away 11.0: -103 (fair 105)
+- total over 146.0: -110 (fair 100)
+- total under 146.0: -110 (fair 100)
+## Montana State @ San Diego State  2026-12-12T03:00:00Z
+- moneyline home : -1250 (fair -822)
+- moneyline away : 788 (fair 822)
+- spread home -14.0: -110 (fair -102)
+- spread away 14.0: -106 (fair 102)
+- total over 146.0: -112 (fair -102)
+- total under 146.0: -108 (fair 102)
