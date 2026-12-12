@@ -1,12 +1,19 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-11 23:42 UTC: 41 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-12 01:42 UTC: 42 games, 0 props
 
 ## Mercer @ Montana State  2026-12-12T02:00:00Z
-- moneyline home : -1004 (fair -614)
-- moneyline away : 575 (fair 614)
-- spread home -18.5: -109 (fair 101)
-- spread away 18.5: -111 (fair -101)
-- total over 56.5: -117 (fair -106)
-- total under 56.5: -103 (fair 106)
+- moneyline home : -955 (fair -594)
+- moneyline away : 556 (fair 594)
+- spread home -18.5: 100 (fair 109)
+- spread away 18.5: -119 (fair -109)
+- total over 57.5: -110 (fair -101)
+- total under 57.5: -108 (fair 101)
+## Prairie View @ South Carolina State  2026-12-12T17:00:00Z
+- moneyline home : -307 (fair -249)
+- moneyline away : 230 (fair 249)
+- spread home -7.5: -104 (fair 105)
+- spread away 7.5: -116 (fair -105)
+- total over 56.0: -106 (fair 102)
+- total under 56.0: -110 (fair -102)
 ## Navy @ Army  2026-12-12T20:00:00Z
 - moneyline home : 132 (fair 139)
 - moneyline away : -150 (fair -139)
@@ -15,10 +22,10 @@
 - total over 37.0: -108 (fair 100)
 - total under 37.0: -108 (fair 100)
 ## Kennesaw State @ Tulsa  2026-12-15T22:30:00Z
-- moneyline home : -247 (fair -226)
-- moneyline away : 217 (fair 226)
-- spread home -6.5: -110 (fair -102)
-- spread away 6.5: -106 (fair 102)
+- moneyline home : -244 (fair -223)
+- moneyline away : 214 (fair 223)
+- spread home -6.5: -109 (fair -101)
+- spread away 6.5: -107 (fair 101)
 - total over 53.5: -111 (fair -103)
 - total under 53.5: -105 (fair 103)
 ## North Texas @ Buffalo  2026-12-16T02:00:00Z
@@ -78,10 +85,10 @@
 - total over 64.5: -110 (fair -102)
 - total under 64.5: -106 (fair 102)
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
-- moneyline home : 164 (fair 171)
-- moneyline away : -184 (fair -171)
-- spread home 3.5: -106 (fair 102)
-- spread away -3.5: -110 (fair -102)
+- moneyline home : 178 (fair 186)
+- moneyline away : -201 (fair -186)
+- spread home 4.5: -107 (fair 101)
+- spread away -4.5: -109 (fair -101)
 - total over 53.0: -107 (fair 101)
 - total under 53.0: -109 (fair -101)
 ## Western Michigan @ Texas State  2026-12-21T19:30:00Z
