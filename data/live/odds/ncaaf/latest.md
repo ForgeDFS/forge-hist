@@ -1,19 +1,5 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-12 19:00 UTC: 42 games, 16 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-12 21:42 UTC: 40 games, 0 props
 
-## Navy @ Army  2026-12-12T20:00:00Z
-- moneyline home : 147 (fair 153)
-- moneyline away : -163 (fair -153)
-- spread home 3.0: -100 (fair 106)
-- spread away -3.0: -112 (fair -106)
-- total over 40.0: -111 (fair -103)
-- total under 40.0: -105 (fair 103)
-## Austin Peay @ Stephen F. Austin  2026-12-12T20:00:00Z
-- moneyline home : -492 (fair -369)
-- moneyline away : 344 (fair 369)
-- spread home -11.0: -117 (fair -107)
-- spread away 11.0: -102 (fair 107)
-- total over 59.5: -107 (fair 101)
-- total under 59.5: -109 (fair -101)
 ## South Dakota @ Tarleton State  2026-12-13T00:45:00Z
 - moneyline home : -260 (fair -220)
 - moneyline away : 205 (fair 220)
@@ -183,10 +169,10 @@
 - total over 48.0: -108 (fair 100)
 - total under 48.0: -108 (fair 100)
 ## Marshall @ Central Michigan  2026-12-26T22:30:00Z
-- moneyline home : 127 (fair 133)
-- moneyline away : -141 (fair -133)
-- spread home 2.5: 102 (fair 110)
-- spread away -2.5: -119 (fair -110)
+- moneyline home : 139 (fair 145)
+- moneyline away : -155 (fair -145)
+- spread home 3.0: -103 (fair 105)
+- spread away -3.0: -113 (fair -105)
 - total over 49.0: -106 (fair 102)
 - total under 49.0: -110 (fair -102)
 ## Minnesota @ Central Florida  2026-12-27T00:30:00Z
@@ -257,8 +243,8 @@
 - moneyline away : -114 (fair -108)
 - spread home 1.0: -108 (fair 100)
 - spread away -1.0: -108 (fair 100)
-- total over 60.5: -110 (fair -102)
-- total under 60.5: -106 (fair 102)
+- total over 60.5: -115 (fair -106)
+- total under 60.5: -102 (fair 106)
 ## Baylor @ Missouri  2027-01-01T00:30:00Z
 - moneyline home : -154 (fair -145)
 - moneyline away : 139 (fair 145)
@@ -274,12 +260,6 @@
 - total over 37.5: -108 (fair 100)
 - total under 37.5: -108 (fair 100)
 ## Memphis @ Louisiana Tech  2027-01-02T20:30:00Z
-- moneyline home : 140 (fair 146)
-- moneyline away : -155 (fair -146)
-- spread home 3.0: -108 (fair 100)
-- spread away -3.0: -108 (fair 100)
-- total over 59.0: -104 (fair 104)
-- total under 59.0: -113 (fair -104)
 ## Ohio @ North Dakota State  2027-01-02T21:30:00Z
 - moneyline home : -407 (fair -352)
 - moneyline away : 338 (fair 352)
