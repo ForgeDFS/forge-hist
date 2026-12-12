@@ -1,26 +1,19 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-12 14:57 UTC: 44 games, 16 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-12 16:59 UTC: 44 games, 16 props
 
 ## Prairie View @ South Carolina State  2026-12-12T17:00:00Z
-- moneyline home : -306 (fair -253)
-- moneyline away : 236 (fair 253)
-- spread home -7.5: -105 (fair 104)
-- spread away 7.5: -113 (fair -104)
-- total over 56.0: -102 (fair 106)
-- total under 56.0: -115 (fair -106)
+- moneyline home : -269 (fair -227)
+- moneyline away : 211 (fair 227)
+- spread home -6.5: -110 (fair -101)
+- spread away 6.5: -108 (fair 101)
+- total over 52.0: -109 (fair -101)
+- total under 52.0: -107 (fair 101)
 ## Youngstown State @ South Dakota State  2026-12-12T17:00:00Z
-- moneyline home : -582 (fair -419)
-- moneyline away : 391 (fair 419)
-- spread home -13.5: -117 (fair -107)
-- spread away 13.5: -102 (fair 107)
-- total over 60.5: -116 (fair -107)
-- total under 60.5: -100 (fair 107)
-## Navy @ Army  2026-12-12T20:00:00Z
-- moneyline home : 137 (fair 143)
-- moneyline away : -152 (fair -143)
-- spread home 3.0: -109 (fair -102)
-- spread away -3.0: -104 (fair 102)
-- total over 39.0: -104 (fair 104)
-- total under 39.0: -113 (fair -104)
+- moneyline home : -514 (fair -382)
+- moneyline away : 356 (fair 382)
+- spread home -11.5: -109 (fair 100)
+- spread away 11.5: -109 (fair 100)
+- total over 64.5: -112 (fair -103)
+- total under 64.5: -105 (fair 103)
 ## Austin Peay @ Stephen F. Austin  2026-12-12T20:00:00Z
 - moneyline home : -468 (fair -355)
 - moneyline away : 331 (fair 355)
@@ -28,11 +21,18 @@
 - spread away 11.0: -109 (fair 100)
 - total over 59.5: -107 (fair 101)
 - total under 59.5: -109 (fair -101)
+## Navy @ Army  2026-12-12T20:00:00Z
+- moneyline home : 137 (fair 143)
+- moneyline away : -152 (fair -143)
+- spread home 3.0: -109 (fair -102)
+- spread away -3.0: -104 (fair 102)
+- total over 39.0: -107 (fair 101)
+- total under 39.0: -109 (fair -101)
 ## South Dakota @ Tarleton State  2026-12-13T00:45:00Z
-- moneyline home : -304 (fair -251)
-- moneyline away : 234 (fair 251)
-- spread home -7.0: -119 (fair -109)
-- spread away 7.0: 100 (fair 109)
+- moneyline home : -263 (fair -223)
+- moneyline away : 208 (fair 223)
+- spread home -6.5: -110 (fair -101)
+- spread away 6.5: -108 (fair 101)
 - total over 61.0: -110 (fair -102)
 - total under 61.0: -106 (fair 102)
 ## Kennesaw State @ Tulsa  2026-12-15T22:30:00Z
@@ -155,12 +155,6 @@
 - total over 66.0: -103 (fair 105)
 - total under 66.0: -113 (fair -105)
 ## Liberty @ New Mexico  2026-12-24T02:00:00Z
-- moneyline home : 134 (fair 140)
-- moneyline away : -149 (fair -140)
-- spread home 3.0: -107 (fair 101)
-- spread away -3.0: -109 (fair -101)
-- total over 42.0: -108 (fair 100)
-- total under 42.0: -108 (fair 100)
 ## Wyoming @ Tulane  2026-12-24T19:30:00Z
 - moneyline home : 119 (fair 124)
 - moneyline away : -131 (fair -124)
