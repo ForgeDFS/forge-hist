@@ -1,5 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-12 08:48 UTC: 44 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-12 11:35 UTC: 44 games, 0 props
 
+## Youngstown State @ South Dakota State  2026-12-12T17:00:00Z
+- moneyline home : -516 (fair -431)
+- moneyline away : 415 (fair 431)
+- spread home -13.5: -110 (fair 100)
+- spread away 13.5: -110 (fair 100)
+- total over 60.5: -116 (fair -107)
+- total under 60.5: -100 (fair 107)
 ## Prairie View @ South Carolina State  2026-12-12T17:00:00Z
 - moneyline home : -310 (fair -251)
 - moneyline away : 232 (fair 251)
@@ -7,13 +14,13 @@
 - spread away 7.5: -114 (fair -104)
 - total over 56.0: -106 (fair 102)
 - total under 56.0: -110 (fair -102)
-## Youngstown State @ South Dakota State  2026-12-12T17:00:00Z
-- moneyline home : -516 (fair -431)
-- moneyline away : 415 (fair 431)
-- spread home -13.5: -110 (fair 100)
-- spread away 13.5: -110 (fair 100)
-- total over 60.5: -118 (fair -109)
-- total under 60.5: 101 (fair 109)
+## Navy @ Army  2026-12-12T20:00:00Z
+- moneyline home : 131 (fair 138)
+- moneyline away : -148 (fair -138)
+- spread home 3.0: -113 (fair -106)
+- spread away -3.0: -101 (fair 106)
+- total over 37.0: -108 (fair 100)
+- total under 37.0: -108 (fair 100)
 ## Austin Peay @ Stephen F. Austin  2026-12-12T20:00:00Z
 - moneyline home : -437 (fair -374)
 - moneyline away : 360 (fair 374)
@@ -21,13 +28,6 @@
 - spread away 11.0: -110 (fair 100)
 - total over 59.5: -107 (fair 101)
 - total under 59.5: -109 (fair -101)
-## Navy @ Army  2026-12-12T20:00:00Z
-- moneyline home : 129 (fair 136)
-- moneyline away : -146 (fair -136)
-- spread home 3.0: -115 (fair -107)
-- spread away -3.0: 100 (fair 107)
-- total over 37.0: -107 (fair 101)
-- total under 37.0: -109 (fair -101)
 ## South Dakota @ Tarleton State  2026-12-13T00:45:00Z
 - moneyline home : -282 (fair -254)
 - moneyline away : 244 (fair 254)
@@ -57,10 +57,10 @@
 - total over 55.5: -110 (fair -102)
 - total under 55.5: -106 (fair 102)
 ## Connecticut @ Florida Atlantic  2026-12-18T16:00:00Z
-- moneyline home : 134 (fair 140)
-- moneyline away : -148 (fair -140)
-- spread home 3.0: -113 (fair -105)
-- spread away -3.0: -103 (fair 105)
+- moneyline home : 130 (fair 136)
+- moneyline away : -145 (fair -136)
+- spread home 3.0: -116 (fair -107)
+- spread away -3.0: -101 (fair 107)
 - total over 65.5: -105 (fair 103)
 - total under 65.5: -111 (fair -103)
 ## Cincinnati @ Alabama  2026-12-18T19:30:00Z
