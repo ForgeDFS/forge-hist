@@ -1,12 +1,5 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-12 06:08 UTC: 44 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-12 08:48 UTC: 44 games, 0 props
 
-## Youngstown State @ South Dakota State  2026-12-12T17:00:00Z
-- moneyline home : -516 (fair -431)
-- moneyline away : 415 (fair 431)
-- spread home -13.5: -110 (fair 100)
-- spread away 13.5: -110 (fair 100)
-- total over 60.5: -118 (fair -109)
-- total under 60.5: 101 (fair 109)
 ## Prairie View @ South Carolina State  2026-12-12T17:00:00Z
 - moneyline home : -310 (fair -251)
 - moneyline away : 232 (fair 251)
@@ -14,13 +7,13 @@
 - spread away 7.5: -114 (fair -104)
 - total over 56.0: -106 (fair 102)
 - total under 56.0: -110 (fair -102)
-## Navy @ Army  2026-12-12T20:00:00Z
-- moneyline home : 129 (fair 136)
-- moneyline away : -146 (fair -136)
-- spread home 3.0: -115 (fair -107)
-- spread away -3.0: 100 (fair 107)
-- total over 37.0: -106 (fair 102)
-- total under 37.0: -110 (fair -102)
+## Youngstown State @ South Dakota State  2026-12-12T17:00:00Z
+- moneyline home : -516 (fair -431)
+- moneyline away : 415 (fair 431)
+- spread home -13.5: -110 (fair 100)
+- spread away 13.5: -110 (fair 100)
+- total over 60.5: -118 (fair -109)
+- total under 60.5: 101 (fair 109)
 ## Austin Peay @ Stephen F. Austin  2026-12-12T20:00:00Z
 - moneyline home : -437 (fair -374)
 - moneyline away : 360 (fair 374)
@@ -28,6 +21,13 @@
 - spread away 11.0: -110 (fair 100)
 - total over 59.5: -107 (fair 101)
 - total under 59.5: -109 (fair -101)
+## Navy @ Army  2026-12-12T20:00:00Z
+- moneyline home : 129 (fair 136)
+- moneyline away : -146 (fair -136)
+- spread home 3.0: -115 (fair -107)
+- spread away -3.0: 100 (fair 107)
+- total over 37.0: -107 (fair 101)
+- total under 37.0: -109 (fair -101)
 ## South Dakota @ Tarleton State  2026-12-13T00:45:00Z
 - moneyline home : -282 (fair -254)
 - moneyline away : 244 (fair 254)
@@ -211,10 +211,10 @@
 - total over 41.5: -108 (fair 100)
 - total under 41.5: -108 (fair 100)
 ## Duke @ Arizona  2026-12-28T22:00:00Z
-- moneyline home : -205 (fair -190)
-- moneyline away : 182 (fair 190)
-- spread home -5.5: -104 (fair 104)
-- spread away 5.5: -112 (fair -104)
+- moneyline home : -196 (fair -182)
+- moneyline away : 175 (fair 182)
+- spread home -5.5: 101 (fair 109)
+- spread away 5.5: -118 (fair -109)
 - total over 51.0: -106 (fair 102)
 - total under 51.0: -110 (fair -102)
 ## East Carolina @ South Carolina  2026-12-29T19:00:00Z
