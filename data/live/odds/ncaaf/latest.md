@@ -1,12 +1,5 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-12 14:44 UTC: 44 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-12 14:57 UTC: 44 games, 16 props
 
-## Youngstown State @ South Dakota State  2026-12-12T17:00:00Z
-- moneyline home : -582 (fair -419)
-- moneyline away : 391 (fair 419)
-- spread home -13.5: -117 (fair -107)
-- spread away 13.5: -102 (fair 107)
-- total over 60.5: -116 (fair -107)
-- total under 60.5: -100 (fair 107)
 ## Prairie View @ South Carolina State  2026-12-12T17:00:00Z
 - moneyline home : -306 (fair -253)
 - moneyline away : 236 (fair 253)
@@ -14,13 +7,20 @@
 - spread away 7.5: -113 (fair -104)
 - total over 56.0: -102 (fair 106)
 - total under 56.0: -115 (fair -106)
+## Youngstown State @ South Dakota State  2026-12-12T17:00:00Z
+- moneyline home : -582 (fair -419)
+- moneyline away : 391 (fair 419)
+- spread home -13.5: -117 (fair -107)
+- spread away 13.5: -102 (fair 107)
+- total over 60.5: -116 (fair -107)
+- total under 60.5: -100 (fair 107)
 ## Navy @ Army  2026-12-12T20:00:00Z
 - moneyline home : 137 (fair 143)
 - moneyline away : -152 (fair -143)
-- spread home 3.0: -108 (fair -102)
+- spread home 3.0: -109 (fair -102)
 - spread away -3.0: -104 (fair 102)
-- total over 38.0: 100 (fair 108)
-- total under 38.0: -117 (fair -108)
+- total over 39.0: -104 (fair 104)
+- total under 39.0: -113 (fair -104)
 ## Austin Peay @ Stephen F. Austin  2026-12-12T20:00:00Z
 - moneyline home : -468 (fair -355)
 - moneyline away : 331 (fair 355)
