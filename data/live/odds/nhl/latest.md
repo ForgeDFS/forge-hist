@@ -1,18 +1,5 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-12 01:42 UTC: 14 games, 260 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-12 03:43 UTC: 11 games, 0 props
 
-## Away Goals (4 Games) @ Home Goals (4 Games)  2026-12-12T00:06:00Z
-- moneyline home : -232 (fair -205)
-- moneyline away : 194 (fair 205)
-- total over 25.5: -104 (fair 104)
-- total under 25.5: -113 (fair -104)
-## Calgary Flames @ Philadelphia Flyers  2026-12-12T00:07:00Z
-## Los Angeles Kings @ San Jose Sharks  2026-12-12T03:07:00Z
-- moneyline home : 119 (fair 125)
-- moneyline away : -132 (fair -125)
-- spread home 1.5: -217 (fair -197)
-- spread away -1.5: 188 (fair 197)
-- total over 6.5: -108 (fair -102)
-- total under 6.5: -104 (fair 102)
 ## Montreal Canadiens @ Columbus Blue Jackets  2026-12-12T18:00:00Z
 - moneyline home : 109 (fair 114)
 - moneyline away : -120 (fair -114)
@@ -27,18 +14,18 @@
 - spread away -1.5: 167 (fair 175)
 - total over 6.5: -103 (fair 104)
 - total under 6.5: -111 (fair -104)
-## Pittsburgh Penguins @ Tampa Bay Lightning  2026-12-12T20:30:00Z
-- moneyline home : -148 (fair -139)
-- moneyline away : 133 (fair 139)
-- spread home -1.5: 167 (fair 175)
-- spread away 1.5: -191 (fair -175)
-- total over 6.0: -119 (fair -111)
-- total under 6.0: 104 (fair 111)
 ## Winnipeg Jets @ Minnesota Wild  2026-12-12T20:30:00Z
 - moneyline home : -196 (fair -182)
 - moneyline away : 175 (fair 182)
 - spread home -1.5: 130 (fair 137)
 - spread away 1.5: -147 (fair -137)
+- total over 6.0: -119 (fair -111)
+- total under 6.0: 104 (fair 111)
+## Pittsburgh Penguins @ Tampa Bay Lightning  2026-12-12T20:30:00Z
+- moneyline home : -148 (fair -139)
+- moneyline away : 133 (fair 139)
+- spread home -1.5: 167 (fair 175)
+- spread away 1.5: -191 (fair -175)
 - total over 6.0: -119 (fair -111)
 - total under 6.0: 104 (fair 111)
 ## Vegas Golden Knights @ Toronto Maple Leafs  2026-12-13T00:00:00Z
@@ -81,8 +68,8 @@
 - moneyline away : 133 (fair 139)
 - spread home -1.5: 162 (fair 170)
 - spread away 1.5: -185 (fair -170)
-- total over 6.5: -127 (fair -118)
-- total under 6.5: 111 (fair 118)
+- total over 6.5: -125 (fair -116)
+- total under 6.5: 109 (fair 116)
 ## Nashville Predators @ Seattle Kraken  2026-12-13T03:00:00Z
 - moneyline home : 132 (fair 138)
 - moneyline away : -146 (fair -138)
