@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-13 21:51 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-13 23:54 UTC: 40 games, 0 props
 
 ## Kennesaw State @ Tulsa  2026-12-15T22:30:00Z
 - moneyline home : -238 (fair -218)
