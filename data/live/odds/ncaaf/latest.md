@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-13 13:41 UTC: 39 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-13 15:47 UTC: 39 games, 0 props
 
 ## Kennesaw State @ Tulsa  2026-12-15T22:30:00Z
 - moneyline home : -244 (fair -223)
@@ -50,12 +50,12 @@
 - total over 37.0: -104 (fair 104)
 - total under 37.0: -112 (fair -104)
 ## Boise State @ Texas  2026-12-19T20:30:00Z
-- moneyline home : -1277 (fair -900)
-- moneyline away : 871 (fair 900)
-- spread home -20.5: -107 (fair 101)
-- spread away 20.5: -109 (fair -101)
-- total over 51.5: -105 (fair 103)
-- total under 51.5: -111 (fair -103)
+- moneyline home : -1178 (fair -846)
+- moneyline away : 818 (fair 846)
+- spread home -18.5: -110 (fair -102)
+- spread away 18.5: -106 (fair 102)
+- total over 51.5: -103 (fair 105)
+- total under 51.5: -113 (fair -105)
 ## Texas Tech @ Miami Florida  2026-12-20T00:30:00Z
 - moneyline home : -269 (fair -243)
 - moneyline away : 234 (fair 243)
