@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-13 01:49 UTC: 39 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-13 04:00 UTC: 39 games, 0 props
 
 ## Kennesaw State @ Tulsa  2026-12-15T22:30:00Z
 - moneyline home : -244 (fair -223)
@@ -29,10 +29,10 @@
 - total over 65.5: -106 (fair 102)
 - total under 65.5: -111 (fair -102)
 ## Cincinnati @ Alabama  2026-12-18T19:30:00Z
-- moneyline home : -530 (fair -442)
-- moneyline away : 425 (fair 442)
-- spread home -14.0: -103 (fair 105)
-- spread away 14.0: -113 (fair -105)
+- moneyline home : -543 (fair -451)
+- moneyline away : 434 (fair 451)
+- spread home -14.0: -107 (fair 101)
+- spread away 14.0: -109 (fair -101)
 - total over 54.5: -108 (fair 100)
 - total under 54.5: -108 (fair 100)
 ## Indiana @ BYU  2026-12-19T01:00:00Z
@@ -261,9 +261,9 @@
 - total over 44.5: -107 (fair 101)
 - total under 44.5: -109 (fair -101)
 ## Iowa State @ LSU  2027-01-03T00:30:00Z
-- moneyline home : -240 (fair -219)
-- moneyline away : 210 (fair 219)
-- spread home -6.5: -108 (fair 100)
-- spread away 6.5: -108 (fair 100)
+- moneyline home : -229 (fair -210)
+- moneyline away : 202 (fair 210)
+- spread home -6.5: -102 (fair 106)
+- spread away 6.5: -115 (fair -106)
 - total over 52.0: -107 (fair 101)
 - total under 52.0: -109 (fair -101)
