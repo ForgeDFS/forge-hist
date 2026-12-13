@@ -1,6 +1,5 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2026-12-13 06:23 UTC: 14 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2026-12-13 06:32 UTC: 13 games, 0 props
 
-## SE Louisiana @ Hawaii  2026-12-13T04:59:00Z
 ## Western Carolina @ Virginia  2026-12-13T17:00:00Z
 - spread home -28.0: -102 (fair 105)
 - spread away 28.0: -114 (fair -105)
@@ -55,13 +54,6 @@
 - spread away -3.0: -117 (fair -108)
 - total over 134.5: -102 (fair 108)
 - total under 134.5: -119 (fair -108)
-## Pepperdine @ Sacramento State  2026-12-13T22:00:00Z
-- moneyline home : 154 (fair 164)
-- moneyline away : -181 (fair -164)
-- spread home 4.5: -112 (fair -104)
-- spread away -4.5: -104 (fair 104)
-- total over 153.0: -117 (fair -106)
-- total under 153.0: -103 (fair 106)
 ## North Dakota State @ Illinois State  2026-12-13T22:00:00Z
 - moneyline home : -830 (fair -611)
 - moneyline away : 585 (fair 611)
@@ -69,6 +61,13 @@
 - spread away 12.0: 101 (fair 108)
 - total over 147.5: -117 (fair -106)
 - total under 147.5: -103 (fair 106)
+## Pepperdine @ Sacramento State  2026-12-13T22:00:00Z
+- moneyline home : 154 (fair 164)
+- moneyline away : -181 (fair -164)
+- spread home 4.5: -112 (fair -104)
+- spread away -4.5: -104 (fair 104)
+- total over 153.0: -117 (fair -106)
+- total under 153.0: -103 (fair 106)
 ## UT Arlington @ Arkansas  2026-12-13T22:00:00Z
 - spread home -23.5: -114 (fair -105)
 - spread away 23.5: -102 (fair 105)
