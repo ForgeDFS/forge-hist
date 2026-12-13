@@ -1,12 +1,5 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-12 23:50 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-13 01:49 UTC: 39 games, 0 props
 
-## South Dakota @ Tarleton State  2026-12-13T00:45:00Z
-- moneyline home : -274 (fair -231)
-- moneyline away : 215 (fair 231)
-- spread home -6.5: -117 (fair -107)
-- spread away 6.5: -102 (fair 107)
-- total over 61.0: -113 (fair -105)
-- total under 61.0: -103 (fair 105)
 ## Kennesaw State @ Tulsa  2026-12-15T22:30:00Z
 - moneyline home : -244 (fair -223)
 - moneyline away : 214 (fair 223)
@@ -169,10 +162,10 @@
 - total over 48.0: -108 (fair 100)
 - total under 48.0: -108 (fair 100)
 ## Marshall @ Central Michigan  2026-12-26T22:30:00Z
-- moneyline home : 139 (fair 145)
-- moneyline away : -155 (fair -145)
-- spread home 3.0: -103 (fair 105)
-- spread away -3.0: -113 (fair -105)
+- moneyline home : 138 (fair 144)
+- moneyline away : -153 (fair -144)
+- spread home 3.0: -104 (fair 104)
+- spread away -3.0: -112 (fair -104)
 - total over 49.0: -106 (fair 102)
 - total under 49.0: -110 (fair -102)
 ## Minnesota @ Central Florida  2026-12-27T00:30:00Z
