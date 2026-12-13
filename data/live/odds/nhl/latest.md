@@ -1,10 +1,5 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-13 19:51 UTC: 9 games, 272 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-13 21:51 UTC: 8 games, 272 props
 
-## Away Goals (4 Games) @ Home Goals (4 Games)  2026-12-13T17:59:00Z
-- moneyline home : -216 (fair -193)
-- moneyline away : 182 (fair 193)
-- total over 25.5: -120 (fair -111)
-- total under 25.5: 103 (fair 111)
 ## Columbus Blue Jackets @ New York Rangers  2026-12-13T23:00:00Z
 - moneyline home : -124 (fair -117)
 - moneyline away : 112 (fair 117)
@@ -13,26 +8,26 @@
 - total over 6.0: -108 (fair -102)
 - total under 6.0: -104 (fair 102)
 ## Anaheim Ducks @ Toronto Maple Leafs  2026-12-14T00:00:00Z
-- moneyline home : -132 (fair -125)
-- moneyline away : 119 (fair 125)
-- spread home -1.5: 180 (fair 189)
-- spread away 1.5: -207 (fair -189)
-- total over 7.0: 110 (fair 116)
-- total under 7.0: -123 (fair -116)
+- moneyline home : -130 (fair -123)
+- moneyline away : 117 (fair 123)
+- spread home -1.5: 182 (fair 191)
+- spread away 1.5: -209 (fair -191)
+- total over 7.0: 113 (fair 119)
+- total under 7.0: -127 (fair -119)
 ## Tampa Bay Lightning @ St. Louis Blues  2026-12-14T01:00:00Z
 - moneyline home : 108 (fair 113)
-- moneyline away : -120 (fair -113)
-- spread home 1.5: -236 (fair -213)
-- spread away -1.5: 203 (fair 213)
+- moneyline away : -119 (fair -113)
+- spread home 1.5: -236 (fair -214)
+- spread away -1.5: 204 (fair 214)
 - total over 6.0: -110 (fair -104)
 - total under 6.0: -102 (fair 104)
 ## Buffalo Sabres @ Ottawa Senators  2026-12-14T19:07:00Z
 - moneyline home : -173 (fair -162)
 - moneyline away : 155 (fair 162)
-- spread home -1.5: 149 (fair 157)
-- spread away 1.5: -170 (fair -157)
-- total over 6.0: -105 (fair 102)
-- total under 6.0: -109 (fair -102)
+- spread home -1.5: 149 (fair 156)
+- spread away 1.5: -169 (fair -156)
+- total over 6.0: -111 (fair -104)
+- total under 6.0: -103 (fair 104)
 ## Florida Panthers @ Philadelphia Flyers  2026-12-15T00:07:00Z
 - moneyline home : 116 (fair 122)
 - moneyline away : -129 (fair -122)
@@ -55,9 +50,9 @@
 - total over 6.5: -115 (fair -107)
 - total under 6.5: 100 (fair 107)
 ## Vancouver Canucks @ San Jose Sharks  2026-12-15T03:07:00Z
-- moneyline home : -206 (fair -191)
-- moneyline away : 183 (fair 191)
-- spread home -1.5: 119 (fair 125)
-- spread away 1.5: -134 (fair -125)
-- total over 6.5: -129 (fair -119)
-- total under 6.5: 112 (fair 119)
+- moneyline home : -204 (fair -189)
+- moneyline away : 181 (fair 189)
+- spread home -1.5: 121 (fair 127)
+- spread away 1.5: -136 (fair -127)
+- total over 6.5: -127 (fair -118)
+- total under 6.5: 111 (fair 118)
