@@ -1,10 +1,10 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-13 17:46 UTC: 39 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-13 19:51 UTC: 39 games, 0 props
 
 ## Kennesaw State @ Tulsa  2026-12-15T22:30:00Z
-- moneyline home : -244 (fair -223)
-- moneyline away : 214 (fair 223)
-- spread home -6.5: -109 (fair -101)
-- spread away 6.5: -107 (fair 101)
+- moneyline home : -241 (fair -220)
+- moneyline away : 211 (fair 220)
+- spread home -6.5: -108 (fair 100)
+- spread away 6.5: -108 (fair 100)
 - total over 53.5: -111 (fair -103)
 - total under 53.5: -105 (fair 103)
 ## North Texas @ Buffalo  2026-12-16T02:00:00Z
@@ -99,10 +99,10 @@
 - total over 50.0: -108 (fair 100)
 - total under 50.0: -108 (fair 100)
 ## UL Lafayette @ Jacksonville State  2026-12-23T19:00:00Z
-- moneyline home : 119 (fair 124)
-- moneyline away : -131 (fair -124)
-- spread home 2.5: -105 (fair 103)
-- spread away -2.5: -111 (fair -103)
+- moneyline home : 117 (fair 122)
+- moneyline away : -129 (fair -122)
+- spread home 2.5: -106 (fair 102)
+- spread away -2.5: -110 (fair -102)
 - total over 51.5: -101 (fair 107)
 - total under 51.5: -116 (fair -107)
 ## UTSA @ Air Force  2026-12-23T22:30:00Z
