@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-14 02:00 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-14 04:01 UTC: 40 games, 0 props
 
 ## Kennesaw State @ Tulsa  2026-12-15T22:30:00Z
 - moneyline home : -231 (fair -212)
@@ -8,11 +8,11 @@
 - total over 53.5: -106 (fair 102)
 - total under 53.5: -110 (fair -102)
 ## North Texas @ Buffalo  2026-12-16T02:00:00Z
-- moneyline home : 362 (fair 376)
-- moneyline away : -440 (fair -376)
-- spread home 11.0: -100 (fair 108)
-- spread away -11.0: -117 (fair -108)
-- total over 58.0: -103 (fair 105)
+- moneyline home : 358 (fair 372)
+- moneyline away : -434 (fair -372)
+- spread home 11.0: -102 (fair 105)
+- spread away -11.0: -114 (fair -105)
+- total over 58.0: -102 (fair 105)
 - total under 58.0: -114 (fair -105)
 ## Fresno State @ South Alabama  2026-12-17T00:30:00Z
 - moneyline home : 169 (fair 176)
@@ -43,12 +43,12 @@
 - total over 44.0: -107 (fair 101)
 - total under 44.0: -109 (fair -101)
 ## Iowa @ Tennessee  2026-12-19T17:00:00Z
-- moneyline home : -199 (fair -184)
-- moneyline away : 177 (fair 184)
-- spread home -4.0: -110 (fair -102)
-- spread away 4.0: -106 (fair 102)
-- total over 37.0: -104 (fair 104)
-- total under 37.0: -112 (fair -104)
+- moneyline home : -198 (fair -183)
+- moneyline away : 176 (fair 183)
+- spread home -4.0: -109 (fair -101)
+- spread away 4.0: -107 (fair 101)
+- total over 37.0: -102 (fair 106)
+- total under 37.0: -115 (fair -106)
 ## Boise State @ Texas  2026-12-19T20:30:00Z
 - moneyline home : -1178 (fair -846)
 - moneyline away : 818 (fair 846)
@@ -71,17 +71,17 @@
 - total over 53.0: -107 (fair 101)
 - total under 53.0: -109 (fair -101)
 ## Western Michigan @ Texas State  2026-12-21T19:30:00Z
-- moneyline home : -403 (fair -349)
-- moneyline away : 335 (fair 349)
-- spread home -12.5: -107 (fair 101)
-- spread away 12.5: -109 (fair -101)
+- moneyline home : -408 (fair -353)
+- moneyline away : 339 (fair 353)
+- spread home -12.5: -109 (fair -101)
+- spread away 12.5: -107 (fair 101)
 - total over 55.5: -118 (fair -109)
 - total under 55.5: 101 (fair 109)
 ## Delaware @ Miami Ohio  2026-12-22T18:30:00Z
-- moneyline home : 127 (fair 133)
-- moneyline away : -141 (fair -133)
-- spread home 2.5: -101 (fair 107)
-- spread away -2.5: -116 (fair -107)
+- moneyline home : 131 (fair 137)
+- moneyline away : -145 (fair -137)
+- spread home 3.0: -117 (fair -108)
+- spread away -3.0: 100 (fair 108)
 - total over 56.0: -103 (fair 105)
 - total under 56.0: -113 (fair -105)
 ## Toledo @ Georgia Southern  2026-12-22T22:00:00Z

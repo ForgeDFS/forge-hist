@@ -1,10 +1,10 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-14 02:00 UTC: 5 games, 0 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-14 04:01 UTC: 5 games, 0 props
 
 ## Buffalo Sabres @ Ottawa Senators  2026-12-14T19:07:00Z
-- moneyline home : -173 (fair -162)
-- moneyline away : 155 (fair 162)
-- spread home -1.5: 149 (fair 156)
-- spread away 1.5: -169 (fair -156)
+- moneyline home : -176 (fair -165)
+- moneyline away : 158 (fair 165)
+- spread home -1.5: 146 (fair 154)
+- spread away 1.5: -166 (fair -154)
 - total over 6.0: -108 (fair -101)
 - total under 6.0: -106 (fair 101)
 ## Florida Panthers @ Philadelphia Flyers  2026-12-15T00:07:00Z
