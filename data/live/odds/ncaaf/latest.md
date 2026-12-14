@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-14 06:43 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-14 08:40 UTC: 40 games, 0 props
 
 ## Kennesaw State @ Tulsa  2026-12-15T22:30:00Z
 - moneyline home : -231 (fair -212)
@@ -8,8 +8,8 @@
 - total over 53.5: -106 (fair 102)
 - total under 53.5: -110 (fair -102)
 ## North Texas @ Buffalo  2026-12-16T02:00:00Z
-- moneyline home : 358 (fair 372)
-- moneyline away : -434 (fair -372)
+- moneyline home : 353 (fair 367)
+- moneyline away : -428 (fair -367)
 - spread home 11.0: -102 (fair 105)
 - spread away -11.0: -114 (fair -105)
 - total over 58.0: -102 (fair 105)

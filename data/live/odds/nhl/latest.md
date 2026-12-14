@@ -1,24 +1,24 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-14 06:43 UTC: 5 games, 0 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-14 08:40 UTC: 5 games, 0 props
 
 ## Buffalo Sabres @ Ottawa Senators  2026-12-14T19:07:00Z
 - moneyline home : -177 (fair -165)
-- moneyline away : 158 (fair 165)
-- spread home -1.5: 145 (fair 153)
-- spread away 1.5: -165 (fair -153)
+- moneyline away : 159 (fair 165)
+- spread home -1.5: 144 (fair 152)
+- spread away 1.5: -164 (fair -152)
 - total over 6.0: -106 (fair 101)
 - total under 6.0: -108 (fair -101)
 ## Florida Panthers @ Philadelphia Flyers  2026-12-15T00:07:00Z
-- moneyline home : 118 (fair 124)
-- moneyline away : -131 (fair -124)
-- spread home 1.5: -222 (fair -201)
-- spread away -1.5: 192 (fair 201)
-- total over 5.5: -120 (fair -112)
-- total under 5.5: 105 (fair 112)
+- moneyline home : 119 (fair 125)
+- moneyline away : -132 (fair -125)
+- spread home 1.5: -221 (fair -200)
+- spread away -1.5: 191 (fair 200)
+- total over 6.0: 105 (fair 112)
+- total under 6.0: -120 (fair -112)
 ## Edmonton Oilers @ Montreal Canadiens  2026-12-15T00:37:00Z
-- moneyline home : -107 (fair -102)
-- moneyline away : -103 (fair 102)
-- spread home -1.5: 225 (fair 236)
-- spread away 1.5: -264 (fair -236)
+- moneyline home : -110 (fair -105)
+- moneyline away : 100 (fair 105)
+- spread home -1.5: 220 (fair 230)
+- spread away 1.5: -257 (fair -230)
 - total over 6.0: -107 (fair 100)
 - total under 6.0: -107 (fair 100)
 ## Utah Mammoth @ Colorado Avalanche  2026-12-15T02:07:00Z
