@@ -1,39 +1,66 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2026-12-14 16:34 UTC: 9 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2026-12-14 18:47 UTC: 10 games, 0 props
 
+## Northwestern State @ Tennessee Martin  2026-12-15T00:00:00Z
+- moneyline home : -446 (fair -368)
+- moneyline away : 351 (fair 368)
+- spread home -9.0: -109 (fair -101)
+- spread away 9.0: -107 (fair 101)
+- total over 132.0: -108 (fair 102)
+- total under 132.0: -112 (fair -102)
 ## Stetson @ Cincinnati  2026-12-15T00:00:00Z
+- spread home -30.0: -118 (fair -109)
+- spread away 30.0: 101 (fair 109)
+- total over 147.0: -109 (fair 101)
+- total under 147.0: -111 (fair -101)
 ## Towson @ Howard  2026-12-15T00:00:00Z
+- moneyline home : -105 (fair 103)
+- moneyline away : -112 (fair -103)
+- spread home 1.0: -110 (fair -102)
+- spread away -1.0: -106 (fair 102)
+- total over 136.5: -110 (fair 100)
+- total under 136.5: -110 (fair 100)
 ## College of Charleston @ Belmont  2026-12-15T00:30:00Z
-- moneyline home : -107 (fair 101)
-- moneyline away : -109 (fair -101)
-- spread home 1.0: -113 (fair -105)
-- spread away -1.0: -103 (fair 105)
-- total over 153.0: -104 (fair 105)
-- total under 153.0: -116 (fair -105)
-## Winthrop @ Wyoming  2026-12-15T01:30:00Z
-## Denver @ Utah Tech  2026-12-15T02:00:00Z
-- moneyline home : -133 (fair -122)
-- moneyline away : 114 (fair 122)
-- spread home -2.5: 101 (fair 109)
-- spread away 2.5: -118 (fair -109)
-- total over 146.0: -110 (fair 100)
-- total under 146.0: -110 (fair 100)
-## McNeese State @ Santa Clara  2026-12-15T02:00:00Z
-## California Baptist @ UC Davis  2026-12-15T02:00:00Z
-- moneyline home : -141 (fair -129)
-- moneyline away : 120 (fair 129)
-- spread home -3.0: 102 (fair 110)
-- spread away 3.0: -119 (fair -110)
-- total over 142.5: -111 (fair -101)
-- total under 142.5: -109 (fair 101)
-## Arizona State @ Oregon State  2026-12-15T03:00:00Z
 - moneyline home : -108 (fair 100)
 - moneyline away : -108 (fair 100)
-- spread home 1.0: -113 (fair -105)
-- spread away -1.0: -103 (fair 105)
-- total over 155.0: -108 (fair 102)
-- total under 155.0: -112 (fair -102)
+- spread home 1.0: -114 (fair -105)
+- spread away -1.0: -102 (fair 105)
+- total over 153.0: -113 (fair -103)
+- total under 153.0: -107 (fair 103)
+## Winthrop @ Wyoming  2026-12-15T01:30:00Z
+- spread home -22.0: -111 (fair -103)
+- spread away 22.0: -105 (fair 103)
+- total over 162.5: -109 (fair 101)
+- total under 162.5: -111 (fair -101)
+## California Baptist @ UC Davis  2026-12-15T02:00:00Z
+- moneyline home : -143 (fair -131)
+- moneyline away : 122 (fair 131)
+- spread home -3.0: 100 (fair 108)
+- spread away 3.0: -117 (fair -108)
+- total over 142.5: -117 (fair -106)
+- total under 142.5: -104 (fair 106)
+## Denver @ Utah Tech  2026-12-15T02:00:00Z
+- moneyline home : -141 (fair -129)
+- moneyline away : 121 (fair 129)
+- spread home -2.5: -107 (fair 101)
+- spread away 2.5: -109 (fair -101)
+- total over 146.0: -111 (fair -101)
+- total under 146.0: -109 (fair 101)
+## McNeese State @ Santa Clara  2026-12-15T02:00:00Z
+- moneyline home : -172 (fair -156)
+- moneyline away : 146 (fair 156)
+- spread home -4.0: -106 (fair 102)
+- spread away 4.0: -110 (fair -102)
+- total over 153.0: -111 (fair -101)
+- total under 153.0: -109 (fair 101)
 ## Northern Colorado @ Stanford  2026-12-15T03:00:00Z
 - spread home -21.5: -110 (fair -102)
 - spread away 21.5: -106 (fair 102)
-- total over 140.5: -105 (fair 104)
-- total under 140.5: -115 (fair -104)
+- total over 141.5: -109 (fair 101)
+- total under 141.5: -111 (fair -101)
+## Arizona State @ Oregon State  2026-12-15T03:00:00Z
+- moneyline home : -104 (fair 104)
+- moneyline away : -112 (fair -104)
+- spread home 1.0: -109 (fair -101)
+- spread away -1.0: -107 (fair 101)
+- total over 155.0: -110 (fair 100)
+- total under 155.0: -110 (fair 100)
