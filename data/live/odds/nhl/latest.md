@@ -1,19 +1,5 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-13 23:54 UTC: 7 games, 188 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-14 02:00 UTC: 5 games, 0 props
 
-## Anaheim Ducks @ Toronto Maple Leafs  2026-12-14T00:00:00Z
-- moneyline home : -134 (fair -127)
-- moneyline away : 122 (fair 127)
-- spread home -1.5: 176 (fair 185)
-- spread away 1.5: -202 (fair -185)
-- total over 7.0: 112 (fair 118)
-- total under 7.0: -126 (fair -118)
-## Tampa Bay Lightning @ St. Louis Blues  2026-12-14T01:00:00Z
-- moneyline home : 102 (fair 107)
-- moneyline away : -112 (fair -107)
-- spread home 1.5: -251 (fair -225)
-- spread away -1.5: 215 (fair 225)
-- total over 5.5: -115 (fair -109)
-- total under 5.5: 103 (fair 109)
 ## Buffalo Sabres @ Ottawa Senators  2026-12-14T19:07:00Z
 - moneyline home : -173 (fair -162)
 - moneyline away : 155 (fair 162)
