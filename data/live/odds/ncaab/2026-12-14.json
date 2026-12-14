@@ -1,45 +1,61 @@
 {
- "read_utc": "2026-12-14 08:40",
+ "read_utc": "2026-12-14 10:40",
  "league": [
   null
  ],
  "games": [
   {
-   "away": "Northern Colorado",
-   "home": "Stanford",
-   "start": "2026-12-15T03:00:00Z",
+   "away": "College of Charleston",
+   "home": "Belmont",
+   "start": "2026-12-15T00:30:00Z",
    "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -104,
+     "fair_prob": 0.4911,
+     "fair_american": 104
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": -112,
+     "fair_prob": 0.5089,
+     "fair_american": -104
+    },
     {
      "type": "spread",
      "side": "home",
-     "points": -21.5,
-     "american": -111,
-     "fair_prob": 0.5067,
-     "fair_american": -103
+     "points": 1.0,
+     "american": -110,
+     "fair_prob": 0.5045,
+     "fair_american": -102
     },
     {
      "type": "spread",
      "side": "away",
-     "points": 21.5,
-     "american": -105,
-     "fair_prob": 0.4933,
-     "fair_american": 103
+     "points": -1.0,
+     "american": -106,
+     "fair_prob": 0.4955,
+     "fair_american": 102
     },
     {
      "type": "total",
      "side": "over",
-     "points": 140.5,
-     "american": -110,
-     "fair_prob": 0.5,
-     "fair_american": 100
+     "points": 154.5,
+     "american": -108,
+     "fair_prob": 0.4957,
+     "fair_american": 102
     },
     {
      "type": "total",
      "side": "under",
-     "points": 140.5,
-     "american": -110,
-     "fair_prob": 0.5,
-     "fair_american": 100
+     "points": 154.5,
+     "american": -112,
+     "fair_prob": 0.5043,
+     "fair_american": -102
     }
    ],
    "props": []
@@ -101,6 +117,62 @@
    "props": []
   },
   {
+   "away": "California Baptist",
+   "home": "UC Davis",
+   "start": "2026-12-15T02:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -149,
+     "fair_prob": 0.576,
+     "fair_american": -136
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 127,
+     "fair_prob": 0.424,
+     "fair_american": 136
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -3.0,
+     "american": -105,
+     "fair_prob": 0.4933,
+     "fair_american": 103
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 3.0,
+     "american": -111,
+     "fair_prob": 0.5067,
+     "fair_american": -103
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 142.5,
+     "american": -111,
+     "fair_prob": 0.5022,
+     "fair_american": -101
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 142.5,
+     "american": -109,
+     "fair_prob": 0.4978,
+     "fair_american": 101
+    }
+   ],
+   "props": []
+  },
+  {
    "away": "Arizona State",
    "home": "Oregon State",
    "start": "2026-12-15T03:00:00Z",
@@ -157,113 +229,41 @@
    "props": []
   },
   {
-   "away": "College of Charleston",
-   "home": "Belmont",
-   "start": "2026-12-15T00:30:00Z",
+   "away": "Northern Colorado",
+   "home": "Stanford",
+   "start": "2026-12-15T03:00:00Z",
    "lines": [
     {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -104,
-     "fair_prob": 0.4911,
-     "fair_american": 104
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": -112,
-     "fair_prob": 0.5089,
-     "fair_american": -104
-    },
-    {
      "type": "spread",
      "side": "home",
-     "points": 1.0,
-     "american": -110,
-     "fair_prob": 0.5045,
-     "fair_american": -102
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": -1.0,
-     "american": -106,
-     "fair_prob": 0.4955,
-     "fair_american": 102
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 154.5,
-     "american": -108,
-     "fair_prob": 0.4957,
-     "fair_american": 102
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 154.5,
-     "american": -112,
-     "fair_prob": 0.5043,
-     "fair_american": -102
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "California Baptist",
-   "home": "UC Davis",
-   "start": "2026-12-15T02:00:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -149,
-     "fair_prob": 0.576,
-     "fair_american": -136
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": 127,
-     "fair_prob": 0.424,
-     "fair_american": 136
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -3.0,
-     "american": -105,
-     "fair_prob": 0.4933,
-     "fair_american": 103
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 3.0,
+     "points": -21.5,
      "american": -111,
      "fair_prob": 0.5067,
      "fair_american": -103
     },
     {
+     "type": "spread",
+     "side": "away",
+     "points": 21.5,
+     "american": -105,
+     "fair_prob": 0.4933,
+     "fair_american": 103
+    },
+    {
      "type": "total",
      "side": "over",
-     "points": 142.5,
-     "american": -111,
-     "fair_prob": 0.5022,
-     "fair_american": -101
+     "points": 140.5,
+     "american": -110,
+     "fair_prob": 0.5,
+     "fair_american": 100
     },
     {
      "type": "total",
      "side": "under",
-     "points": 142.5,
-     "american": -109,
-     "fair_prob": 0.4978,
-     "fair_american": 101
+     "points": 140.5,
+     "american": -110,
+     "fair_prob": 0.5,
+     "fair_american": 100
     }
    ],
    "props": []
