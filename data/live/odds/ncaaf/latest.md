@@ -1,19 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-15 20:50 UTC: 40 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-15 22:51 UTC: 39 games, 0 props
 
-## Kennesaw State @ Tulsa  2026-12-15T22:30:00Z
-- moneyline home : -184 (fair -171)
-- moneyline away : 164 (fair 171)
-- spread home -3.5: -108 (fair -102)
-- spread away 3.5: -104 (fair 102)
-- total over 55.0: -116 (fair -107)
-- total under 55.0: -101 (fair 107)
 ## North Texas @ Buffalo  2026-12-16T02:00:00Z
-- moneyline home : 376 (fair 391)
-- moneyline away : -459 (fair -391)
-- spread home 13.5: -106 (fair 100)
-- spread away -13.5: -106 (fair 100)
-- total over 57.0: 100 (fair 108)
-- total under 57.0: -117 (fair -108)
+- moneyline home : 386 (fair 401)
+- moneyline away : -474 (fair -401)
+- spread home 13.5: -102 (fair 104)
+- spread away -13.5: -110 (fair -104)
+- total over 55.5: -109 (fair -101)
+- total under 55.5: -107 (fair 101)
 ## Fresno State @ South Alabama  2026-12-17T00:30:00Z
 - moneyline home : 161 (fair 170)
 - moneyline away : -188 (fair -170)
@@ -23,11 +16,11 @@
 - total under 55.5: -114 (fair -104)
 ## Connecticut @ Florida Atlantic  2026-12-18T16:00:00Z
 - moneyline home : 111 (fair 118)
-- moneyline away : -128 (fair -118)
+- moneyline away : -127 (fair -118)
 - spread home 2.5: -113 (fair -104)
 - spread away -2.5: -104 (fair 104)
-- total over 66.5: -112 (fair -103)
-- total under 66.5: -106 (fair 103)
+- total over 66.5: -115 (fair -105)
+- total under 66.5: -104 (fair 105)
 ## Cincinnati @ Alabama  2026-12-18T19:30:00Z
 - moneyline home : -575 (fair -442)
 - moneyline away : 419 (fair 442)
@@ -36,10 +29,10 @@
 - total over 54.5: -109 (fair 100)
 - total under 54.5: -109 (fair 100)
 ## Indiana @ BYU  2026-12-19T01:00:00Z
-- moneyline home : -108 (fair -101)
-- moneyline away : -106 (fair 101)
-- spread home -1.0: -103 (fair 105)
-- spread away 1.0: -113 (fair -105)
+- moneyline home : -105 (fair 102)
+- moneyline away : -110 (fair -102)
+- spread home -1.0: 100 (fair 108)
+- spread away 1.0: -117 (fair -108)
 - total over 44.0: -108 (fair 101)
 - total under 44.0: -110 (fair -101)
 ## Iowa @ Tennessee  2026-12-19T17:00:00Z
@@ -57,12 +50,12 @@
 - total over 51.5: -104 (fair 104)
 - total under 51.5: -114 (fair -104)
 ## Texas Tech @ Miami Florida  2026-12-20T00:30:00Z
-- moneyline home : -362 (fair -303)
-- moneyline away : 287 (fair 303)
-- spread home -9.5: -101 (fair 106)
-- spread away 9.5: -115 (fair -106)
-- total over 61.0: -116 (fair -106)
-- total under 61.0: -102 (fair 106)
+- moneyline home : -341 (fair -288)
+- moneyline away : 273 (fair 288)
+- spread home -7.5: -109 (fair -101)
+- spread away 7.5: -107 (fair 101)
+- total over 61.5: -115 (fair -105)
+- total under 61.5: -103 (fair 105)
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
 - moneyline home : 203 (fair 215)
 - moneyline away : -243 (fair -215)
@@ -218,10 +211,10 @@
 - total over 50.0: -111 (fair -101)
 - total under 50.0: -109 (fair 101)
 ## Penn State @ Kentucky  2026-12-30T20:00:00Z
-- moneyline home : -149 (fair -137)
-- moneyline away : 129 (fair 137)
-- spread home -3.0: -106 (fair 102)
-- spread away 3.0: -110 (fair -102)
+- moneyline home : -144 (fair -133)
+- moneyline away : 125 (fair 133)
+- spread home -3.0: -102 (fair 106)
+- spread away 3.0: -115 (fair -106)
 - total over 46.5: -109 (fair 101)
 - total under 46.5: -111 (fair -101)
 ## Florida @ Nebraska  2026-12-31T17:00:00Z
@@ -260,12 +253,12 @@
 - total over 37.5: -110 (fair 100)
 - total under 37.5: -110 (fair 100)
 ## Memphis @ Louisiana Tech  2027-01-02T20:30:00Z
-- moneyline home : 208 (fair 220)
-- moneyline away : -250 (fair -220)
-- spread home 6.5: -105 (fair 103)
-- spread away -6.5: -111 (fair -103)
-- total over 57.0: -100 (fair 110)
-- total under 57.0: -121 (fair -110)
+- moneyline home : 226 (fair 239)
+- moneyline away : -275 (fair -239)
+- spread home 7.0: -108 (fair 100)
+- spread away -7.0: -108 (fair 100)
+- total over 56.0: -110 (fair 100)
+- total under 56.0: -110 (fair 100)
 ## Ohio @ North Dakota State  2027-01-02T21:30:00Z
 - moneyline home : -421 (fair -343)
 - moneyline away : 325 (fair 343)
