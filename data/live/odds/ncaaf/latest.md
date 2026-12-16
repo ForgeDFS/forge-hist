@@ -1,12 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-16 17:54 UTC: 38 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-16 18:59 UTC: 38 games, 0 props
 
 ## Fresno State @ South Alabama  2026-12-17T00:30:00Z
-- moneyline home : 152 (fair 159)
-- moneyline away : -170 (fair -159)
-- spread home 3.5: -111 (fair -104)
-- spread away -3.5: -102 (fair 104)
-- total over 56.0: -106 (fair 102)
-- total under 56.0: -110 (fair -102)
+- moneyline home : 147 (fair 153)
+- moneyline away : -164 (fair -153)
+- spread home 3.5: -115 (fair -108)
+- spread away -3.5: 102 (fair 108)
+- total over 56.0: -102 (fair 106)
+- total under 56.0: -115 (fair -106)
 ## Connecticut @ Florida Atlantic  2026-12-18T16:00:00Z
 - moneyline home : 112 (fair 118)
 - moneyline away : -126 (fair -118)
@@ -15,10 +15,10 @@
 - total over 66.5: -118 (fair -109)
 - total under 66.5: 102 (fair 109)
 ## Cincinnati @ Alabama  2026-12-18T19:30:00Z
-- moneyline home : -596 (fair -471)
-- moneyline away : 450 (fair 471)
-- spread home -15.0: -105 (fair 102)
-- spread away 15.0: -109 (fair -102)
+- moneyline home : -639 (fair -498)
+- moneyline away : 476 (fair 498)
+- spread home -15.0: -116 (fair -108)
+- spread away 15.0: 101 (fair 108)
 - total over 54.5: -109 (fair -101)
 - total under 54.5: -107 (fair 101)
 ## Indiana @ BYU  2026-12-19T01:00:00Z
