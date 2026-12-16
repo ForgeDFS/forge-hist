@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-16 05:01 UTC: 38 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-16 07:02 UTC: 38 games, 0 props
 
 ## Fresno State @ South Alabama  2026-12-17T00:30:00Z
 - moneyline home : 160 (fair 169)
@@ -10,10 +10,10 @@
 ## Connecticut @ Florida Atlantic  2026-12-18T16:00:00Z
 - moneyline home : 111 (fair 118)
 - moneyline away : -127 (fair -118)
-- spread home 2.5: -113 (fair -104)
-- spread away -2.5: -104 (fair 104)
-- total over 66.5: -115 (fair -105)
-- total under 66.5: -104 (fair 105)
+- spread home 2.5: -113 (fair -105)
+- spread away -2.5: -103 (fair 105)
+- total over 66.5: -120 (fair -110)
+- total under 66.5: 101 (fair 110)
 ## Cincinnati @ Alabama  2026-12-18T19:30:00Z
 - moneyline home : -575 (fair -442)
 - moneyline away : 419 (fair 442)
@@ -43,12 +43,12 @@
 - total over 51.5: -104 (fair 104)
 - total under 51.5: -114 (fair -104)
 ## Texas Tech @ Miami Florida  2026-12-20T00:30:00Z
-- moneyline home : -336 (fair -284)
-- moneyline away : 269 (fair 284)
-- spread home -7.5: -106 (fair 102)
-- spread away 7.5: -110 (fair -102)
-- total over 61.5: -115 (fair -105)
-- total under 61.5: -104 (fair 105)
+- moneyline home : -332 (fair -281)
+- moneyline away : 266 (fair 281)
+- spread home -7.5: -104 (fair 104)
+- spread away 7.5: -112 (fair -104)
+- total over 61.5: -116 (fair -106)
+- total under 61.5: -103 (fair 106)
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
 - moneyline home : 203 (fair 215)
 - moneyline away : -243 (fair -215)
