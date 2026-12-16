@@ -23,7 +23,10 @@ NOW = dt.datetime.now(dt.timezone.utc); STAMP = NOW.strftime('%Y%m%dT%H%MZ'); LO
 
 def log(*a): s = ' '.join(str(x) for x in a); print(s, flush=True); LOG.append(s)
 
-def get(url, tries=3):
+def get(url_, *a, **k):
+    print('DraftKings requests are switched off (2026-12-16)'); return None
+
+def _get_off(url, tries=3):
     for i in range(tries):
         try:
             r = requests.get(url, headers=UA, timeout=120)
@@ -151,6 +154,7 @@ def finish():
     with open(os.path.join(DK, 'logs', f'{NOW:%Y-%m}.log'), 'a') as fh: fh.write(f'== {STAMP}\n' + '\n'.join(LOG) + '\n')
 
 if __name__ == '__main__':
+    sys.exit('DraftKings requests are switched off (2026-12-16)')
     mode = sys.argv[1] if len(sys.argv) > 1 else 'scheduled'
     if mode == 'backfill': backfill(sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, 'requests', 'dk_backfill.json'))
     else: main(mode, sys.argv[2:])

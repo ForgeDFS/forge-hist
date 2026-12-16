@@ -36,4 +36,5 @@ def main(a, b, step=1):
             with gzip.open(os.path.join(ROOT, 'data', 'dg', f'{dg}.json.gz'), 'wt') as g: json.dump(j, g)
         fh.flush(); time.sleep(0.5)
 if __name__ == '__main__':
+    sys.exit('DraftKings requests are switched off (2026-12-16)')
     a, b = int(sys.argv[1]), int(sys.argv[2]); step = int(sys.argv[3]) if len(sys.argv) > 3 else 1; main(a, b, step)

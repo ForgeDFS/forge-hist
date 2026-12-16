@@ -6,7 +6,6 @@ U = {
  'unibet_kambi': 'https://eu-offering-api.kambicdn.com/offering/v2018/ubusnj/listView/basketball/nba.json?lang=en_US&market=US',
  'betmgm': 'https://sports.nj.betmgm.com/en/sports/api/widget/widgetdata?layoutSize=Large&page=CompetitionLobby&sportId=7&regionId=9&competitionId=6004',
  'caesars': 'https://api.americanwagering.com/regions/us/locations/nj/brands/czr/sb/v3/sports/basketball/events/schedule/?competitionIds=5806c896-4eec-4de1-874f-afed93114b8c',
- 'draftkings_sb': 'https://sportsbook-nash.draftkings.com/api/sportscontent/dkusnj/v1/leagues/42648',
  'espnbet': 'https://sportsbook.espnbet.com/sportsbook/v1/api/getCompetitionEvents?competitionId=2f5c7e0e-0ef5-4c2b-a0e7-b5b4e5c2b4a2',
  'bovada': 'https://www.bovada.lv/services/sports/event/coupon/events/A/description/basketball/nba?marketFilterId=def&preMatchOnly=true&lang=en',
  'prizepicks': 'https://api.prizepicks.com/projections?league_id=7&per_page=250',

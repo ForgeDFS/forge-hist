@@ -51,6 +51,6 @@ def pinnacle():
     H = {'X-API-Key': PK}; return dict(matchups=get(f'{PIN}/leagues/487/matchups', H), markets=get(f'{PIN}/leagues/487/markets/straight', H))
 if __name__ == '__main__':
     now = dt.datetime.now(dt.timezone.utc); D = os.path.join(ROOT, 'data', 'live', 'odds_free', 'nba', now.strftime('%Y-%m-%d')); os.makedirs(D, exist_ok=True)
-    snap = dict(read_utc=now.strftime('%Y-%m-%dT%H:%M:%SZ'), fanduel=fanduel(), pinnacle=pinnacle(), draftkings=draftkings())
+    snap = dict(read_utc=now.strftime('%Y-%m-%dT%H:%M:%SZ'), fanduel=fanduel(), pinnacle=pinnacle(), draftkings={})   # (2026-12-16) DraftKings requests switched off
     p = os.path.join(D, now.strftime('%H%MZ') + '.json'); json.dump(snap, open(p, 'w'), separators=(',', ':'))
     print('saved', p, os.path.getsize(p) // 1000, 'KB;', len(snap['fanduel']), 'FanDuel games')
