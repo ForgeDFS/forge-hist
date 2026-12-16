@@ -1,10 +1,10 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-16 07:02 UTC: 38 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-16 09:44 UTC: 38 games, 0 props
 
 ## Fresno State @ South Alabama  2026-12-17T00:30:00Z
-- moneyline home : 160 (fair 169)
-- moneyline away : -187 (fair -169)
-- spread home 4.0: -109 (fair -101)
-- spread away -4.0: -107 (fair 101)
+- moneyline home : 158 (fair 167)
+- moneyline away : -185 (fair -167)
+- spread home 4.0: -110 (fair -102)
+- spread away -4.0: -106 (fair 102)
 - total over 55.5: -106 (fair 103)
 - total under 55.5: -112 (fair -103)
 ## Connecticut @ Florida Atlantic  2026-12-18T16:00:00Z
@@ -15,10 +15,10 @@
 - total over 66.5: -120 (fair -110)
 - total under 66.5: 101 (fair 110)
 ## Cincinnati @ Alabama  2026-12-18T19:30:00Z
-- moneyline home : -575 (fair -442)
-- moneyline away : 419 (fair 442)
-- spread home -14.0: -109 (fair -101)
-- spread away 14.0: -107 (fair 101)
+- moneyline home : -577 (fair -443)
+- moneyline away : 420 (fair 443)
+- spread home -14.0: -110 (fair -102)
+- spread away 14.0: -106 (fair 102)
 - total over 54.5: -109 (fair 100)
 - total under 54.5: -109 (fair 100)
 ## Indiana @ BYU  2026-12-19T01:00:00Z
@@ -43,10 +43,10 @@
 - total over 51.5: -104 (fair 104)
 - total under 51.5: -114 (fair -104)
 ## Texas Tech @ Miami Florida  2026-12-20T00:30:00Z
-- moneyline home : -332 (fair -281)
-- moneyline away : 266 (fair 281)
-- spread home -7.5: -104 (fair 104)
-- spread away 7.5: -112 (fair -104)
+- moneyline home : -330 (fair -280)
+- moneyline away : 265 (fair 280)
+- spread home -7.5: -103 (fair 105)
+- spread away 7.5: -113 (fair -105)
 - total over 61.5: -116 (fair -106)
 - total under 61.5: -103 (fair 106)
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
@@ -75,8 +75,8 @@
 - moneyline away : 227 (fair 240)
 - spread home -7.0: -110 (fair -102)
 - spread away 7.0: -106 (fair 102)
-- total over 54.0: -106 (fair 104)
-- total under 54.0: -115 (fair -104)
+- total over 54.0: -105 (fair 105)
+- total under 54.0: -116 (fair -105)
 ## Arizona State @ Washington  2026-12-23T01:30:00Z
 - moneyline home : -239 (fair -212)
 - moneyline away : 200 (fair 212)
