@@ -1,19 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-16 00:54 UTC: 39 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-16 03:02 UTC: 38 games, 0 props
 
-## North Texas @ Buffalo  2026-12-16T02:00:00Z
-- moneyline home : 388 (fair 403)
-- moneyline away : -477 (fair -403)
-- spread home 13.5: -103 (fair 103)
-- spread away -13.5: -109 (fair -103)
-- total over 55.5: -109 (fair -101)
-- total under 55.5: -107 (fair 101)
 ## Fresno State @ South Alabama  2026-12-17T00:30:00Z
-- moneyline home : 161 (fair 170)
-- moneyline away : -188 (fair -170)
-- spread home 4.0: -108 (fair 100)
-- spread away -4.0: -108 (fair 100)
-- total over 55.5: -104 (fair 104)
-- total under 55.5: -114 (fair -104)
+- moneyline home : 160 (fair 169)
+- moneyline away : -187 (fair -169)
+- spread home 4.0: -109 (fair -101)
+- spread away -4.0: -107 (fair 101)
+- total over 55.5: -106 (fair 103)
+- total under 55.5: -112 (fair -103)
 ## Connecticut @ Florida Atlantic  2026-12-18T16:00:00Z
 - moneyline home : 111 (fair 118)
 - moneyline away : -127 (fair -118)
@@ -99,10 +92,10 @@
 - total over 51.5: -101 (fair 109)
 - total under 51.5: -120 (fair -109)
 ## UTSA @ Air Force  2026-12-23T22:30:00Z
-- moneyline home : -315 (fair -269)
-- moneyline away : 255 (fair 269)
-- spread home -7.5: -114 (fair -105)
-- spread away 7.5: -102 (fair 105)
+- moneyline home : -329 (fair -280)
+- moneyline away : 265 (fair 280)
+- spread home -8.5: -106 (fair 102)
+- spread away 8.5: -110 (fair -102)
 - total over 53.5: -109 (fair 101)
 - total under 53.5: -111 (fair -101)
 ## Stanford @ Oregon State  2026-12-24T00:30:00Z
@@ -190,10 +183,10 @@
 - total over 45.5: -115 (fair -104)
 - total under 45.5: -105 (fair 104)
 ## Oklahoma State @ Clemson  2026-12-29T22:30:00Z
-- moneyline home : -128 (fair -119)
-- moneyline away : 112 (fair 119)
-- spread home -2.0: -110 (fair -102)
-- spread away 2.0: -106 (fair 102)
+- moneyline home : -130 (fair -120)
+- moneyline away : 113 (fair 120)
+- spread home -2.0: -111 (fair -103)
+- spread away 2.0: -105 (fair 103)
 - total over 51.5: -111 (fair -101)
 - total under 51.5: -109 (fair 101)
 ## Houston @ Oregon  2026-12-30T02:00:00Z
@@ -218,10 +211,10 @@
 - total over 46.5: -109 (fair 101)
 - total under 46.5: -111 (fair -101)
 ## Florida @ Nebraska  2026-12-31T17:00:00Z
-- moneyline home : 127 (fair 135)
-- moneyline away : -146 (fair -135)
-- spread home 3.0: -113 (fair -105)
-- spread away -3.0: -103 (fair 105)
+- moneyline home : 118 (fair 126)
+- moneyline away : -136 (fair -126)
+- spread home 2.5: -104 (fair 104)
+- spread away -2.5: -112 (fair -104)
 - total over 47.0: -109 (fair 101)
 - total under 47.0: -111 (fair -101)
 ## SMU @ UCLA  2026-12-31T19:00:00Z
