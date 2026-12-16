@@ -1,10 +1,10 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-16 14:00 UTC: 38 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-16 15:57 UTC: 38 games, 0 props
 
 ## Fresno State @ South Alabama  2026-12-17T00:30:00Z
-- moneyline home : 152 (fair 159)
-- moneyline away : -170 (fair -159)
-- spread home 3.5: -110 (fair -104)
-- spread away -3.5: -102 (fair 104)
+- moneyline home : 143 (fair 149)
+- moneyline away : -159 (fair -149)
+- spread home 3.0: -101 (fair 105)
+- spread away -3.0: -111 (fair -105)
 - total over 54.5: -111 (fair -103)
 - total under 54.5: -105 (fair 103)
 ## Connecticut @ Florida Atlantic  2026-12-18T16:00:00Z
@@ -29,26 +29,26 @@
 - total over 44.0: -103 (fair 105)
 - total under 44.0: -113 (fair -105)
 ## Iowa @ Tennessee  2026-12-19T17:00:00Z
-- moneyline home : -207 (fair -189)
-- moneyline away : 180 (fair 189)
+- moneyline home : -197 (fair -180)
+- moneyline away : 171 (fair 180)
 - spread home -4.5: -104 (fair 103)
 - spread away 4.5: -110 (fair -103)
-- total over 37.0: -102 (fair 105)
+- total over 37.0: -103 (fair 105)
 - total under 37.0: -114 (fair -105)
 ## Boise State @ Texas  2026-12-19T20:30:00Z
-- moneyline home : -1239 (fair -830)
-- moneyline away : 797 (fair 830)
+- moneyline home : -1000 (fair -706)
+- moneyline away : 677 (fair 706)
 - spread home -18.5: -112 (fair -105)
 - spread away 18.5: -102 (fair 105)
 - total over 51.5: -103 (fair 105)
 - total under 51.5: -113 (fair -105)
 ## Texas Tech @ Miami Florida  2026-12-20T00:30:00Z
-- moneyline home : -325 (fair -282)
-- moneyline away : 269 (fair 282)
-- spread home -7.5: -102 (fair 105)
-- spread away 7.5: -112 (fair -105)
-- total over 61.5: -115 (fair -106)
-- total under 61.5: -102 (fair 106)
+- moneyline home : -314 (fair -274)
+- moneyline away : 261 (fair 274)
+- spread home -7.5: -109 (fair -102)
+- spread away 7.5: -105 (fair 102)
+- total over 61.5: -116 (fair -107)
+- total under 61.5: -101 (fair 107)
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
 - moneyline home : 205 (fair 215)
 - moneyline away : -240 (fair -215)
@@ -110,8 +110,8 @@
 - moneyline away : -152 (fair -140)
 - spread home 3.0: -108 (fair 100)
 - spread away -3.0: -108 (fair 100)
-- total over 44.0: -103 (fair 107)
-- total under 44.0: -118 (fair -107)
+- total over 44.0: -115 (fair -104)
+- total under 44.0: -105 (fair 104)
 ## Wyoming @ Tulane  2026-12-24T19:30:00Z
 - moneyline home : 117 (fair 124)
 - moneyline away : -134 (fair -124)
