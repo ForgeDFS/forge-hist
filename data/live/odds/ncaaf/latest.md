@@ -1,12 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-16 18:59 UTC: 38 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-16 21:04 UTC: 38 games, 0 props
 
 ## Fresno State @ South Alabama  2026-12-17T00:30:00Z
-- moneyline home : 147 (fair 153)
-- moneyline away : -164 (fair -153)
+- moneyline home : 148 (fair 154)
+- moneyline away : -165 (fair -154)
 - spread home 3.5: -115 (fair -108)
 - spread away -3.5: 102 (fair 108)
-- total over 56.0: -102 (fair 106)
-- total under 56.0: -115 (fair -106)
+- total over 56.0: -109 (fair -101)
+- total under 56.0: -107 (fair 101)
 ## Connecticut @ Florida Atlantic  2026-12-18T16:00:00Z
 - moneyline home : 112 (fair 118)
 - moneyline away : -126 (fair -118)
@@ -134,12 +134,12 @@
 - total over 42.5: -111 (fair -101)
 - total under 42.5: -109 (fair 101)
 ## James Madison @ Pittsburgh  2026-12-26T19:00:00Z
-- moneyline home : 155 (fair 164)
-- moneyline away : -180 (fair -164)
-- spread home 3.5: -105 (fair 103)
-- spread away -3.5: -112 (fair -103)
-- total over 51.5: -110 (fair 100)
-- total under 51.5: -110 (fair 100)
+- moneyline home : 157 (fair 166)
+- moneyline away : -183 (fair -166)
+- spread home 3.5: -103 (fair 105)
+- spread away -3.5: -113 (fair -105)
+- total over 51.5: -109 (fair 101)
+- total under 51.5: -111 (fair -101)
 ## Illinois @ North Carolina  2026-12-26T20:30:00Z
 - moneyline home : -249 (fair -219)
 - moneyline away : 207 (fair 219)
@@ -246,10 +246,10 @@
 - total over 37.5: -110 (fair 100)
 - total under 37.5: -110 (fair 100)
 ## Memphis @ Louisiana Tech  2027-01-02T20:30:00Z
-- moneyline home : 236 (fair 250)
-- moneyline away : -289 (fair -250)
-- spread home 7.0: -102 (fair 105)
-- spread away -7.0: -114 (fair -105)
+- moneyline home : 246 (fair 260)
+- moneyline away : -303 (fair -260)
+- spread home 7.5: -112 (fair -104)
+- spread away -7.5: -104 (fair 104)
 - total over 56.0: -109 (fair 101)
 - total under 56.0: -111 (fair -101)
 ## Ohio @ North Dakota State  2027-01-02T21:30:00Z
