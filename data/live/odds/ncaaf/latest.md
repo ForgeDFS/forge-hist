@@ -1,8 +1,8 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-16 09:44 UTC: 38 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-16 11:42 UTC: 38 games, 0 props
 
 ## Fresno State @ South Alabama  2026-12-17T00:30:00Z
-- moneyline home : 158 (fair 167)
-- moneyline away : -185 (fair -167)
+- moneyline home : 157 (fair 167)
+- moneyline away : -184 (fair -167)
 - spread home 4.0: -110 (fair -102)
 - spread away -4.0: -106 (fair 102)
 - total over 55.5: -106 (fair 103)
@@ -36,7 +36,7 @@
 - total over 37.0: -103 (fair 106)
 - total under 37.0: -116 (fair -106)
 ## Boise State @ Texas  2026-12-19T20:30:00Z
-- moneyline home : -1278 (fair -801)
+- moneyline home : -1279 (fair -801)
 - moneyline away : 764 (fair 801)
 - spread home -18.5: -113 (fair -105)
 - spread away 18.5: -103 (fair 105)
@@ -57,10 +57,10 @@
 - total over 53.0: -107 (fair 102)
 - total under 53.0: -111 (fair -102)
 ## Western Michigan @ Texas State  2026-12-21T19:30:00Z
-- moneyline home : -455 (fair -366)
-- moneyline away : 347 (fair 366)
-- spread home -13.5: -112 (fair -104)
-- spread away 13.5: -104 (fair 104)
+- moneyline home : -456 (fair -367)
+- moneyline away : 348 (fair 367)
+- spread home -13.5: -113 (fair -105)
+- spread away 13.5: -103 (fair 105)
 - total over 55.5: -119 (fair -109)
 - total under 55.5: 100 (fair 109)
 ## Delaware @ Miami Ohio  2026-12-22T18:30:00Z
@@ -134,8 +134,8 @@
 - total over 42.5: -111 (fair -101)
 - total under 42.5: -109 (fair 101)
 ## James Madison @ Pittsburgh  2026-12-26T19:00:00Z
-- moneyline home : 154 (fair 163)
-- moneyline away : -180 (fair -163)
+- moneyline home : 155 (fair 164)
+- moneyline away : -180 (fair -164)
 - spread home 3.5: -105 (fair 103)
 - spread away -3.5: -112 (fair -103)
 - total over 51.5: -110 (fair 100)
@@ -183,10 +183,10 @@
 - total over 45.5: -115 (fair -104)
 - total under 45.5: -105 (fair 104)
 ## Oklahoma State @ Clemson  2026-12-29T22:30:00Z
-- moneyline home : -130 (fair -120)
-- moneyline away : 113 (fair 120)
-- spread home -2.0: -111 (fair -103)
-- spread away 2.0: -105 (fair 103)
+- moneyline home : -131 (fair -121)
+- moneyline away : 114 (fair 121)
+- spread home -2.0: -112 (fair -104)
+- spread away 2.0: -104 (fair 104)
 - total over 51.5: -111 (fair -101)
 - total under 51.5: -109 (fair 101)
 ## Houston @ Oregon  2026-12-30T02:00:00Z
