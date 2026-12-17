@@ -25,4 +25,5 @@ jobs:
             sudo mkdir -p /home/claude && sudo chown "$USER" /home/claude && ln -sfn "$PWD/fo" /home/claude/forge
             cd fo && bash tools/pulse_run.sh ontime
           } > /dev/null 2>&1 || true
+          grep -hE '^T [a-z0-9]+ [0-9:]+$' fo/requests/pulse_run_log.txt || true   # step times only
           echo done
