@@ -1,19 +1,31 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2026-12-17 11:29 UTC: 4 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2026-12-17 13:33 UTC: 6 games, 0 props
 
 ## Illinois State @ Murray State  2026-12-17T23:00:00Z
-- moneyline home : -442 (fair -365)
-- moneyline away : 348 (fair 365)
-- spread home -9.0: -110 (fair -102)
-- spread away 9.0: -106 (fair 102)
-- total over 152.0: -118 (fair -107)
-- total under 152.0: -103 (fair 107)
+- moneyline home : -436 (fair -362)
+- moneyline away : 345 (fair 362)
+- spread home -9.0: -108 (fair 100)
+- spread away 9.0: -108 (fair 100)
+- total over 153.0: -112 (fair -102)
+- total under 153.0: -108 (fair 102)
+## Mount St. Mary's @ Nebraska  2026-12-18T00:00:00Z
+- spread home -34.0: -109 (fair 100)
+- spread away 34.0: -109 (fair 100)
+- total over 144.5: -110 (fair 100)
+- total under 144.5: -110 (fair 100)
+## Middle Tennessee State @ UAB  2026-12-18T00:30:00Z
+- moneyline home : -231 (fair -205)
+- moneyline away : 194 (fair 205)
+- spread home -5.5: -110 (fair -101)
+- spread away 5.5: -108 (fair 101)
+- total over 149.5: -118 (fair -107)
+- total under 149.5: -102 (fair 107)
 ## Wisc Green Bay @ North Dakota  2026-12-18T01:00:00Z
-- moneyline home : -114 (fair -105)
-- moneyline away : -103 (fair 105)
-- spread home -1.0: -108 (fair 100)
-- spread away 1.0: -108 (fair 100)
-- total over 148.0: -107 (fair 103)
-- total under 148.0: -113 (fair -103)
+- moneyline home : -116 (fair -107)
+- moneyline away : -101 (fair 107)
+- spread home -1.0: -110 (fair -102)
+- spread away 1.0: -106 (fair 102)
+- total over 149.5: -110 (fair 100)
+- total under 149.5: -110 (fair 100)
 ## Idaho State @ UC Davis  2026-12-18T02:00:00Z
 - moneyline home : -215 (fair -192)
 - moneyline away : 181 (fair 192)
