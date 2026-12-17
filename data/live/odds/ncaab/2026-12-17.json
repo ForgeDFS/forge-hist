@@ -1,117 +1,45 @@
 {
- "read_utc": "2026-12-17 07:25",
+ "read_utc": "2026-12-17 08:32",
  "league": [
   null
  ],
  "games": [
   {
-   "away": "Wisc Green Bay",
-   "home": "North Dakota",
-   "start": "2026-12-18T01:00:00Z",
+   "away": "Cleveland State",
+   "home": "Oregon State",
+   "start": "2026-12-18T02:30:00Z",
    "lines": [
     {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -115,
-     "fair_prob": 0.5156,
-     "fair_american": -106
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": -101,
-     "fair_prob": 0.4844,
-     "fair_american": 106
-    },
-    {
      "type": "spread",
      "side": "home",
-     "points": -1.0,
-     "american": -109,
-     "fair_prob": 0.5022,
-     "fair_american": -101
+     "points": -22.0,
+     "american": -104,
+     "fair_prob": 0.4911,
+     "fair_american": 104
     },
     {
      "type": "spread",
      "side": "away",
-     "points": 1.0,
-     "american": -107,
-     "fair_prob": 0.4978,
-     "fair_american": 101
+     "points": 22.0,
+     "american": -112,
+     "fair_prob": 0.5089,
+     "fair_american": -104
     },
     {
      "type": "total",
      "side": "over",
-     "points": 149.0,
-     "american": -110,
-     "fair_prob": 0.5,
-     "fair_american": 100
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 149.0,
-     "american": -110,
-     "fair_prob": 0.5,
-     "fair_american": 100
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Idaho State",
-   "home": "UC Davis",
-   "start": "2026-12-18T02:00:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -220,
-     "fair_prob": 0.6621,
-     "fair_american": -196
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": 185,
-     "fair_prob": 0.3379,
-     "fair_american": 196
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -5.0,
-     "american": -111,
-     "fair_prob": 0.5067,
-     "fair_american": -103
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 5.0,
-     "american": -105,
-     "fair_prob": 0.4933,
+     "points": 158.5,
+     "american": -107,
+     "fair_prob": 0.4935,
      "fair_american": 103
     },
     {
      "type": "total",
-     "side": "over",
-     "points": 146.0,
-     "american": -116,
-     "fair_prob": 0.513,
-     "fair_american": -105
-    },
-    {
-     "type": "total",
      "side": "under",
-     "points": 146.0,
-     "american": -104,
-     "fair_prob": 0.487,
-     "fair_american": 105
+     "points": 158.5,
+     "american": -113,
+     "fair_prob": 0.5065,
+     "fair_american": -103
     }
    ],
    "props": []
@@ -173,41 +101,113 @@
    "props": []
   },
   {
-   "away": "Cleveland State",
-   "home": "Oregon State",
-   "start": "2026-12-18T02:30:00Z",
+   "away": "Idaho State",
+   "home": "UC Davis",
+   "start": "2026-12-18T02:00:00Z",
    "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -220,
+     "fair_prob": 0.6621,
+     "fair_american": -196
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 185,
+     "fair_prob": 0.3379,
+     "fair_american": 196
+    },
     {
      "type": "spread",
      "side": "home",
-     "points": -22.0,
-     "american": -116,
-     "fair_prob": 0.5179,
-     "fair_american": -107
+     "points": -5.0,
+     "american": -111,
+     "fair_prob": 0.5067,
+     "fair_american": -103
     },
     {
      "type": "spread",
      "side": "away",
-     "points": 22.0,
-     "american": -100,
-     "fair_prob": 0.4821,
-     "fair_american": 107
+     "points": 5.0,
+     "american": -105,
+     "fair_prob": 0.4933,
+     "fair_american": 103
     },
     {
      "type": "total",
      "side": "over",
-     "points": 158.5,
-     "american": -110,
-     "fair_prob": 0.5,
-     "fair_american": 100
+     "points": 146.0,
+     "american": -116,
+     "fair_prob": 0.513,
+     "fair_american": -105
     },
     {
      "type": "total",
      "side": "under",
-     "points": 158.5,
+     "points": 146.0,
+     "american": -104,
+     "fair_prob": 0.487,
+     "fair_american": 105
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "Wisc Green Bay",
+   "home": "North Dakota",
+   "start": "2026-12-18T01:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -116,
+     "fair_prob": 0.5166,
+     "fair_american": -107
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": -101,
+     "fair_prob": 0.4834,
+     "fair_american": 107
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -1.0,
      "american": -110,
-     "fair_prob": 0.5,
-     "fair_american": 100
+     "fair_prob": 0.5045,
+     "fair_american": -102
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 1.0,
+     "american": -106,
+     "fair_prob": 0.4955,
+     "fair_american": 102
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 148.0,
+     "american": -107,
+     "fair_prob": 0.4935,
+     "fair_american": 103
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 148.0,
+     "american": -113,
+     "fair_prob": 0.5065,
+     "fair_american": -103
     }
    ],
    "props": []

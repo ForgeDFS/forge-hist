@@ -1,12 +1,5 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-17 07:25 UTC: 8 games, 378 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-17 08:32 UTC: 8 games, 372 props
 
-## St. Louis Blues @ Boston Bruins  2026-12-18T00:07:00Z
-- moneyline home : -124 (fair -117)
-- moneyline away : 112 (fair 117)
-- spread home -1.5: 196 (fair 205)
-- spread away 1.5: -227 (fair -205)
-- total over 6.5: -100 (fair 107)
-- total under 6.5: -114 (fair -107)
 ## Calgary Flames @ Tampa Bay Lightning  2026-12-18T00:07:00Z
 - moneyline home : -233 (fair -214)
 - moneyline away : 206 (fair 214)
@@ -14,13 +7,6 @@
 - spread away 1.5: -126 (fair -118)
 - total over 6.0: -113 (fair -106)
 - total under 6.0: -101 (fair 106)
-## Detroit Red Wings @ Washington Capitals  2026-12-18T00:07:00Z
-- moneyline home : -191 (fair -177)
-- moneyline away : 170 (fair 177)
-- spread home -1.5: 134 (fair 141)
-- spread away 1.5: -152 (fair -141)
-- total over 6.5: 104 (fair 111)
-- total under 6.5: -119 (fair -111)
 ## Los Angeles Kings @ Pittsburgh Penguins  2026-12-18T00:07:00Z
 - moneyline home : -118 (fair -112)
 - moneyline away : 107 (fair 112)
@@ -28,6 +14,20 @@
 - spread away 1.5: -238 (fair -215)
 - total over 6.5: 103 (fair 110)
 - total under 6.5: -118 (fair -110)
+## Detroit Red Wings @ Washington Capitals  2026-12-18T00:07:00Z
+- moneyline home : -193 (fair -180)
+- moneyline away : 173 (fair 180)
+- spread home -1.5: 133 (fair 140)
+- spread away 1.5: -151 (fair -140)
+- total over 6.5: 104 (fair 111)
+- total under 6.5: -119 (fair -111)
+## St. Louis Blues @ Boston Bruins  2026-12-18T00:07:00Z
+- moneyline home : -124 (fair -117)
+- moneyline away : 112 (fair 117)
+- spread home -1.5: 196 (fair 205)
+- spread away 1.5: -227 (fair -205)
+- total over 6.5: -100 (fair 107)
+- total under 6.5: -114 (fair -107)
 ## Seattle Kraken @ Columbus Blue Jackets  2026-12-18T00:07:00Z
 - moneyline home : -174 (fair -163)
 - moneyline away : 156 (fair 163)
@@ -36,12 +36,12 @@
 - total over 6.5: 104 (fair 111)
 - total under 6.5: -119 (fair -111)
 ## Toronto Maple Leafs @ New Jersey Devils  2026-12-18T00:37:00Z
-- moneyline home : -219 (fair -202)
-- moneyline away : 194 (fair 202)
-- spread home -1.5: 112 (fair 118)
-- spread away 1.5: -126 (fair -118)
+- moneyline home : -223 (fair -205)
+- moneyline away : 197 (fair 205)
+- spread home -1.5: 109 (fair 115)
+- spread away 1.5: -123 (fair -115)
 - total over 6.5: 101 (fair 108)
-- total under 6.5: -116 (fair -108)
+- total under 6.5: -115 (fair -108)
 ## Dallas Stars @ Edmonton Oilers  2026-12-18T01:07:00Z
 - moneyline home : -105 (fair 100)
 - moneyline away : -105 (fair 100)

@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-17 07:25 UTC: 37 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-17 08:32 UTC: 37 games, 0 props
 
 ## Connecticut @ Florida Atlantic  2026-12-18T16:00:00Z
 - moneyline home : 116 (fair 122)
