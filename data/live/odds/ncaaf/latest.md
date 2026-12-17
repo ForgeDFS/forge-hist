@@ -1,10 +1,10 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-17 15:34 UTC: 37 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-17 16:40 UTC: 37 games, 0 props
 
 ## Connecticut @ Florida Atlantic  2026-12-18T16:00:00Z
-- moneyline home : 114 (fair 121)
-- moneyline away : -129 (fair -121)
-- spread home 2.5: -109 (fair -102)
-- spread away -2.5: -105 (fair 102)
+- moneyline home : 110 (fair 116)
+- moneyline away : -124 (fair -116)
+- spread home 2.5: -113 (fair -106)
+- spread away -2.5: -101 (fair 106)
 - total over 67.5: -110 (fair -102)
 - total under 67.5: -106 (fair 102)
 ## Cincinnati @ Alabama  2026-12-18T19:30:00Z
@@ -82,8 +82,8 @@
 - moneyline away : -151 (fair -139)
 - spread home 3.0: -109 (fair -101)
 - spread away -3.0: -107 (fair 101)
-- total over 51.5: -101 (fair 109)
-- total under 51.5: -120 (fair -109)
+- total over 50.5: -113 (fair -102)
+- total under 50.5: -108 (fair 102)
 ## UTSA @ Air Force  2026-12-23T22:30:00Z
 - moneyline home : -347 (fair -293)
 - moneyline away : 277 (fair 293)
