@@ -25,6 +25,10 @@ def lab_dispatch(sport):
     r = urllib.request.Request('https://api.github.com/repos/ForgeDFS/forge-hist/actions/workflows/news.yml/dispatches', data=json.dumps(dict(ref='main', inputs=dict(sport=sport))).encode(), method='POST',
                                headers={'Authorization': f'Bearer {LAB_TOK}', 'Accept': 'application/vnd.github+json', 'User-Agent': 'forge-ontime'})
     urllib.request.urlopen(r, timeout=30).read()
+def start_check():   # (2026-12-16) lockcheck.yml in THIS repo; forge-os pulse.yml is refused by GitHub (billing), so no check it started ever ran
+    r = urllib.request.Request('https://api.github.com/repos/ForgeDFS/forge-hist/actions/workflows/lockcheck.yml/dispatches', data=json.dumps(dict(ref='main')).encode(), method='POST',
+                               headers={'Authorization': f'Bearer {LAB_TOK}', 'Accept': 'application/vnd.github+json', 'User-Agent': 'forge-ontime'})
+    urllib.request.urlopen(r, timeout=30).read()
 def inbox_watch():
     # (2026-11-25, one source of truth) a new entries upload from Drew (forge-os inbox/dkentries) starts the public news/fill job within ~1 min
     if time.time() - LAST['inbox'] < 60: return
@@ -85,7 +89,7 @@ while now() < end:
     for at in due:
         lag = (t - ts(at)).total_seconds() / 60
         if 0 <= lag <= 10:   # its time has come (allow up to 10 min, e.g. right after a restart)
-            try: req(f'/repos/{REPO}/actions/workflows/pulse.yml/dispatches', dict(ref='main', inputs=dict(mode='tick'))); print(t.strftime('%H:%M:%SZ'), 'started lock check for', at)
+            try: start_check(); print(t.strftime('%H:%M:%SZ'), 'started lock check for', at)
             except Exception as e: print('dispatch failed:', at, e); continue
             fired.add(at)
         elif lag > 10: fired.add(at)

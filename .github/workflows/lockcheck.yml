@@ -1,0 +1,28 @@
+name: lockcheck
+# (2026-12-16) The checks due before a lock (NFL about 75 and 30 min, NBA about 90, 50 and 30 min), started to the minute by ontime.py in its own queue, so a
+# long relay run never holds them back. Replaces the start of the private repo's pulse.yml, which GitHub refuses (billing). Nothing is printed.
+on:
+  workflow_dispatch:
+    inputs:
+      test_hours: { description: "test: run the NFL check for slates locking within this many hours", default: "" }
+concurrency: { group: lockcheck, cancel-in-progress: false }
+permissions: { contents: read }
+jobs:
+  lockcheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: run
+        env:
+          GH_TOKEN: ${{ secrets.FORGE_OS_TOKEN }}
+          ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+          TEST_H: ${{ github.event.inputs.test_hours }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "secret FORGE_OS_TOKEN not set"; exit 0; fi
+          case "$TEST_H" in ''|*[!0-9]*) ;; *) export ONTIME_TEST=1 SLATES_ONLY_H="$TEST_H";; esac
+          {
+            git clone -q --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/ForgeDFS/forge-os.git" fo
+            sudo mkdir -p /home/claude && sudo chown "$USER" /home/claude && ln -sfn "$PWD/fo" /home/claude/forge
+            cd fo && bash tools/pulse_run.sh ontime
+          } > /dev/null 2>&1 || true
+          echo done
