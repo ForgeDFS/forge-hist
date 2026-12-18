@@ -1,26 +1,19 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-18 15:35 UTC: 39 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-18 16:21 UTC: 38 games, 0 props
 
-## Connecticut @ Florida Atlantic  2026-12-18T16:00:00Z
-- moneyline home : 100 (fair 105)
-- moneyline away : -111 (fair -105)
-- spread home 1.5: -113 (fair -107)
-- spread away -1.5: 101 (fair 107)
-- total over 68.5: -112 (fair -104)
-- total under 68.5: -104 (fair 104)
 ## Cincinnati @ Alabama  2026-12-18T19:30:00Z
-- moneyline home : -598 (fair -489)
-- moneyline away : 471 (fair 489)
-- spread home -15.0: -107 (fair -101)
-- spread away 15.0: -105 (fair 101)
-- total over 54.5: -111 (fair -103)
-- total under 54.5: -105 (fair 103)
+- moneyline home : -589 (fair -482)
+- moneyline away : 464 (fair 482)
+- spread home -15.0: -104 (fair 102)
+- spread away 15.0: -108 (fair -102)
+- total over 54.5: -112 (fair -104)
+- total under 54.5: -104 (fair 104)
 ## Indiana @ BYU  2026-12-19T01:00:00Z
 - moneyline home : 104 (fair 109)
-- moneyline away : -114 (fair -109)
+- moneyline away : -115 (fair -109)
 - spread home 1.0: -106 (fair 100)
 - spread away -1.0: -106 (fair 100)
-- total over 44.5: -114 (fair -105)
-- total under 44.5: -102 (fair 105)
+- total over 44.5: -112 (fair -104)
+- total under 44.5: -104 (fair 104)
 ## Iowa @ Tennessee  2026-12-19T17:00:00Z
 - moneyline home : -187 (fair -171)
 - moneyline away : 163 (fair 171)
@@ -29,10 +22,10 @@
 - total over 37.0: -102 (fair 105)
 - total under 37.0: -114 (fair -105)
 ## Boise State @ Texas  2026-12-19T20:30:00Z
-- moneyline home : -884 (fair -642)
-- moneyline away : 615 (fair 642)
-- spread home -17.5: -111 (fair -104)
-- spread away 17.5: -103 (fair 104)
+- moneyline home : -880 (fair -640)
+- moneyline away : 613 (fair 640)
+- spread home -17.5: -110 (fair -103)
+- spread away 17.5: -104 (fair 103)
 - total over 51.5: -102 (fair 105)
 - total under 51.5: -114 (fair -105)
 ## South Dakota @ South Dakota State  2026-12-19T21:00:00Z
