@@ -1,26 +1,26 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-18 08:25 UTC: 7 games, 0 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-18 10:24 UTC: 7 games, 0 props
 
 ## Chicago Blackhawks @ Ottawa Senators  2026-12-18T18:07:00Z
-- moneyline home : -348 (fair -308)
-- moneyline away : 297 (fair 308)
+- moneyline home : -354 (fair -307)
+- moneyline away : 294 (fair 307)
 - spread home -1.5: -121 (fair -113)
 - spread away 1.5: 106 (fair 113)
-- total over 5.5: -114 (fair -107)
-- total under 5.5: 101 (fair 107)
-## Nashville Predators @ New York Rangers  2026-12-19T00:07:00Z
-- moneyline home : -102 (fair 103)
-- moneyline away : -108 (fair -103)
-- spread home 1.5: -268 (fair -235)
-- spread away -1.5: 223 (fair 235)
-- total over 6.5: 103 (fair 109)
-- total under 6.5: -116 (fair -109)
+- total over 5.5: -115 (fair -107)
+- total under 5.5: 100 (fair 107)
 ## Detroit Red Wings @ Philadelphia Flyers  2026-12-19T00:07:00Z
-- moneyline home : -167 (fair -156)
-- moneyline away : 150 (fair 156)
-- spread home -1.5: 154 (fair 162)
-- spread away 1.5: -175 (fair -162)
+- moneyline home : -160 (fair -150)
+- moneyline away : 144 (fair 150)
+- spread home -1.5: 157 (fair 165)
+- spread away 1.5: -179 (fair -165)
 - total over 6.0: -102 (fair 105)
 - total under 6.0: -113 (fair -105)
+## Nashville Predators @ New York Rangers  2026-12-19T00:07:00Z
+- moneyline home : -102 (fair 104)
+- moneyline away : -110 (fair -104)
+- spread home 1.5: -267 (fair -234)
+- spread away -1.5: 222 (fair 234)
+- total over 6.5: 102 (fair 109)
+- total under 6.5: -117 (fair -109)
 ## Montreal Canadiens @ Buffalo Sabres  2026-12-19T00:37:00Z
 - moneyline home : 110 (fair 115)
 - moneyline away : -122 (fair -115)
@@ -36,10 +36,10 @@
 - total over 6.5: -119 (fair -112)
 - total under 6.5: 106 (fair 112)
 ## Carolina Hurricanes @ Colorado Avalanche  2026-12-19T02:07:00Z
-- moneyline home : 107 (fair 112)
-- moneyline away : -118 (fair -112)
-- spread home 1.5: -229 (fair -207)
-- spread away -1.5: 198 (fair 207)
+- moneyline home : 110 (fair 115)
+- moneyline away : -121 (fair -115)
+- spread home 1.5: -225 (fair -204)
+- spread away -1.5: 194 (fair 204)
 - total over 6.5: -114 (fair -106)
 - total under 6.5: -101 (fair 106)
 ## New York Islanders @ Vegas Golden Knights  2026-12-19T03:07:00Z
