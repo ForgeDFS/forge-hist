@@ -1,24 +1,24 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-18 01:31 UTC: 7 games, 116 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-18 03:31 UTC: 8 games, 0 props
 
 ## Away Goals (8 Games) @ Home Goals (8 Games)  2026-12-18T00:06:00Z
 - moneyline home : -219 (fair -195)
 - moneyline away : 184 (fair 195)
 - total over 50.5: -114 (fair -105)
 - total under 50.5: -102 (fair 105)
-## Carolina Hurricanes @ Utah Mammoth  2026-12-18T02:07:00Z
-- moneyline home : 161 (fair 168)
-- moneyline away : -180 (fair -168)
-- spread home 1.5: -152 (fair -141)
-- spread away -1.5: 134 (fair 141)
-- total over 6.5: -107 (fair -101)
-- total under 6.5: -105 (fair 101)
 ## Chicago Blackhawks @ Ottawa Senators  2026-12-18T18:07:00Z
-- moneyline home : -339 (fair -301)
-- moneyline away : 290 (fair 301)
-- spread home -1.5: -118 (fair -110)
-- spread away 1.5: 103 (fair 110)
-- total over 5.5: -109 (fair -103)
-- total under 5.5: -103 (fair 103)
+- moneyline home : -340 (fair -302)
+- moneyline away : 291 (fair 302)
+- spread home -1.5: -119 (fair -111)
+- spread away 1.5: 104 (fair 111)
+- total over 5.5: -110 (fair -104)
+- total under 5.5: -102 (fair 104)
+## Detroit Red Wings @ Philadelphia Flyers  2026-12-19T00:07:00Z
+- moneyline home : -164 (fair -153)
+- moneyline away : 147 (fair 153)
+- spread home -1.5: 155 (fair 163)
+- spread away 1.5: -177 (fair -163)
+- total over 6.0: -104 (fair 103)
+- total under 6.0: -110 (fair -103)
 ## Nashville Predators @ New York Rangers  2026-12-19T00:07:00Z
 - moneyline home : -102 (fair 103)
 - moneyline away : -108 (fair -103)
@@ -40,6 +40,13 @@
 - spread away 1.5: -154 (fair -141)
 - total over 6.5: -119 (fair -112)
 - total under 6.5: 106 (fair 112)
+## Carolina Hurricanes @ Colorado Avalanche  2026-12-19T02:07:00Z
+- moneyline home : 113 (fair 118)
+- moneyline away : -125 (fair -118)
+- spread home 1.5: -220 (fair -200)
+- spread away -1.5: 191 (fair 200)
+- total over 6.5: -115 (fair -107)
+- total under 6.5: 100 (fair 107)
 ## New York Islanders @ Vegas Golden Knights  2026-12-19T03:07:00Z
 - moneyline home : -171 (fair -160)
 - moneyline away : 154 (fair 160)

@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-18 01:31 UTC: 39 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-18 03:31 UTC: 39 games, 0 props
 
 ## Connecticut @ Florida Atlantic  2026-12-18T16:00:00Z
 - moneyline home : 104 (fair 110)
@@ -43,12 +43,6 @@
 - total over 56.0: -106 (fair 102)
 - total under 56.0: -110 (fair -102)
 ## Texas Tech @ Miami Florida  2026-12-20T00:30:00Z
-- moneyline home : -320 (fair -279)
-- moneyline away : 266 (fair 279)
-- spread home -8.5: -103 (fair 104)
-- spread away 8.5: -111 (fair -104)
-- total over 61.5: -116 (fair -107)
-- total under 61.5: -101 (fair 107)
 ## Stephen F. Austin @ Montana State  2026-12-20T01:00:00Z
 - moneyline home : -272 (fair -246)
 - moneyline away : 236 (fair 246)
@@ -169,8 +163,8 @@
 - total over 41.5: -110 (fair 100)
 - total under 41.5: -110 (fair 100)
 ## Army @ Virginia Tech  2026-12-28T19:00:00Z
-- moneyline home : -147 (fair -136)
-- moneyline away : 128 (fair 136)
+- moneyline home : -147 (fair -135)
+- moneyline away : 127 (fair 135)
 - spread home -3.0: -103 (fair 105)
 - spread away 3.0: -113 (fair -105)
 - total over 49.5: -109 (fair 101)
@@ -236,8 +230,8 @@
 - moneyline away : -116 (fair -108)
 - spread home 1.0: -108 (fair 100)
 - spread away -1.0: -108 (fair 100)
-- total over 61.5: -107 (fair 103)
-- total under 61.5: -113 (fair -103)
+- total over 61.5: -109 (fair 101)
+- total under 61.5: -111 (fair -101)
 ## Baylor @ Missouri  2027-01-01T00:30:00Z
 - moneyline home : -145 (fair -134)
 - moneyline away : 126 (fair 134)
