@@ -1,19 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-18 18:22 UTC: 38 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-18 20:32 UTC: 37 games, 0 props
 
-## Cincinnati @ Alabama  2026-12-18T19:30:00Z
-- moneyline home : -545 (fair -452)
-- moneyline away : 435 (fair 452)
-- spread home -14.0: -103 (fair 103)
-- spread away 14.0: -109 (fair -103)
-- total over 55.5: -110 (fair -102)
-- total under 55.5: -106 (fair 102)
 ## Indiana @ BYU  2026-12-19T01:00:00Z
-- moneyline home : 102 (fair 107)
-- moneyline away : -112 (fair -107)
-- spread home 1.0: -108 (fair -102)
-- spread away -1.0: -104 (fair 102)
-- total over 44.5: -113 (fair -105)
-- total under 44.5: -103 (fair 105)
+- moneyline home : -101 (fair 104)
+- moneyline away : -109 (fair -104)
+- spread home 1.0: -111 (fair -104)
+- spread away -1.0: -102 (fair 104)
+- total over 44.0: -101 (fair 106)
+- total under 44.0: -115 (fair -106)
 ## Iowa @ Tennessee  2026-12-19T17:00:00Z
 - moneyline home : -181 (fair -166)
 - moneyline away : 158 (fair 166)
@@ -36,10 +29,10 @@
 - total over 55.0: -111 (fair -103)
 - total under 55.0: -105 (fair 103)
 ## Texas Tech @ Miami Florida  2026-12-20T00:30:00Z
-- moneyline home : -262 (fair -233)
-- moneyline away : 222 (fair 233)
-- spread home -7.0: -108 (fair -101)
-- spread away 7.0: -106 (fair 101)
+- moneyline home : -290 (fair -255)
+- moneyline away : 243 (fair 255)
+- spread home -7.5: -110 (fair -103)
+- spread away 7.5: -104 (fair 103)
 - total over 63.5: -112 (fair -104)
 - total under 63.5: -104 (fair 104)
 ## Stephen F. Austin @ Montana State  2026-12-20T01:00:00Z
@@ -64,10 +57,10 @@
 - total over 55.5: -117 (fair -108)
 - total under 55.5: 100 (fair 108)
 ## Delaware @ Miami Ohio  2026-12-22T18:30:00Z
-- moneyline home : 135 (fair 143)
-- moneyline away : -156 (fair -143)
-- spread home 3.0: -111 (fair -103)
-- spread away -3.0: -105 (fair 103)
+- moneyline home : 130 (fair 138)
+- moneyline away : -150 (fair -138)
+- spread home 3.0: -114 (fair -105)
+- spread away -3.0: -102 (fair 105)
 - total over 56.0: -105 (fair 104)
 - total under 56.0: -115 (fair -104)
 ## Toledo @ Georgia Southern  2026-12-22T22:00:00Z
@@ -127,10 +120,10 @@
 - total over 51.5: -102 (fair 108)
 - total under 51.5: -119 (fair -108)
 ## Virginia @ Northwestern  2026-12-26T17:00:00Z
-- moneyline home : -131 (fair -121)
-- moneyline away : 114 (fair 121)
-- spread home -2.0: -110 (fair -102)
-- spread away 2.0: -106 (fair 102)
+- moneyline home : -141 (fair -130)
+- moneyline away : 123 (fair 130)
+- spread home -2.5: -112 (fair -104)
+- spread away 2.5: -104 (fair 104)
 - total over 42.5: -114 (fair -103)
 - total under 42.5: -107 (fair 103)
 ## James Madison @ Pittsburgh  2026-12-26T19:00:00Z
