@@ -1,12 +1,12 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2026-12-18 06:15 UTC: 20 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2026-12-18 08:18 UTC: 20 games, 0 props
 
 ## Charlotte U @ Illinois Chicago  2026-12-18T17:00:00Z
-- moneyline home : -124 (fair -114)
-- moneyline away : 106 (fair 114)
-- spread home -1.5: -112 (fair -104)
-- spread away 1.5: -104 (fair 104)
-- total over 141.0: -114 (fair -104)
-- total under 141.0: -106 (fair 104)
+- moneyline home : -123 (fair -113)
+- moneyline away : 105 (fair 113)
+- spread home -1.5: -111 (fair -103)
+- spread away 1.5: -105 (fair 103)
+- total over 142.0: -110 (fair 100)
+- total under 142.0: -110 (fair 100)
 ## Loyola Chicago @ Florida Atlantic  2026-12-18T19:00:00Z
 - moneyline home : 119 (fair 127)
 - moneyline away : -139 (fair -127)
@@ -15,12 +15,12 @@
 - total over 149.0: -112 (fair -102)
 - total under 149.0: -108 (fair 102)
 ## Colorado State @ Nevada  2026-12-18T21:30:00Z
-- moneyline home : -206 (fair -184)
-- moneyline away : 174 (fair 184)
-- spread home -5.0: -101 (fair 107)
-- spread away 5.0: -116 (fair -107)
-- total over 150.0: -105 (fair 104)
-- total under 150.0: -115 (fair -104)
+- moneyline home : -212 (fair -190)
+- moneyline away : 179 (fair 190)
+- spread home -5.0: -104 (fair 104)
+- spread away 5.0: -112 (fair -104)
+- total over 150.0: -101 (fair 108)
+- total under 150.0: -119 (fair -108)
 ## Southern Indiana @ Vanderbilt  2026-12-18T22:00:00Z
 - spread home -39.0: -104 (fair 104)
 - spread away 39.0: -112 (fair -104)
@@ -41,10 +41,10 @@
 - total over 149.5: -105 (fair 104)
 - total under 149.5: -115 (fair -104)
 ## William & Mary @ Richmond  2026-12-19T00:00:00Z
-- moneyline home : -259 (fair -228)
-- moneyline away : 216 (fair 228)
-- spread home -6.0: -108 (fair 100)
-- spread away 6.0: -108 (fair 100)
+- moneyline home : -265 (fair -232)
+- moneyline away : 220 (fair 232)
+- spread home -6.0: -109 (fair -101)
+- spread away 6.0: -107 (fair 101)
 - total over 163.5: -108 (fair 102)
 - total under 163.5: -112 (fair -102)
 ## SIU Edwardsville @ Valparaiso  2026-12-19T00:00:00Z
@@ -71,8 +71,8 @@
 - moneyline away : -107 (fair 101)
 - spread home -1.0: -104 (fair 104)
 - spread away 1.0: -112 (fair -104)
-- total over 148.0: -115 (fair -104)
-- total under 148.0: -105 (fair 104)
+- total over 149.0: -112 (fair -102)
+- total under 149.0: -108 (fair 102)
 ## Arkansas Little Rock @ Kansas State  2026-12-19T01:00:00Z
 - moneyline home : -1200 (fair -800)
 - moneyline away : 767 (fair 800)
@@ -92,8 +92,8 @@
 - moneyline away : 291 (fair 306)
 - spread home -8.0: -110 (fair -102)
 - spread away 8.0: -106 (fair 102)
-- total over 155.0: -105 (fair 104)
-- total under 155.0: -115 (fair -104)
+- total over 155.0: -109 (fair 101)
+- total under 155.0: -111 (fair -101)
 ## Utah Tech @ Cal Riverside  2026-12-19T01:00:00Z
 - moneyline home : -181 (fair -164)
 - moneyline away : 154 (fair 164)
@@ -109,10 +109,10 @@
 - total over 138.5: -114 (fair -104)
 - total under 138.5: -106 (fair 104)
 ## Iowa State @ Missouri State  2026-12-19T02:30:00Z
-- spread home 30.5: -109 (fair -101)
-- spread away -30.5: -107 (fair 101)
-- total over 133.5: -102 (fair 108)
-- total under 133.5: -119 (fair -108)
+- spread home 30.5: -106 (fair 102)
+- spread away -30.5: -110 (fair -102)
+- total over 133.5: -111 (fair -101)
+- total under 133.5: -109 (fair 101)
 ## San Jose State @ Stanford  2026-12-19T03:00:00Z
 - moneyline home : -719 (fair -547)
 - moneyline away : 523 (fair 547)
@@ -128,7 +128,7 @@
 ## New Mexico @ Cal Irvine  2026-12-19T03:00:00Z
 - moneyline home : 158 (fair 168)
 - moneyline away : -186 (fair -168)
-- spread home 4.5: -108 (fair 100)
-- spread away -4.5: -108 (fair 100)
-- total over 152.5: -109 (fair 101)
-- total under 152.5: -111 (fair -101)
+- spread home 4.5: -109 (fair -101)
+- spread away -4.5: -107 (fair 101)
+- total over 151.5: -105 (fair 104)
+- total under 151.5: -115 (fair -104)

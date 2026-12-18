@@ -1,12 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-18 06:15 UTC: 39 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-18 08:18 UTC: 39 games, 0 props
 
 ## Connecticut @ Florida Atlantic  2026-12-18T16:00:00Z
-- moneyline home : 109 (fair 115)
-- moneyline away : -122 (fair -115)
-- spread home 1.5: -105 (fair 102)
-- spread away -1.5: -109 (fair -102)
-- total over 69.0: -116 (fair -107)
-- total under 69.0: -100 (fair 107)
+- moneyline home : 106 (fair 112)
+- moneyline away : -119 (fair -112)
+- spread home 1.5: -107 (fair 100)
+- spread away -1.5: -107 (fair 100)
+- total over 69.0: -117 (fair -108)
+- total under 69.0: 100 (fair 108)
 ## Cincinnati @ Alabama  2026-12-18T19:30:00Z
 - moneyline home : -620 (fair -486)
 - moneyline away : 464 (fair 486)
@@ -15,10 +15,10 @@
 - total over 54.5: -106 (fair 102)
 - total under 54.5: -110 (fair -102)
 ## Indiana @ BYU  2026-12-19T01:00:00Z
-- moneyline home : 102 (fair 108)
-- moneyline away : -115 (fair -108)
-- spread home 1.0: -107 (fair 100)
-- spread away -1.0: -107 (fair 100)
+- moneyline home : 101 (fair 107)
+- moneyline away : -113 (fair -107)
+- spread home 1.0: -109 (fair -102)
+- spread away -1.0: -105 (fair 102)
 - total over 43.5: -106 (fair 102)
 - total under 43.5: -110 (fair -102)
 ## Iowa @ Tennessee  2026-12-19T17:00:00Z
@@ -29,12 +29,12 @@
 - total over 37.0: -102 (fair 105)
 - total under 37.0: -114 (fair -105)
 ## Boise State @ Texas  2026-12-19T20:30:00Z
-- moneyline home : -878 (fair -639)
-- moneyline away : 612 (fair 639)
-- spread home -17.5: -110 (fair -103)
-- spread away 17.5: -104 (fair 103)
-- total over 51.5: -102 (fair 106)
-- total under 51.5: -115 (fair -106)
+- moneyline home : -884 (fair -642)
+- moneyline away : 615 (fair 642)
+- spread home -17.5: -111 (fair -104)
+- spread away 17.5: -103 (fair 104)
+- total over 51.5: -102 (fair 105)
+- total under 51.5: -114 (fair -105)
 ## South Dakota @ South Dakota State  2026-12-19T21:00:00Z
 - moneyline home : -522 (fair -376)
 - moneyline away : 348 (fair 376)
