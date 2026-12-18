@@ -1,19 +1,19 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-18 00:17 UTC: 39 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-18 01:31 UTC: 39 games, 0 props
 
 ## Connecticut @ Florida Atlantic  2026-12-18T16:00:00Z
 - moneyline home : 104 (fair 110)
 - moneyline away : -117 (fair -110)
 - spread home 1.5: -109 (fair -102)
 - spread away -1.5: -105 (fair 102)
-- total over 68.5: -118 (fair -109)
-- total under 68.5: 101 (fair 109)
+- total over 69.0: -111 (fair -103)
+- total under 69.0: -105 (fair 103)
 ## Cincinnati @ Alabama  2026-12-18T19:30:00Z
 - moneyline home : -614 (fair -482)
 - moneyline away : 461 (fair 482)
 - spread home -16.5: -102 (fair 105)
 - spread away 16.5: -112 (fair -105)
-- total over 54.5: -109 (fair -101)
-- total under 54.5: -107 (fair 101)
+- total over 54.5: -111 (fair -103)
+- total under 54.5: -105 (fair 103)
 ## Indiana @ BYU  2026-12-19T01:00:00Z
 - moneyline home : 102 (fair 108)
 - moneyline away : -115 (fair -108)
@@ -71,10 +71,10 @@
 - total over 55.5: -118 (fair -109)
 - total under 55.5: 101 (fair 109)
 ## Delaware @ Miami Ohio  2026-12-22T18:30:00Z
-- moneyline home : 134 (fair 142)
-- moneyline away : -154 (fair -142)
-- spread home 3.0: -112 (fair -104)
-- spread away -3.0: -104 (fair 104)
+- moneyline home : 135 (fair 143)
+- moneyline away : -156 (fair -143)
+- spread home 3.0: -111 (fair -103)
+- spread away -3.0: -105 (fair 103)
 - total over 56.0: -105 (fair 104)
 - total under 56.0: -115 (fair -104)
 ## Toledo @ Georgia Southern  2026-12-22T22:00:00Z
@@ -253,10 +253,10 @@
 - total over 37.5: -110 (fair 100)
 - total under 37.5: -110 (fair 100)
 ## Memphis @ Louisiana Tech  2027-01-02T20:30:00Z
-- moneyline home : 259 (fair 274)
-- moneyline away : -321 (fair -274)
-- spread home 7.5: -103 (fair 105)
-- spread away -7.5: -113 (fair -105)
+- moneyline home : 253 (fair 268)
+- moneyline away : -313 (fair -268)
+- spread home 7.5: -106 (fair 102)
+- spread away -7.5: -110 (fair -102)
 - total over 56.0: -109 (fair 101)
 - total under 56.0: -111 (fair -101)
 ## Ohio @ North Dakota State  2027-01-02T21:30:00Z
