@@ -1,4 +1,4 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-18 08:18 UTC: 7 games, 0 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-18 08:25 UTC: 7 games, 0 props
 
 ## Chicago Blackhawks @ Ottawa Senators  2026-12-18T18:07:00Z
 - moneyline home : -348 (fair -308)

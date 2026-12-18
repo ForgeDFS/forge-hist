@@ -1,4 +1,4 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2026-12-18 08:18 UTC: 20 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2026-12-18 08:25 UTC: 20 games, 0 props
 
 ## Charlotte U @ Illinois Chicago  2026-12-18T17:00:00Z
 - moneyline home : -123 (fair -113)
