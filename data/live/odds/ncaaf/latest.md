@@ -1,19 +1,19 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-19 08:00 UTC: 36 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-19 10:30 UTC: 36 games, 0 props
 
 ## Iowa @ Tennessee  2026-12-19T17:00:00Z
 - moneyline home : -182 (fair -167)
 - moneyline away : 159 (fair 167)
 - spread home -4.0: -101 (fair 106)
 - spread away 4.0: -114 (fair -106)
-- total over 37.0: -101 (fair 106)
-- total under 37.0: -115 (fair -106)
+- total over 37.0: 101 (fair 109)
+- total under 37.0: -118 (fair -109)
 ## Boise State @ Texas  2026-12-19T20:30:00Z
-- moneyline home : -872 (fair -636)
+- moneyline home : -873 (fair -636)
 - moneyline away : 609 (fair 636)
-- spread home -17.5: -109 (fair -102)
-- spread away 17.5: -105 (fair 102)
-- total over 51.5: -101 (fair 107)
-- total under 51.5: -116 (fair -107)
+- spread home -17.5: -110 (fair -103)
+- spread away 17.5: -104 (fair 103)
+- total over 51.5: -109 (fair -101)
+- total under 51.5: -107 (fair 101)
 ## South Dakota @ South Dakota State  2026-12-19T21:00:00Z
 - moneyline home : -521 (fair -375)
 - moneyline away : 347 (fair 375)
@@ -22,12 +22,12 @@
 - total over 55.0: -112 (fair -104)
 - total under 55.0: -104 (fair 104)
 ## Texas Tech @ Miami Florida  2026-12-20T00:30:00Z
-- moneyline home : -294 (fair -259)
-- moneyline away : 247 (fair 259)
-- spread home -7.5: -113 (fair -105)
-- spread away 7.5: -102 (fair 105)
-- total over 63.5: -102 (fair 106)
-- total under 63.5: -115 (fair -106)
+- moneyline home : -290 (fair -255)
+- moneyline away : 243 (fair 255)
+- spread home -7.5: -110 (fair -103)
+- spread away 7.5: -104 (fair 103)
+- total over 62.0: -110 (fair -102)
+- total under 62.0: -106 (fair 102)
 ## Stephen F. Austin @ Montana State  2026-12-20T01:00:00Z
 - moneyline home : -305 (fair -248)
 - moneyline away : 229 (fair 248)
