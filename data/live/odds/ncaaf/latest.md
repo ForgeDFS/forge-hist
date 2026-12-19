@@ -1,11 +1,11 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-19 06:23 UTC: 36 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-19 08:00 UTC: 36 games, 0 props
 
 ## Iowa @ Tennessee  2026-12-19T17:00:00Z
 - moneyline home : -182 (fair -167)
 - moneyline away : 159 (fair 167)
 - spread home -4.0: -101 (fair 106)
 - spread away 4.0: -114 (fair -106)
-- total over 37.0: -102 (fair 106)
+- total over 37.0: -101 (fair 106)
 - total under 37.0: -115 (fair -106)
 ## Boise State @ Texas  2026-12-19T20:30:00Z
 - moneyline home : -872 (fair -636)
@@ -15,24 +15,24 @@
 - total over 51.5: -101 (fair 107)
 - total under 51.5: -116 (fair -107)
 ## South Dakota @ South Dakota State  2026-12-19T21:00:00Z
-- moneyline home : -522 (fair -376)
-- moneyline away : 348 (fair 376)
+- moneyline home : -521 (fair -375)
+- moneyline away : 347 (fair 375)
 - spread home -12.0: -110 (fair 100)
 - spread away 12.0: -110 (fair 100)
-- total over 55.0: -111 (fair -103)
-- total under 55.0: -105 (fair 103)
+- total over 55.0: -112 (fair -104)
+- total under 55.0: -104 (fair 104)
 ## Texas Tech @ Miami Florida  2026-12-20T00:30:00Z
-- moneyline home : -294 (fair -258)
-- moneyline away : 246 (fair 258)
-- spread home -7.5: -112 (fair -105)
+- moneyline home : -294 (fair -259)
+- moneyline away : 247 (fair 259)
+- spread home -7.5: -113 (fair -105)
 - spread away 7.5: -102 (fair 105)
-- total over 63.5: -103 (fair 105)
-- total under 63.5: -113 (fair -105)
+- total over 63.5: -102 (fair 106)
+- total under 63.5: -115 (fair -106)
 ## Stephen F. Austin @ Montana State  2026-12-20T01:00:00Z
-- moneyline home : -303 (fair -247)
-- moneyline away : 228 (fair 247)
-- spread home -7.0: -114 (fair -104)
-- spread away 7.0: -106 (fair 104)
+- moneyline home : -305 (fair -248)
+- moneyline away : 229 (fair 248)
+- spread home -7.0: -115 (fair -104)
+- spread away 7.0: -105 (fair 104)
 - total over 59.0: -107 (fair 101)
 - total under 59.0: -109 (fair -101)
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
@@ -78,8 +78,8 @@
 - total over 49.0: -108 (fair 102)
 - total under 49.0: -112 (fair -102)
 ## UTSA @ Air Force  2026-12-23T22:30:00Z
-- moneyline home : -351 (fair -295)
-- moneyline away : 279 (fair 295)
+- moneyline home : -353 (fair -297)
+- moneyline away : 281 (fair 297)
 - spread home -9.5: -110 (fair -102)
 - spread away 9.5: -106 (fair 102)
 - total over 54.5: -111 (fair -101)
