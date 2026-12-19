@@ -1,9 +1,2538 @@
 {
- "read_utc": "2026-12-19 18:37",
+ "read_utc": "2026-12-19 20:50",
  "league": [
   null
  ],
  "games": [
+  {
+   "away": "Montreal Canadiens",
+   "home": "Minnesota Wild",
+   "start": "2026-12-20T00:07:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -163,
+     "fair_prob": 0.6039,
+     "fair_american": -152
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 146,
+     "fair_prob": 0.3961,
+     "fair_american": 152
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -1.5,
+     "american": 162,
+     "fair_prob": 0.3703,
+     "fair_american": 170
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 1.5,
+     "american": -185,
+     "fair_prob": 0.6297,
+     "fair_american": -170
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 6.0,
+     "american": 100,
+     "fair_prob": 0.4862,
+     "fair_american": 106
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 6.0,
+     "american": -112,
+     "fair_prob": 0.5138,
+     "fair_american": -106
+    }
+   ],
+   "props": [
+    {
+     "desc": "Juraj Slafkovsky Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 164,
+     "fair_prob": 0.354,
+     "fair_american": 183
+    },
+    {
+     "desc": "Juraj Slafkovsky Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -224,
+     "fair_prob": 0.646,
+     "fair_american": -183
+    },
+    {
+     "desc": "Noah Dobson Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 185,
+     "fair_prob": 0.3294,
+     "fair_american": 204
+    },
+    {
+     "desc": "Noah Dobson Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -250,
+     "fair_prob": 0.6706,
+     "fair_american": -204
+    },
+    {
+     "desc": "Jacob Fowler Total Saves",
+     "units": "Saves",
+     "outcome": "Over",
+     "points": 24.5,
+     "american": -117,
+     "fair_prob": 0.504,
+     "fair_american": -102
+    },
+    {
+     "desc": "Jacob Fowler Total Saves",
+     "units": "Saves",
+     "outcome": "Under",
+     "points": 24.5,
+     "american": -113,
+     "fair_prob": 0.496,
+     "fair_american": 102
+    },
+    {
+     "desc": "Nick Suzuki Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 220,
+     "fair_prob": 0.2921,
+     "fair_american": 242
+    },
+    {
+     "desc": "Nick Suzuki Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -312,
+     "fair_prob": 0.7079,
+     "fair_american": -242
+    },
+    {
+     "desc": "Ryan Hartman Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 110,
+     "fair_prob": 0.4425,
+     "fair_american": 126
+    },
+    {
+     "desc": "Ryan Hartman Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -150,
+     "fair_prob": 0.5575,
+     "fair_american": -126
+    },
+    {
+     "desc": "Maxim Shabanov Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -105,
+     "fair_prob": 0.4754,
+     "fair_american": 110
+    },
+    {
+     "desc": "Maxim Shabanov Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -130,
+     "fair_prob": 0.5246,
+     "fair_american": -110
+    },
+    {
+     "desc": "Brock Faber Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 125,
+     "fair_prob": 0.4165,
+     "fair_american": 140
+    },
+    {
+     "desc": "Brock Faber Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -165,
+     "fair_prob": 0.5835,
+     "fair_american": -140
+    },
+    {
+     "desc": "Dylan Larkin Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -132,
+     "fair_prob": 0.5323,
+     "fair_american": -114
+    },
+    {
+     "desc": "Dylan Larkin Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -100,
+     "fair_prob": 0.4677,
+     "fair_american": 114
+    },
+    {
+     "desc": "Lane Hutson Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -140,
+     "fair_prob": 0.5446,
+     "fair_american": -120
+    },
+    {
+     "desc": "Lane Hutson Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": 105,
+     "fair_prob": 0.4554,
+     "fair_american": 120
+    },
+    {
+     "desc": "Lane Hutson Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -109,
+     "fair_prob": 0.4878,
+     "fair_american": 105
+    },
+    {
+     "desc": "Lane Hutson Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -121,
+     "fair_prob": 0.5122,
+     "fair_american": -105
+    },
+    {
+     "desc": "Blake Coleman Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 230,
+     "fair_prob": 0.2832,
+     "fair_american": 253
+    },
+    {
+     "desc": "Blake Coleman Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -329,
+     "fair_prob": 0.7168,
+     "fair_american": -253
+    },
+    {
+     "desc": "Ryan Hartman Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -157,
+     "fair_prob": 0.5711,
+     "fair_american": -133
+    },
+    {
+     "desc": "Ryan Hartman Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": 118,
+     "fair_prob": 0.4289,
+     "fair_american": 133
+    },
+    {
+     "desc": "Joel Eriksson Ek Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -151,
+     "fair_prob": 0.5617,
+     "fair_american": -128
+    },
+    {
+     "desc": "Joel Eriksson Ek Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": 113,
+     "fair_prob": 0.4383,
+     "fair_american": 128
+    },
+    {
+     "desc": "Danila Yurov Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 340,
+     "fair_prob": 0.2124,
+     "fair_american": 371
+    },
+    {
+     "desc": "Danila Yurov Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -535,
+     "fair_prob": 0.7876,
+     "fair_american": -371
+    },
+    {
+     "desc": "Cole Caufield Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 2.5,
+     "american": -119,
+     "fair_prob": 0.5081,
+     "fair_american": -103
+    },
+    {
+     "desc": "Cole Caufield Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 2.5,
+     "american": -111,
+     "fair_prob": 0.4919,
+     "fair_american": 103
+    },
+    {
+     "desc": "Juraj Slafkovsky Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -190,
+     "fair_prob": 0.6113,
+     "fair_american": -157
+    },
+    {
+     "desc": "Juraj Slafkovsky Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": 140,
+     "fair_prob": 0.3887,
+     "fair_american": 157
+    },
+    {
+     "desc": "Joel Eriksson Ek Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 180,
+     "fair_prob": 0.3338,
+     "fair_american": 200
+    },
+    {
+     "desc": "Joel Eriksson Ek Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -248,
+     "fair_prob": 0.6662,
+     "fair_american": -200
+    },
+    {
+     "desc": "Nick Suzuki Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -180,
+     "fair_prob": 0.5965,
+     "fair_american": -148
+    },
+    {
+     "desc": "Nick Suzuki Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": 130,
+     "fair_prob": 0.4035,
+     "fair_american": 148
+    },
+    {
+     "desc": "Maxim Shabanov Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -125,
+     "fair_prob": 0.5192,
+     "fair_american": -108
+    },
+    {
+     "desc": "Maxim Shabanov Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": -106,
+     "fair_prob": 0.4808,
+     "fair_american": 108
+    },
+    {
+     "desc": "Nick Suzuki Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -175,
+     "fair_prob": 0.5941,
+     "fair_american": -146
+    },
+    {
+     "desc": "Nick Suzuki Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": 130,
+     "fair_prob": 0.4059,
+     "fair_american": 146
+    },
+    {
+     "desc": "Quinn Hughes Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 330,
+     "fair_prob": 0.2174,
+     "fair_american": 360
+    },
+    {
+     "desc": "Quinn Hughes Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -514,
+     "fair_prob": 0.7826,
+     "fair_american": -360
+    },
+    {
+     "desc": "Maxim Shabanov Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 195,
+     "fair_prob": 0.317,
+     "fair_american": 215
+    },
+    {
+     "desc": "Maxim Shabanov Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -271,
+     "fair_prob": 0.683,
+     "fair_american": -215
+    },
+    {
+     "desc": "Ryan Hartman Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -475,
+     "fair_prob": 0.7631,
+     "fair_american": -322
+    },
+    {
+     "desc": "Ryan Hartman Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 290,
+     "fair_prob": 0.2369,
+     "fair_american": 322
+    },
+    {
+     "desc": "Dylan Larkin Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 2.5,
+     "american": 105,
+     "fair_prob": 0.4554,
+     "fair_american": 120
+    },
+    {
+     "desc": "Dylan Larkin Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 2.5,
+     "american": -140,
+     "fair_prob": 0.5446,
+     "fair_american": -120
+    },
+    {
+     "desc": "Dylan Larkin Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 210,
+     "fair_prob": 0.3015,
+     "fair_american": 232
+    },
+    {
+     "desc": "Dylan Larkin Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -296,
+     "fair_prob": 0.6985,
+     "fair_american": -232
+    },
+    {
+     "desc": "Noah Dobson Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -138,
+     "fair_prob": 0.5419,
+     "fair_american": -118
+    },
+    {
+     "desc": "Noah Dobson Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": 104,
+     "fair_prob": 0.4581,
+     "fair_american": 118
+    },
+    {
+     "desc": "Brock Faber Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 2.5,
+     "american": 151,
+     "fair_prob": 0.3722,
+     "fair_american": 169
+    },
+    {
+     "desc": "Brock Faber Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 2.5,
+     "american": -205,
+     "fair_prob": 0.6278,
+     "fair_american": -169
+    },
+    {
+     "desc": "Brock Faber Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 185,
+     "fair_prob": 0.3279,
+     "fair_american": 205
+    },
+    {
+     "desc": "Brock Faber Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -256,
+     "fair_prob": 0.6721,
+     "fair_american": -205
+    },
+    {
+     "desc": "Ryan Hartman Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 215,
+     "fair_prob": 0.2967,
+     "fair_american": 237
+    },
+    {
+     "desc": "Ryan Hartman Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -304,
+     "fair_prob": 0.7033,
+     "fair_american": -237
+    },
+    {
+     "desc": "Bobby Brink Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 400,
+     "fair_prob": 0.1854,
+     "fair_american": 439
+    },
+    {
+     "desc": "Bobby Brink Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -725,
+     "fair_prob": 0.8146,
+     "fair_american": -439
+    },
+    {
+     "desc": "Quinn Hughes Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 2.5,
+     "american": 100,
+     "fair_prob": 0.4615,
+     "fair_american": 117
+    },
+    {
+     "desc": "Quinn Hughes Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 2.5,
+     "american": -140,
+     "fair_prob": 0.5385,
+     "fair_american": -117
+    },
+    {
+     "desc": "Cole Caufield Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 190,
+     "fair_prob": 0.3222,
+     "fair_american": 210
+    },
+    {
+     "desc": "Cole Caufield Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -264,
+     "fair_prob": 0.6778,
+     "fair_american": -210
+    },
+    {
+     "desc": "Cole Caufield Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 170,
+     "fair_prob": 0.3461,
+     "fair_american": 189
+    },
+    {
+     "desc": "Cole Caufield Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -233,
+     "fair_prob": 0.6539,
+     "fair_american": -189
+    },
+    {
+     "desc": "Juraj Slafkovsky Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 290,
+     "fair_prob": 0.2397,
+     "fair_american": 317
+    },
+    {
+     "desc": "Juraj Slafkovsky Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -436,
+     "fair_prob": 0.7603,
+     "fair_american": -317
+    },
+    {
+     "desc": "Matt Boldy Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 3.5,
+     "american": 104,
+     "fair_prob": 0.4589,
+     "fair_american": 118
+    },
+    {
+     "desc": "Matt Boldy Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 3.5,
+     "american": -137,
+     "fair_prob": 0.5411,
+     "fair_american": -118
+    },
+    {
+     "desc": "Joel Eriksson Ek Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 136,
+     "fair_prob": 0.3959,
+     "fair_american": 153
+    },
+    {
+     "desc": "Joel Eriksson Ek Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -183,
+     "fair_prob": 0.6041,
+     "fair_american": -153
+    },
+    {
+     "desc": "Matt Boldy Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -104,
+     "fair_prob": 0.4768,
+     "fair_american": 110
+    },
+    {
+     "desc": "Matt Boldy Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -127,
+     "fair_prob": 0.5232,
+     "fair_american": -110
+    },
+    {
+     "desc": "Joel Eriksson Ek Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 2.5,
+     "american": -155,
+     "fair_prob": 0.5665,
+     "fair_american": -131
+    },
+    {
+     "desc": "Joel Eriksson Ek Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 2.5,
+     "american": 115,
+     "fair_prob": 0.4335,
+     "fair_american": 131
+    },
+    {
+     "desc": "Lane Hutson Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -125,
+     "fair_prob": 0.5147,
+     "fair_american": -106
+    },
+    {
+     "desc": "Lane Hutson Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": -110,
+     "fair_prob": 0.4853,
+     "fair_american": 106
+    },
+    {
+     "desc": "Quinn Hughes Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": -235,
+     "fair_prob": 0.6545,
+     "fair_american": -189
+    },
+    {
+     "desc": "Quinn Hughes Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": 170,
+     "fair_prob": 0.3455,
+     "fair_american": 189
+    },
+    {
+     "desc": "Nick Suzuki Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -107,
+     "fair_prob": 0.4829,
+     "fair_american": 107
+    },
+    {
+     "desc": "Nick Suzuki Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -124,
+     "fair_prob": 0.5171,
+     "fair_american": -107
+    },
+    {
+     "desc": "Quinn Hughes Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -174,
+     "fair_prob": 0.5936,
+     "fair_american": -146
+    },
+    {
+     "desc": "Quinn Hughes Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": 130,
+     "fair_prob": 0.4064,
+     "fair_american": 146
+    },
+    {
+     "desc": "Juraj Slafkovsky Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -120,
+     "fair_prob": 0.5049,
+     "fair_american": -102
+    },
+    {
+     "desc": "Juraj Slafkovsky Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -115,
+     "fair_prob": 0.4951,
+     "fair_american": 102
+    },
+    {
+     "desc": "Matt Boldy Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 130,
+     "fair_prob": 0.4064,
+     "fair_american": 146
+    },
+    {
+     "desc": "Matt Boldy Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -174,
+     "fair_prob": 0.5936,
+     "fair_american": -146
+    },
+    {
+     "desc": "Cole Caufield Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -150,
+     "fair_prob": 0.561,
+     "fair_american": -128
+    },
+    {
+     "desc": "Cole Caufield Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": 113,
+     "fair_prob": 0.439,
+     "fair_american": 128
+    },
+    {
+     "desc": "Maxim Shabanov Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 275,
+     "fair_prob": 0.2493,
+     "fair_american": 301
+    },
+    {
+     "desc": "Maxim Shabanov Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -408,
+     "fair_prob": 0.7507,
+     "fair_american": -301
+    },
+    {
+     "desc": "Dylan Larkin Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 190,
+     "fair_prob": 0.3222,
+     "fair_american": 210
+    },
+    {
+     "desc": "Dylan Larkin Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -264,
+     "fair_prob": 0.6778,
+     "fair_american": -210
+    },
+    {
+     "desc": "Alex Newhook Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 420,
+     "fair_prob": 0.1798,
+     "fair_american": 456
+    },
+    {
+     "desc": "Alex Newhook Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -716,
+     "fair_prob": 0.8202,
+     "fair_american": -456
+    },
+    {
+     "desc": "Matt Boldy Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": 180,
+     "fair_prob": 0.3346,
+     "fair_american": 199
+    },
+    {
+     "desc": "Matt Boldy Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": -245,
+     "fair_prob": 0.6654,
+     "fair_american": -199
+    },
+    {
+     "desc": "Jesper Wallstedt Total Saves",
+     "units": "Saves",
+     "outcome": "Over",
+     "points": 22.5,
+     "american": -105,
+     "fair_prob": 0.4754,
+     "fair_american": 110
+    },
+    {
+     "desc": "Jesper Wallstedt Total Saves",
+     "units": "Saves",
+     "outcome": "Under",
+     "points": 22.5,
+     "american": -130,
+     "fair_prob": 0.5246,
+     "fair_american": -110
+    }
+   ]
+  },
+  {
+   "away": "San Jose Sharks",
+   "home": "Vancouver Canucks",
+   "start": "2026-12-20T03:07:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": 147,
+     "fair_prob": 0.3946,
+     "fair_american": 153
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": -164,
+     "fair_prob": 0.6054,
+     "fair_american": -153
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": 1.5,
+     "american": -166,
+     "fair_prob": 0.6056,
+     "fair_american": -154
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": -1.5,
+     "american": 146,
+     "fair_prob": 0.3944,
+     "fair_american": 154
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 6.5,
+     "american": -134,
+     "fair_prob": 0.5564,
+     "fair_american": -125
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 6.5,
+     "american": 119,
+     "fair_prob": 0.4436,
+     "fair_american": 125
+    }
+   ],
+   "props": [
+    {
+     "desc": "Ivar Stenberg Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 130,
+     "fair_prob": 0.4069,
+     "fair_american": 146
+    },
+    {
+     "desc": "Ivar Stenberg Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -173,
+     "fair_prob": 0.5931,
+     "fair_american": -146
+    },
+    {
+     "desc": "Liam Ohgren Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -112,
+     "fair_prob": 0.4939,
+     "fair_american": 102
+    },
+    {
+     "desc": "Liam Ohgren Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -118,
+     "fair_prob": 0.5061,
+     "fair_american": -102
+    },
+    {
+     "desc": "Mason Marchment Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 196,
+     "fair_prob": 0.3158,
+     "fair_american": 217
+    },
+    {
+     "desc": "Mason Marchment Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -273,
+     "fair_prob": 0.6842,
+     "fair_american": -217
+    },
+    {
+     "desc": "Kiefer Sherwood Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 125,
+     "fair_prob": 0.4112,
+     "fair_american": 143
+    },
+    {
+     "desc": "Kiefer Sherwood Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -175,
+     "fair_prob": 0.5888,
+     "fair_american": -143
+    },
+    {
+     "desc": "Brock Boeser Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -209,
+     "fair_prob": 0.6321,
+     "fair_american": -172
+    },
+    {
+     "desc": "Brock Boeser Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": 154,
+     "fair_prob": 0.3679,
+     "fair_american": 172
+    },
+    {
+     "desc": "Mason Marchment Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -120,
+     "fair_prob": 0.5123,
+     "fair_american": -105
+    },
+    {
+     "desc": "Mason Marchment Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": -108,
+     "fair_prob": 0.4877,
+     "fair_american": 105
+    },
+    {
+     "desc": "Macklin Celebrini Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 3.5,
+     "american": -105,
+     "fair_prob": 0.4788,
+     "fair_american": 109
+    },
+    {
+     "desc": "Macklin Celebrini Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 3.5,
+     "american": -126,
+     "fair_prob": 0.5212,
+     "fair_american": -109
+    },
+    {
+     "desc": "Liam Ohgren Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 200,
+     "fair_prob": 0.3117,
+     "fair_american": 221
+    },
+    {
+     "desc": "Liam Ohgren Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -279,
+     "fair_prob": 0.6883,
+     "fair_american": -221
+    },
+    {
+     "desc": "Luca Cagnoni Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -113,
+     "fair_prob": 0.496,
+     "fair_american": 102
+    },
+    {
+     "desc": "Luca Cagnoni Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": -117,
+     "fair_prob": 0.504,
+     "fair_american": -102
+    },
+    {
+     "desc": "Will Smith Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 2.5,
+     "american": 129,
+     "fair_prob": 0.4085,
+     "fair_american": 145
+    },
+    {
+     "desc": "Will Smith Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 2.5,
+     "american": -172,
+     "fair_prob": 0.5915,
+     "fair_american": -145
+    },
+    {
+     "desc": "Alex Wennberg Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 310,
+     "fair_prob": 0.228,
+     "fair_american": 339
+    },
+    {
+     "desc": "Alex Wennberg Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -474,
+     "fair_prob": 0.772,
+     "fair_american": -339
+    },
+    {
+     "desc": "Ivar Stenberg Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -185,
+     "fair_prob": 0.604,
+     "fair_american": -153
+    },
+    {
+     "desc": "Ivar Stenberg Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": 135,
+     "fair_prob": 0.396,
+     "fair_american": 153
+    },
+    {
+     "desc": "Michael Misa Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 330,
+     "fair_prob": 0.2174,
+     "fair_american": 360
+    },
+    {
+     "desc": "Michael Misa Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -514,
+     "fair_prob": 0.7826,
+     "fair_american": -360
+    },
+    {
+     "desc": "Will Smith Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -176,
+     "fair_prob": 0.5956,
+     "fair_american": -147
+    },
+    {
+     "desc": "Will Smith Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": 131,
+     "fair_prob": 0.4044,
+     "fair_american": 147
+    },
+    {
+     "desc": "Jonathan Lekkerim\u00e4ki Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -162,
+     "fair_prob": 0.5774,
+     "fair_american": -137
+    },
+    {
+     "desc": "Jonathan Lekkerim\u00e4ki Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": 121,
+     "fair_prob": 0.4226,
+     "fair_american": 137
+    },
+    {
+     "desc": "Tyler Toffoli Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 210,
+     "fair_prob": 0.3015,
+     "fair_american": 232
+    },
+    {
+     "desc": "Tyler Toffoli Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -296,
+     "fair_prob": 0.6985,
+     "fair_american": -232
+    },
+    {
+     "desc": "Marco Rossi Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -140,
+     "fair_prob": 0.5482,
+     "fair_american": -121
+    },
+    {
+     "desc": "Marco Rossi Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": 108,
+     "fair_prob": 0.4518,
+     "fair_american": 121
+    },
+    {
+     "desc": "Dmitry Orlov Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 176,
+     "fair_prob": 0.3386,
+     "fair_american": 195
+    },
+    {
+     "desc": "Dmitry Orlov Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -242,
+     "fair_prob": 0.6614,
+     "fair_american": -195
+    },
+    {
+     "desc": "Kiefer Sherwood Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 240,
+     "fair_prob": 0.2749,
+     "fair_american": 264
+    },
+    {
+     "desc": "Kiefer Sherwood Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -346,
+     "fair_prob": 0.7251,
+     "fair_american": -264
+    },
+    {
+     "desc": "Jonathan Lekkerim\u00e4ki Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 158,
+     "fair_prob": 0.3625,
+     "fair_american": 176
+    },
+    {
+     "desc": "Jonathan Lekkerim\u00e4ki Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -214,
+     "fair_prob": 0.6375,
+     "fair_american": -176
+    },
+    {
+     "desc": "Alex Wennberg Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 145,
+     "fair_prob": 0.3813,
+     "fair_american": 162
+    },
+    {
+     "desc": "Alex Wennberg Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -196,
+     "fair_prob": 0.6187,
+     "fair_american": -162
+    },
+    {
+     "desc": "Liam Ohgren Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 2.5,
+     "american": 130,
+     "fair_prob": 0.4064,
+     "fair_american": 146
+    },
+    {
+     "desc": "Liam Ohgren Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 2.5,
+     "american": -174,
+     "fair_prob": 0.5936,
+     "fair_american": -146
+    },
+    {
+     "desc": "Filip Hronek Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -140,
+     "fair_prob": 0.5446,
+     "fair_american": -120
+    },
+    {
+     "desc": "Filip Hronek Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": 105,
+     "fair_prob": 0.4554,
+     "fair_american": 120
+    },
+    {
+     "desc": "Kiefer Sherwood Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -127,
+     "fair_prob": 0.5232,
+     "fair_american": -110
+    },
+    {
+     "desc": "Kiefer Sherwood Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": -104,
+     "fair_prob": 0.4768,
+     "fair_american": 110
+    },
+    {
+     "desc": "Luca Cagnoni Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 124,
+     "fair_prob": 0.4176,
+     "fair_american": 139
+    },
+    {
+     "desc": "Luca Cagnoni Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -165,
+     "fair_prob": 0.5824,
+     "fair_american": -139
+    },
+    {
+     "desc": "Macklin Celebrini Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -105,
+     "fair_prob": 0.4779,
+     "fair_american": 109
+    },
+    {
+     "desc": "Macklin Celebrini Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -127,
+     "fair_prob": 0.5221,
+     "fair_american": -109
+    },
+    {
+     "desc": "Linus Karlsson Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 320,
+     "fair_prob": 0.2226,
+     "fair_american": 349
+    },
+    {
+     "desc": "Linus Karlsson Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -494,
+     "fair_prob": 0.7774,
+     "fair_american": -349
+    },
+    {
+     "desc": "Michael Misa Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 125,
+     "fair_prob": 0.4138,
+     "fair_american": 142
+    },
+    {
+     "desc": "Michael Misa Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -170,
+     "fair_prob": 0.5862,
+     "fair_american": -142
+    },
+    {
+     "desc": "Brock Boeser Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 2.5,
+     "american": 131,
+     "fair_prob": 0.4044,
+     "fair_american": 147
+    },
+    {
+     "desc": "Brock Boeser Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 2.5,
+     "american": -176,
+     "fair_prob": 0.5956,
+     "fair_american": -147
+    },
+    {
+     "desc": "Marco Rossi Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 200,
+     "fair_prob": 0.3117,
+     "fair_american": 221
+    },
+    {
+     "desc": "Marco Rossi Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -279,
+     "fair_prob": 0.6883,
+     "fair_american": -221
+    },
+    {
+     "desc": "Brock Boeser Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 196,
+     "fair_prob": 0.3138,
+     "fair_american": 219
+    },
+    {
+     "desc": "Brock Boeser Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -283,
+     "fair_prob": 0.6862,
+     "fair_american": -219
+    },
+    {
+     "desc": "Macklin Celebrini Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -100,
+     "fair_prob": 0.4677,
+     "fair_american": 114
+    },
+    {
+     "desc": "Macklin Celebrini Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": -132,
+     "fair_prob": 0.5323,
+     "fair_american": -114
+    },
+    {
+     "desc": "Liam Ohgren Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 290,
+     "fair_prob": 0.2397,
+     "fair_american": 317
+    },
+    {
+     "desc": "Liam Ohgren Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -436,
+     "fair_prob": 0.7603,
+     "fair_american": -317
+    },
+    {
+     "desc": "Luca Cagnoni Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 145,
+     "fair_prob": 0.3813,
+     "fair_american": 162
+    },
+    {
+     "desc": "Luca Cagnoni Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -196,
+     "fair_prob": 0.6187,
+     "fair_american": -162
+    },
+    {
+     "desc": "Tyler Toffoli Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -110,
+     "fair_prob": 0.4853,
+     "fair_american": 106
+    },
+    {
+     "desc": "Tyler Toffoli Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -125,
+     "fair_prob": 0.5147,
+     "fair_american": -106
+    },
+    {
+     "desc": "Kiefer Sherwood Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 330,
+     "fair_prob": 0.2156,
+     "fair_american": 364
+    },
+    {
+     "desc": "Kiefer Sherwood Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -550,
+     "fair_prob": 0.7844,
+     "fair_american": -364
+    },
+    {
+     "desc": "Mason Marchment Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -120,
+     "fair_prob": 0.5049,
+     "fair_american": -102
+    },
+    {
+     "desc": "Mason Marchment Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -115,
+     "fair_prob": 0.4951,
+     "fair_american": 102
+    },
+    {
+     "desc": "Jonathan Lekkerim\u00e4ki Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 211,
+     "fair_prob": 0.3006,
+     "fair_american": 233
+    },
+    {
+     "desc": "Jonathan Lekkerim\u00e4ki Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -297,
+     "fair_prob": 0.6994,
+     "fair_american": -233
+    },
+    {
+     "desc": "Will Smith Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 170,
+     "fair_prob": 0.3441,
+     "fair_american": 191
+    },
+    {
+     "desc": "Will Smith Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -240,
+     "fair_prob": 0.6559,
+     "fair_american": -191
+    },
+    {
+     "desc": "Michael Misa Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 200,
+     "fair_prob": 0.3117,
+     "fair_american": 221
+    },
+    {
+     "desc": "Michael Misa Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -279,
+     "fair_prob": 0.6883,
+     "fair_american": -221
+    },
+    {
+     "desc": "Mason Marchment Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 260,
+     "fair_prob": 0.2596,
+     "fair_american": 285
+    },
+    {
+     "desc": "Mason Marchment Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -381,
+     "fair_prob": 0.7404,
+     "fair_american": -285
+    },
+    {
+     "desc": "Filip Hronek Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -155,
+     "fair_prob": 0.5665,
+     "fair_american": -131
+    },
+    {
+     "desc": "Filip Hronek Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": 115,
+     "fair_prob": 0.4335,
+     "fair_american": 131
+    },
+    {
+     "desc": "Tyler Toffoli Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 176,
+     "fair_prob": 0.3386,
+     "fair_american": 195
+    },
+    {
+     "desc": "Tyler Toffoli Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -242,
+     "fair_prob": 0.6614,
+     "fair_american": -195
+    },
+    {
+     "desc": "Alex Wennberg Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": 110,
+     "fair_prob": 0.4425,
+     "fair_american": 126
+    },
+    {
+     "desc": "Alex Wennberg Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": -150,
+     "fair_prob": 0.5575,
+     "fair_american": -126
+    },
+    {
+     "desc": "Ivar Stenberg Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 162,
+     "fair_prob": 0.357,
+     "fair_american": 180
+    },
+    {
+     "desc": "Ivar Stenberg Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -220,
+     "fair_prob": 0.643,
+     "fair_american": -180
+    },
+    {
+     "desc": "Tyler Toffoli Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -161,
+     "fair_prob": 0.5769,
+     "fair_american": -136
+    },
+    {
+     "desc": "Tyler Toffoli Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": 121,
+     "fair_prob": 0.4231,
+     "fair_american": 136
+    },
+    {
+     "desc": "Marco Rossi Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 122,
+     "fair_prob": 0.4209,
+     "fair_american": 138
+    },
+    {
+     "desc": "Marco Rossi Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -163,
+     "fair_prob": 0.5791,
+     "fair_american": -138
+    },
+    {
+     "desc": "Macklin Celebrini Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -182,
+     "fair_prob": 0.6037,
+     "fair_american": -152
+    },
+    {
+     "desc": "Macklin Celebrini Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": 136,
+     "fair_prob": 0.3963,
+     "fair_american": 152
+    },
+    {
+     "desc": "Darnell Nurse Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -106,
+     "fair_prob": 0.4808,
+     "fair_american": 108
+    },
+    {
+     "desc": "Darnell Nurse Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": -125,
+     "fair_prob": 0.5192,
+     "fair_american": -108
+    },
+    {
+     "desc": "Dmitry Orlov Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 150,
+     "fair_prob": 0.3731,
+     "fair_american": 168
+    },
+    {
+     "desc": "Dmitry Orlov Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -205,
+     "fair_prob": 0.6269,
+     "fair_american": -168
+    },
+    {
+     "desc": "Brock Boeser Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -104,
+     "fair_prob": 0.4768,
+     "fair_american": 110
+    },
+    {
+     "desc": "Brock Boeser Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -127,
+     "fair_prob": 0.5232,
+     "fair_american": -110
+    },
+    {
+     "desc": "Marco Rossi Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -175,
+     "fair_prob": 0.5941,
+     "fair_american": -146
+    },
+    {
+     "desc": "Marco Rossi Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": 130,
+     "fair_prob": 0.4059,
+     "fair_american": 146
+    },
+    {
+     "desc": "Will Smith Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 130,
+     "fair_prob": 0.4064,
+     "fair_american": 146
+    },
+    {
+     "desc": "Will Smith Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -174,
+     "fair_prob": 0.5936,
+     "fair_american": -146
+    },
+    {
+     "desc": "Linus Karlsson Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": 112,
+     "fair_prob": 0.4408,
+     "fair_american": 127
+    },
+    {
+     "desc": "Linus Karlsson Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -149,
+     "fair_prob": 0.5592,
+     "fair_american": -127
+    },
+    {
+     "desc": "Ivar Stenberg Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -164,
+     "fair_prob": 0.5829,
+     "fair_american": -140
+    },
+    {
+     "desc": "Ivar Stenberg Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": 125,
+     "fair_prob": 0.4171,
+     "fair_american": 140
+    },
+    {
+     "desc": "Jonathan Lekkerim\u00e4ki Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -135,
+     "fair_prob": 0.5371,
+     "fair_american": -116
+    },
+    {
+     "desc": "Jonathan Lekkerim\u00e4ki Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": 102,
+     "fair_prob": 0.4629,
+     "fair_american": 116
+    }
+   ]
+  },
+  {
+   "away": "Tampa Bay Lightning",
+   "home": "Toronto Maple Leafs",
+   "start": "2026-12-20T00:07:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": 121,
+     "fair_prob": 0.4422,
+     "fair_american": 126
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": -133,
+     "fair_prob": 0.5578,
+     "fair_american": -126
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": 1.5,
+     "american": -214,
+     "fair_prob": 0.6609,
+     "fair_american": -195
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": -1.5,
+     "american": 186,
+     "fair_prob": 0.3391,
+     "fair_american": 195
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 6.0,
+     "american": -117,
+     "fair_prob": 0.5238,
+     "fair_american": -110
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 6.0,
+     "american": 104,
+     "fair_prob": 0.4762,
+     "fair_american": 110
+    }
+   ],
+   "props": [
+    {
+     "desc": "John Tavares Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -146,
+     "fair_prob": 0.5548,
+     "fair_american": -125
+    },
+    {
+     "desc": "John Tavares Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": 110,
+     "fair_prob": 0.4452,
+     "fair_american": 125
+    },
+    {
+     "desc": "Kirill Marchenko Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 128,
+     "fair_prob": 0.4095,
+     "fair_american": 144
+    },
+    {
+     "desc": "Kirill Marchenko Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -172,
+     "fair_prob": 0.5905,
+     "fair_american": -144
+    },
+    {
+     "desc": "Auston Matthews Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 160,
+     "fair_prob": 0.3594,
+     "fair_american": 178
+    },
+    {
+     "desc": "Auston Matthews Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -218,
+     "fair_prob": 0.6406,
+     "fair_american": -178
+    },
+    {
+     "desc": "Nikita Kucherov Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -190,
+     "fair_prob": 0.6122,
+     "fair_american": -158
+    },
+    {
+     "desc": "Nikita Kucherov Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": 141,
+     "fair_prob": 0.3878,
+     "fair_american": 158
+    },
+    {
+     "desc": "Gavin McKenna Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 155,
+     "fair_prob": 0.3666,
+     "fair_american": 173
+    },
+    {
+     "desc": "Gavin McKenna Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -210,
+     "fair_prob": 0.6334,
+     "fair_american": -173
+    },
+    {
+     "desc": "Gage Goncalves Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 340,
+     "fair_prob": 0.2124,
+     "fair_american": 371
+    },
+    {
+     "desc": "Gage Goncalves Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -535,
+     "fair_prob": 0.7876,
+     "fair_american": -371
+    },
+    {
+     "desc": "Anthony Cirelli Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 300,
+     "fair_prob": 0.2337,
+     "fair_american": 328
+    },
+    {
+     "desc": "Anthony Cirelli Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -455,
+     "fair_prob": 0.7663,
+     "fair_american": -328
+    },
+    {
+     "desc": "Anthony Cirelli Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 110,
+     "fair_prob": 0.4425,
+     "fair_american": 126
+    },
+    {
+     "desc": "Anthony Cirelli Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -150,
+     "fair_prob": 0.5575,
+     "fair_american": -126
+    },
+    {
+     "desc": "Kirill Marchenko Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 230,
+     "fair_prob": 0.2832,
+     "fair_american": 253
+    },
+    {
+     "desc": "Kirill Marchenko Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -329,
+     "fair_prob": 0.7168,
+     "fair_american": -253
+    },
+    {
+     "desc": "Gavin McKenna Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 330,
+     "fair_prob": 0.2174,
+     "fair_american": 360
+    },
+    {
+     "desc": "Gavin McKenna Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -514,
+     "fair_prob": 0.7826,
+     "fair_american": -360
+    },
+    {
+     "desc": "William Nylander Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 260,
+     "fair_prob": 0.2587,
+     "fair_american": 287
+    },
+    {
+     "desc": "William Nylander Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -390,
+     "fair_prob": 0.7413,
+     "fair_american": -287
+    },
+    {
+     "desc": "William Nylander Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -259,
+     "fair_prob": 0.6743,
+     "fair_american": -207
+    },
+    {
+     "desc": "William Nylander Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 187,
+     "fair_prob": 0.3257,
+     "fair_american": 207
+    },
+    {
+     "desc": "John Carlson Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 100,
+     "fair_prob": 0.4677,
+     "fair_american": 114
+    },
+    {
+     "desc": "John Carlson Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -132,
+     "fair_prob": 0.5323,
+     "fair_american": -114
+    },
+    {
+     "desc": "William Nylander Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -198,
+     "fair_prob": 0.6214,
+     "fair_american": -164
+    },
+    {
+     "desc": "William Nylander Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": 147,
+     "fair_prob": 0.3786,
+     "fair_american": 164
+    },
+    {
+     "desc": "Jack Roslovic Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 330,
+     "fair_prob": 0.2174,
+     "fair_american": 360
+    },
+    {
+     "desc": "Jack Roslovic Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -514,
+     "fair_prob": 0.7826,
+     "fair_american": -360
+    },
+    {
+     "desc": "Brayden Point Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 175,
+     "fair_prob": 0.3373,
+     "fair_american": 196
+    },
+    {
+     "desc": "Brayden Point Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -250,
+     "fair_prob": 0.6627,
+     "fair_american": -196
+    },
+    {
+     "desc": "Darren Raddysh Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -146,
+     "fair_prob": 0.5548,
+     "fair_american": -125
+    },
+    {
+     "desc": "Darren Raddysh Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 110,
+     "fair_prob": 0.4452,
+     "fair_american": 125
+    },
+    {
+     "desc": "Nikita Kucherov Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 150,
+     "fair_prob": 0.3738,
+     "fair_american": 167
+    },
+    {
+     "desc": "Nikita Kucherov Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -203,
+     "fair_prob": 0.6262,
+     "fair_american": -167
+    },
+    {
+     "desc": "John Tavares Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 161,
+     "fair_prob": 0.3582,
+     "fair_american": 179
+    },
+    {
+     "desc": "John Tavares Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -219,
+     "fair_prob": 0.6418,
+     "fair_american": -179
+    },
+    {
+     "desc": "Jake Guentzel Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 120,
+     "fair_prob": 0.4248,
+     "fair_american": 135
+    },
+    {
+     "desc": "Jake Guentzel Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -160,
+     "fair_prob": 0.5752,
+     "fair_american": -135
+    },
+    {
+     "desc": "John Tavares Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 260,
+     "fair_prob": 0.2596,
+     "fair_american": 285
+    },
+    {
+     "desc": "John Tavares Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -381,
+     "fair_prob": 0.7404,
+     "fair_american": -285
+    },
+    {
+     "desc": "Darren Raddysh Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 2.5,
+     "american": 110,
+     "fair_prob": 0.4452,
+     "fair_american": 125
+    },
+    {
+     "desc": "Darren Raddysh Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 2.5,
+     "american": -146,
+     "fair_prob": 0.5548,
+     "fair_american": -125
+    },
+    {
+     "desc": "Auston Matthews Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 107,
+     "fair_prob": 0.4515,
+     "fair_american": 121
+    },
+    {
+     "desc": "Auston Matthews Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -142,
+     "fair_prob": 0.5485,
+     "fair_american": -121
+    },
+    {
+     "desc": "Kirill Marchenko Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 2.5,
+     "american": 136,
+     "fair_prob": 0.3959,
+     "fair_american": 153
+    },
+    {
+     "desc": "Kirill Marchenko Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 2.5,
+     "american": -183,
+     "fair_prob": 0.6041,
+     "fair_american": -153
+    },
+    {
+     "desc": "Jake Guentzel Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 130,
+     "fair_prob": 0.4059,
+     "fair_american": 146
+    },
+    {
+     "desc": "Jake Guentzel Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -175,
+     "fair_prob": 0.5941,
+     "fair_american": -146
+    }
+   ]
+  },
   {
    "away": "Dallas Stars",
    "home": "Winnipeg Jets",
@@ -13,17 +2542,17 @@
      "type": "moneyline",
      "side": "home",
      "points": null,
-     "american": 135,
-     "fair_prob": 0.4156,
-     "fair_american": 141
+     "american": 134,
+     "fair_prob": 0.4166,
+     "fair_american": 140
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
      "american": -149,
-     "fair_prob": 0.5844,
-     "fair_american": -141
+     "fair_prob": 0.5834,
+     "fair_american": -140
     },
     {
      "type": "spread",
@@ -44,18 +2573,18 @@
     {
      "type": "total",
      "side": "over",
-     "points": 5.5,
-     "american": -119,
-     "fair_prob": 0.5282,
-     "fair_american": -112
+     "points": 6.0,
+     "american": 105,
+     "fair_prob": 0.474,
+     "fair_american": 111
     },
     {
      "type": "total",
      "side": "under",
-     "points": 5.5,
-     "american": 106,
-     "fair_prob": 0.4718,
-     "fair_american": 112
+     "points": 6.0,
+     "american": -118,
+     "fair_prob": 0.526,
+     "fair_american": -111
     }
    ],
    "props": [
@@ -100,18 +2629,18 @@
      "units": "Goals",
      "outcome": "Over",
      "points": 0.5,
-     "american": 180,
-     "fair_prob": 0.3333,
-     "fair_american": 200
+     "american": 190,
+     "fair_prob": 0.3209,
+     "fair_american": 212
     },
     {
      "desc": "Mark Scheifele Total Goals",
      "units": "Goals",
      "outcome": "Under",
      "points": 0.5,
-     "american": -250,
-     "fair_prob": 0.6667,
-     "fair_american": -200
+     "american": -270,
+     "fair_prob": 0.6791,
+     "fair_american": -212
     },
     {
      "desc": "Morgan Barron Total Shots On Goal",
@@ -190,8 +2719,8 @@
      "units": "Goals",
      "outcome": "Over",
      "points": 0.5,
-     "american": 150,
-     "fair_prob": 0.3713,
+     "american": 149,
+     "fair_prob": 0.3722,
      "fair_american": 169
     },
     {
@@ -200,26 +2729,8 @@
      "outcome": "Under",
      "points": 0.5,
      "american": -210,
-     "fair_prob": 0.6287,
+     "fair_prob": 0.6278,
      "fair_american": -169
-    },
-    {
-     "desc": "Wyatt Johnston Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 126,
-     "fair_prob": 0.4138,
-     "fair_american": 142
-    },
-    {
-     "desc": "Wyatt Johnston Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -168,
-     "fair_prob": 0.5862,
-     "fair_american": -142
     },
     {
      "desc": "Dawson Mercer Total Goals",
@@ -238,6 +2749,24 @@
      "american": -577,
      "fair_prob": 0.7968,
      "fair_american": -392
+    },
+    {
+     "desc": "Wyatt Johnston Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 126,
+     "fair_prob": 0.4138,
+     "fair_american": 142
+    },
+    {
+     "desc": "Wyatt Johnston Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -168,
+     "fair_prob": 0.5862,
+     "fair_american": -142
     },
     {
      "desc": "Alex Iafallo Total Goals",
@@ -263,7 +2792,7 @@
      "outcome": "Over",
      "points": 2.5,
      "american": -128,
-     "fair_prob": 0.5265,
+     "fair_prob": 0.5253,
      "fair_american": -111
     },
     {
@@ -271,8 +2800,8 @@
      "units": "Shots On Goal",
      "outcome": "Under",
      "points": 2.5,
-     "american": -102,
-     "fair_prob": 0.4735,
+     "american": -103,
+     "fair_prob": 0.4747,
      "fair_american": 111
     },
     {
@@ -460,18 +2989,18 @@
      "units": "Shots On Goal",
      "outcome": "Over",
      "points": 3.5,
-     "american": 110,
-     "fair_prob": 0.4452,
-     "fair_american": 125
+     "american": 117,
+     "fair_prob": 0.4312,
+     "fair_american": 132
     },
     {
      "desc": "Kyle Connor Total Shots On Goal",
      "units": "Shots On Goal",
      "outcome": "Under",
      "points": 3.5,
-     "american": -146,
-     "fair_prob": 0.5548,
-     "fair_american": -125
+     "american": -155,
+     "fair_prob": 0.5688,
+     "fair_american": -132
     },
     {
      "desc": "Mikko Rantanen Total Goals",
@@ -604,18 +3133,18 @@
      "units": "Shots On Goal",
      "outcome": "Over",
      "points": 1.5,
-     "american": -129,
-     "fair_prob": 0.5261,
-     "fair_american": -111
+     "american": -121,
+     "fair_prob": 0.5122,
+     "fair_american": -105
     },
     {
      "desc": "Gabriel Vilardi Total Shots On Goal",
      "units": "Shots On Goal",
      "outcome": "Under",
      "points": 1.5,
-     "american": -103,
-     "fair_prob": 0.4739,
-     "fair_american": 111
+     "american": -109,
+     "fair_prob": 0.4878,
+     "fair_american": 105
     },
     {
      "desc": "Josh Morrissey Total Points",
@@ -688,24 +3217,6 @@
      "american": -210,
      "fair_prob": 0.6287,
      "fair_american": -169
-    },
-    {
-     "desc": "Mark Scheifele Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 2.5,
-     "american": 157,
-     "fair_prob": 0.3634,
-     "fair_american": 175
-    },
-    {
-     "desc": "Mark Scheifele Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 2.5,
-     "american": -214,
-     "fair_prob": 0.6366,
-     "fair_american": -175
     },
     {
      "desc": "Roope Hintz Total Shots On Goal",
@@ -928,18 +3439,18 @@
      "units": "Shots On Goal",
      "outcome": "Over",
      "points": 2.5,
-     "american": 158,
-     "fair_prob": 0.3625,
-     "fair_american": 176
+     "american": 168,
+     "fair_prob": 0.349,
+     "fair_american": 187
     },
     {
      "desc": "Cole Perfetti Total Shots On Goal",
      "units": "Shots On Goal",
      "outcome": "Under",
      "points": 2.5,
-     "american": -214,
-     "fair_prob": 0.6375,
-     "fair_american": -176
+     "american": -229,
+     "fair_prob": 0.651,
+     "fair_american": -187
     },
     {
      "desc": "Cole Perfetti Total Points",
@@ -998,6 +3509,392 @@
    ]
   },
   {
+   "away": "Utah Mammoth",
+   "home": "Edmonton Oilers",
+   "start": "2026-12-19T20:37:00Z",
+   "lines": [],
+   "props": [
+    {
+     "desc": "Ryan Nugent-Hopkins Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -138,
+     "fair_prob": 0.5419,
+     "fair_american": -118
+    },
+    {
+     "desc": "Ryan Nugent-Hopkins Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": 104,
+     "fair_prob": 0.4581,
+     "fair_american": 118
+    },
+    {
+     "desc": "Connor McDavid Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 2.5,
+     "american": -160,
+     "fair_prob": 0.5752,
+     "fair_american": -135
+    },
+    {
+     "desc": "Connor McDavid Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 2.5,
+     "american": 120,
+     "fair_prob": 0.4248,
+     "fair_american": 135
+    },
+    {
+     "desc": "Leon Draisaitl Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -103,
+     "fair_prob": 0.473,
+     "fair_american": 111
+    },
+    {
+     "desc": "Leon Draisaitl Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -130,
+     "fair_prob": 0.527,
+     "fair_american": -111
+    },
+    {
+     "desc": "Connor McDavid Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -122,
+     "fair_prob": 0.5142,
+     "fair_american": -106
+    },
+    {
+     "desc": "Connor McDavid Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": -108,
+     "fair_prob": 0.4858,
+     "fair_american": 106
+    },
+    {
+     "desc": "Leon Draisaitl Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 2.5,
+     "american": -175,
+     "fair_prob": 0.5951,
+     "fair_american": -147
+    },
+    {
+     "desc": "Leon Draisaitl Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 2.5,
+     "american": 131,
+     "fair_prob": 0.4049,
+     "fair_american": 147
+    },
+    {
+     "desc": "Vasily Podkolzin Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -140,
+     "fair_prob": 0.5385,
+     "fair_american": -117
+    },
+    {
+     "desc": "Vasily Podkolzin Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": 100,
+     "fair_prob": 0.4615,
+     "fair_american": 117
+    },
+    {
+     "desc": "Leon Draisaitl Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -108,
+     "fair_prob": 0.4849,
+     "fair_american": 106
+    },
+    {
+     "desc": "Leon Draisaitl Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": -123,
+     "fair_prob": 0.5151,
+     "fair_american": -106
+    },
+    {
+     "desc": "Evan Bouchard Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": 165,
+     "fair_prob": 0.3531,
+     "fair_american": 183
+    },
+    {
+     "desc": "Evan Bouchard Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": -224,
+     "fair_prob": 0.6469,
+     "fair_american": -183
+    },
+    {
+     "desc": "Vasily Podkolzin Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 104,
+     "fair_prob": 0.4581,
+     "fair_american": 118
+    },
+    {
+     "desc": "Vasily Podkolzin Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -138,
+     "fair_prob": 0.5419,
+     "fair_american": -118
+    },
+    {
+     "desc": "Evan Bouchard Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 310,
+     "fair_prob": 0.228,
+     "fair_american": 339
+    },
+    {
+     "desc": "Evan Bouchard Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -474,
+     "fair_prob": 0.772,
+     "fair_american": -339
+    },
+    {
+     "desc": "Ryan Nugent-Hopkins Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -110,
+     "fair_prob": 0.4899,
+     "fair_american": 104
+    },
+    {
+     "desc": "Ryan Nugent-Hopkins Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -120,
+     "fair_prob": 0.5101,
+     "fair_american": -104
+    },
+    {
+     "desc": "Kasperi Kapanen Total Points",
+     "units": "Points",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 165,
+     "fair_prob": 0.3528,
+     "fair_american": 183
+    },
+    {
+     "desc": "Kasperi Kapanen Total Points",
+     "units": "Points",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -225,
+     "fair_prob": 0.6472,
+     "fair_american": -183
+    },
+    {
+     "desc": "Evan Bouchard Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -206,
+     "fair_prob": 0.6291,
+     "fair_american": -170
+    },
+    {
+     "desc": "Evan Bouchard Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": 152,
+     "fair_prob": 0.3709,
+     "fair_american": 170
+    },
+    {
+     "desc": "Vasily Podkolzin Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 230,
+     "fair_prob": 0.2832,
+     "fair_american": 253
+    },
+    {
+     "desc": "Vasily Podkolzin Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -329,
+     "fair_prob": 0.7168,
+     "fair_american": -253
+    },
+    {
+     "desc": "Connor McDavid Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": 205,
+     "fair_prob": 0.3064,
+     "fair_american": 226
+    },
+    {
+     "desc": "Connor McDavid Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -288,
+     "fair_prob": 0.6936,
+     "fair_american": -226
+    },
+    {
+     "desc": "Ryan Nugent-Hopkins Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 134,
+     "fair_prob": 0.3993,
+     "fair_american": 150
+    },
+    {
+     "desc": "Ryan Nugent-Hopkins Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -180,
+     "fair_prob": 0.6007,
+     "fair_american": -150
+    },
+    {
+     "desc": "Vasily Podkolzin Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 250,
+     "fair_prob": 0.2652,
+     "fair_american": 277
+    },
+    {
+     "desc": "Vasily Podkolzin Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -380,
+     "fair_prob": 0.7348,
+     "fair_american": -277
+    },
+    {
+     "desc": "Ryan Nugent-Hopkins Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 310,
+     "fair_prob": 0.228,
+     "fair_american": 339
+    },
+    {
+     "desc": "Ryan Nugent-Hopkins Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -474,
+     "fair_prob": 0.772,
+     "fair_american": -339
+    },
+    {
+     "desc": "Connor McDavid Total Goals",
+     "units": "Goals",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 114,
+     "fair_prob": 0.4346,
+     "fair_american": 130
+    },
+    {
+     "desc": "Connor McDavid Total Goals",
+     "units": "Goals",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -155,
+     "fair_prob": 0.5654,
+     "fair_american": -130
+    },
+    {
+     "desc": "Leon Draisaitl Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": -181,
+     "fair_prob": 0.6022,
+     "fair_american": -151
+    },
+    {
+     "desc": "Leon Draisaitl Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": 135,
+     "fair_prob": 0.3978,
+     "fair_american": 151
+    },
+    {
+     "desc": "Evan Bouchard Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Over",
+     "points": 2.5,
+     "american": 109,
+     "fair_prob": 0.447,
+     "fair_american": 124
+    },
+    {
+     "desc": "Evan Bouchard Total Shots On Goal",
+     "units": "Shots On Goal",
+     "outcome": "Under",
+     "points": 2.5,
+     "american": -145,
+     "fair_prob": 0.553,
+     "fair_american": -124
+    }
+   ]
+  },
+  {
    "away": "St. Louis Blues",
    "home": "Washington Capitals",
    "start": "2026-12-20T00:07:00Z",
@@ -1006,33 +3903,33 @@
      "type": "moneyline",
      "side": "home",
      "points": null,
-     "american": -180,
-     "fair_prob": 0.6266,
-     "fair_american": -168
+     "american": -173,
+     "fair_prob": 0.6177,
+     "fair_american": -162
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
-     "american": 161,
-     "fair_prob": 0.3734,
-     "fair_american": 168
+     "american": 155,
+     "fair_prob": 0.3823,
+     "fair_american": 162
     },
     {
      "type": "spread",
      "side": "home",
      "points": -1.5,
-     "american": 139,
-     "fair_prob": 0.4059,
-     "fair_american": 146
+     "american": 143,
+     "fair_prob": 0.3996,
+     "fair_american": 150
     },
     {
      "type": "spread",
      "side": "away",
      "points": 1.5,
-     "american": -158,
-     "fair_prob": 0.5941,
-     "fair_american": -146
+     "american": -162,
+     "fair_prob": 0.6004,
+     "fair_american": -150
     },
     {
      "type": "total",
@@ -1057,18 +3954,18 @@
      "units": "Shots On Goal",
      "outcome": "Over",
      "points": 1.5,
-     "american": -124,
-     "fair_prob": 0.5171,
-     "fair_american": -107
+     "american": -122,
+     "fair_prob": 0.5131,
+     "fair_american": -105
     },
     {
      "desc": "Philip Broberg Total Shots On Goal",
      "units": "Shots On Goal",
      "outcome": "Under",
      "points": 1.5,
-     "american": -107,
-     "fair_prob": 0.4829,
-     "fair_american": 107
+     "american": -109,
+     "fair_prob": 0.4869,
+     "fair_american": 105
     },
     {
      "desc": "Robert Thomas Total Points",
@@ -1166,17 +4063,17 @@
      "outcome": "Over",
      "points": 0.5,
      "american": -122,
-     "fair_prob": 0.5142,
-     "fair_american": -106
+     "fair_prob": 0.5131,
+     "fair_american": -105
     },
     {
      "desc": "Cole Hutson Total Assists",
      "units": "Assists",
      "outcome": "Under",
      "points": 0.5,
-     "american": -108,
-     "fair_prob": 0.4858,
-     "fair_american": 106
+     "american": -109,
+     "fair_prob": 0.4869,
+     "fair_american": 105
     },
     {
      "desc": "Alex Tuch Total Assists",
@@ -1237,9 +4134,9 @@
      "units": "Shots On Goal",
      "outcome": "Over",
      "points": 1.5,
-     "american": -104,
-     "fair_prob": 0.4759,
-     "fair_american": 110
+     "american": -103,
+     "fair_prob": 0.4747,
+     "fair_american": 111
     },
     {
      "desc": "Robert Thomas Total Shots On Goal",
@@ -1247,8 +4144,8 @@
      "outcome": "Under",
      "points": 1.5,
      "american": -128,
-     "fair_prob": 0.5241,
-     "fair_american": -110
+     "fair_prob": 0.5253,
+     "fair_american": -111
     },
     {
      "desc": "Aliaksei Protas Total Points",
@@ -1345,18 +4242,18 @@
      "units": "Points",
      "outcome": "Over",
      "points": 0.5,
-     "american": -194,
-     "fair_prob": 0.6169,
-     "fair_american": -161
+     "american": -193,
+     "fair_prob": 0.6155,
+     "fair_american": -160
     },
     {
      "desc": "Cole Hutson Total Points",
      "units": "Points",
      "outcome": "Under",
      "points": 0.5,
-     "american": 144,
-     "fair_prob": 0.3831,
-     "fair_american": 161
+     "american": 143,
+     "fair_prob": 0.3845,
+     "fair_american": 160
     },
     {
      "desc": "Jordan Kyrou Total Goals",
@@ -1503,24 +4400,6 @@
      "fair_american": -128
     },
     {
-     "desc": "Tom Wilson Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 240,
-     "fair_prob": 0.2749,
-     "fair_american": 264
-    },
-    {
-     "desc": "Tom Wilson Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -346,
-     "fair_prob": 0.7251,
-     "fair_american": -264
-    },
-    {
      "desc": "Dylan Holloway Total Goals",
      "units": "Goals",
      "outcome": "Over",
@@ -1537,6 +4416,24 @@
      "american": -399,
      "fair_prob": 0.7474,
      "fair_american": -296
+    },
+    {
+     "desc": "Tom Wilson Total Assists",
+     "units": "Assists",
+     "outcome": "Over",
+     "points": 0.5,
+     "american": 240,
+     "fair_prob": 0.2749,
+     "fair_american": 264
+    },
+    {
+     "desc": "Tom Wilson Total Assists",
+     "units": "Assists",
+     "outcome": "Under",
+     "points": 0.5,
+     "american": -346,
+     "fair_prob": 0.7251,
+     "fair_american": -264
     },
     {
      "desc": "Jake Neighbours Total Assists",
@@ -2225,1900 +5122,44 @@
    ]
   },
   {
-   "away": "Utah Mammoth",
-   "home": "Edmonton Oilers",
-   "start": "2026-12-19T20:37:00Z",
+   "away": "Away Goals (9 Games)",
+   "home": "Home Goals (9 Games)",
+   "start": "2026-12-19T16:59:00Z",
    "lines": [
     {
      "type": "moneyline",
      "side": "home",
      "points": null,
-     "american": -116,
-     "fair_prob": 0.524,
-     "fair_american": -110
+     "american": -178,
+     "fair_prob": 0.6164,
+     "fair_american": -161
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
-     "american": 105,
-     "fair_prob": 0.476,
-     "fair_american": 110
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -1.5,
-     "american": 211,
-     "fair_prob": 0.3114,
-     "fair_american": 221
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 1.5,
-     "american": -246,
-     "fair_prob": 0.6886,
-     "fair_american": -221
+     "american": 151,
+     "fair_prob": 0.3836,
+     "fair_american": 161
     },
     {
      "type": "total",
      "side": "over",
-     "points": 6.0,
-     "american": -109,
-     "fair_prob": 0.5069,
-     "fair_american": -103
+     "points": 56.5,
+     "american": -101,
+     "fair_prob": 0.4844,
+     "fair_american": 106
     },
     {
      "type": "total",
      "side": "under",
-     "points": 6.0,
-     "american": -103,
-     "fair_prob": 0.4931,
-     "fair_american": 103
-    }
-   ],
-   "props": [
-    {
-     "desc": "Mikhail Sergachev Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -135,
-     "fair_prob": 0.5347,
-     "fair_american": -115
-    },
-    {
-     "desc": "Mikhail Sergachev Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 100,
-     "fair_prob": 0.4653,
-     "fair_american": 115
-    },
-    {
-     "desc": "Ryan Nugent-Hopkins Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -138,
-     "fair_prob": 0.5419,
-     "fair_american": -118
-    },
-    {
-     "desc": "Ryan Nugent-Hopkins Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 104,
-     "fair_prob": 0.4581,
-     "fair_american": 118
-    },
-    {
-     "desc": "Dylan Guenther Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 2.5,
-     "american": 100,
-     "fair_prob": 0.4653,
-     "fair_american": 115
-    },
-    {
-     "desc": "Dylan Guenther Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 2.5,
-     "american": -135,
-     "fair_prob": 0.5347,
-     "fair_american": -115
-    },
-    {
-     "desc": "Connor McDavid Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 2.5,
-     "american": -160,
-     "fair_prob": 0.5752,
-     "fair_american": -135
-    },
-    {
-     "desc": "Connor McDavid Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 2.5,
-     "american": 120,
-     "fair_prob": 0.4248,
-     "fair_american": 135
-    },
-    {
-     "desc": "Leon Draisaitl Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -102,
-     "fair_prob": 0.471,
-     "fair_american": 112
-    },
-    {
-     "desc": "Leon Draisaitl Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -131,
-     "fair_prob": 0.529,
-     "fair_american": -112
-    },
-    {
-     "desc": "Connor McDavid Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -122,
-     "fair_prob": 0.5131,
-     "fair_american": -105
-    },
-    {
-     "desc": "Connor McDavid Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": -109,
-     "fair_prob": 0.4869,
-     "fair_american": 105
-    },
-    {
-     "desc": "Anders Lee Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 155,
-     "fair_prob": 0.3649,
-     "fair_american": 174
-    },
-    {
-     "desc": "Anders Lee Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -215,
-     "fair_prob": 0.6351,
-     "fair_american": -174
-    },
-    {
-     "desc": "Mikhail Sergachev Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -110,
-     "fair_prob": 0.4899,
-     "fair_american": 104
-    },
-    {
-     "desc": "Mikhail Sergachev Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -120,
-     "fair_prob": 0.5101,
-     "fair_american": -104
-    },
-    {
-     "desc": "Leon Draisaitl Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 2.5,
-     "american": -175,
-     "fair_prob": 0.5941,
-     "fair_american": -146
-    },
-    {
-     "desc": "Leon Draisaitl Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 2.5,
-     "american": 130,
-     "fair_prob": 0.4059,
-     "fair_american": 146
-    },
-    {
-     "desc": "Logan Cooley Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 103,
-     "fair_prob": 0.4601,
-     "fair_american": 117
-    },
-    {
-     "desc": "Logan Cooley Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -137,
-     "fair_prob": 0.5399,
-     "fair_american": -117
-    },
-    {
-     "desc": "Dylan Guenther Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 125,
-     "fair_prob": 0.4154,
-     "fair_american": 141
-    },
-    {
-     "desc": "Dylan Guenther Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -167,
-     "fair_prob": 0.5846,
-     "fair_american": -141
-    },
-    {
-     "desc": "Vasily Podkolzin Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -140,
-     "fair_prob": 0.5385,
-     "fair_american": -117
-    },
-    {
-     "desc": "Vasily Podkolzin Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 100,
-     "fair_prob": 0.4615,
-     "fair_american": 117
-    },
-    {
-     "desc": "Leon Draisaitl Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -105,
-     "fair_prob": 0.4788,
-     "fair_american": 109
-    },
-    {
-     "desc": "Leon Draisaitl Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": -126,
-     "fair_prob": 0.5212,
-     "fair_american": -109
-    },
-    {
-     "desc": "Evan Bouchard Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": 165,
-     "fair_prob": 0.3513,
-     "fair_american": 185
-    },
-    {
-     "desc": "Evan Bouchard Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": -230,
-     "fair_prob": 0.6487,
-     "fair_american": -185
-    },
-    {
-     "desc": "Vasily Podkolzin Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 105,
-     "fair_prob": 0.4518,
-     "fair_american": 121
-    },
-    {
-     "desc": "Vasily Podkolzin Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -145,
-     "fair_prob": 0.5482,
-     "fair_american": -121
-    },
-    {
-     "desc": "Evan Bouchard Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 310,
-     "fair_prob": 0.228,
-     "fair_american": 339
-    },
-    {
-     "desc": "Evan Bouchard Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -474,
-     "fair_prob": 0.772,
-     "fair_american": -339
-    },
-    {
-     "desc": "Nick Schmaltz Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 132,
-     "fair_prob": 0.4028,
-     "fair_american": 148
-    },
-    {
-     "desc": "Nick Schmaltz Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -177,
-     "fair_prob": 0.5972,
-     "fair_american": -148
-    },
-    {
-     "desc": "Ryan Nugent-Hopkins Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -110,
-     "fair_prob": 0.4853,
-     "fair_american": 106
-    },
-    {
-     "desc": "Ryan Nugent-Hopkins Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -125,
-     "fair_prob": 0.5147,
-     "fair_american": -106
-    },
-    {
-     "desc": "Vincent Trocheck Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -135,
-     "fair_prob": 0.5347,
-     "fair_american": -115
-    },
-    {
-     "desc": "Vincent Trocheck Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 100,
-     "fair_prob": 0.4653,
-     "fair_american": 115
-    },
-    {
-     "desc": "Nick Schmaltz Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -155,
-     "fair_prob": 0.5665,
-     "fair_american": -131
-    },
-    {
-     "desc": "Nick Schmaltz Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 115,
-     "fair_prob": 0.4335,
-     "fair_american": 131
-    },
-    {
-     "desc": "Dylan Guenther Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 190,
-     "fair_prob": 0.3188,
-     "fair_american": 214
-    },
-    {
-     "desc": "Dylan Guenther Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -280,
-     "fair_prob": 0.6812,
-     "fair_american": -214
-    },
-    {
-     "desc": "Kasperi Kapanen Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 165,
-     "fair_prob": 0.3528,
-     "fair_american": 183
-    },
-    {
-     "desc": "Kasperi Kapanen Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -225,
-     "fair_prob": 0.6472,
-     "fair_american": -183
-    },
-    {
-     "desc": "Evan Bouchard Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -206,
-     "fair_prob": 0.6291,
-     "fair_american": -170
-    },
-    {
-     "desc": "Evan Bouchard Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 152,
-     "fair_prob": 0.3709,
-     "fair_american": 170
-    },
-    {
-     "desc": "Nick Schmaltz Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 140,
-     "fair_prob": 0.3887,
-     "fair_american": 157
-    },
-    {
-     "desc": "Nick Schmaltz Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -190,
-     "fair_prob": 0.6113,
-     "fair_american": -157
-    },
-    {
-     "desc": "Vasily Podkolzin Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 230,
-     "fair_prob": 0.2832,
-     "fair_american": 253
-    },
-    {
-     "desc": "Vasily Podkolzin Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -329,
-     "fair_prob": 0.7168,
-     "fair_american": -253
-    },
-    {
-     "desc": "Connor McDavid Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 205,
-     "fair_prob": 0.3064,
-     "fair_american": 226
-    },
-    {
-     "desc": "Connor McDavid Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -288,
-     "fair_prob": 0.6936,
-     "fair_american": -226
-    },
-    {
-     "desc": "Clayton Keller Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 2.5,
-     "american": 130,
-     "fair_prob": 0.4059,
-     "fair_american": 146
-    },
-    {
-     "desc": "Clayton Keller Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 2.5,
-     "american": -175,
-     "fair_prob": 0.5941,
-     "fair_american": -146
-    },
-    {
-     "desc": "Clayton Keller Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -205,
-     "fair_prob": 0.6269,
-     "fair_american": -168
-    },
-    {
-     "desc": "Clayton Keller Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 150,
-     "fair_prob": 0.3731,
-     "fair_american": 168
-    },
-    {
-     "desc": "Ryan Nugent-Hopkins Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 134,
-     "fair_prob": 0.3993,
-     "fair_american": 150
-    },
-    {
-     "desc": "Ryan Nugent-Hopkins Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -180,
-     "fair_prob": 0.6007,
-     "fair_american": -150
-    },
-    {
-     "desc": "Clayton Keller Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -129,
-     "fair_prob": 0.5261,
-     "fair_american": -111
-    },
-    {
-     "desc": "Clayton Keller Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -103,
-     "fair_prob": 0.4739,
-     "fair_american": 111
-    },
-    {
-     "desc": "Vasily Podkolzin Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 260,
-     "fair_prob": 0.2577,
-     "fair_american": 288
-    },
-    {
-     "desc": "Vasily Podkolzin Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -400,
-     "fair_prob": 0.7423,
-     "fair_american": -288
-    },
-    {
-     "desc": "Vincent Trocheck Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 340,
-     "fair_prob": 0.2117,
-     "fair_american": 372
-    },
-    {
-     "desc": "Vincent Trocheck Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -550,
-     "fair_prob": 0.7883,
-     "fair_american": -372
-    },
-    {
-     "desc": "Logan Cooley Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -172,
-     "fair_prob": 0.5905,
-     "fair_american": -144
-    },
-    {
-     "desc": "Logan Cooley Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 128,
-     "fair_prob": 0.4095,
-     "fair_american": 144
-    },
-    {
-     "desc": "Anders Lee Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 380,
-     "fair_prob": 0.1947,
-     "fair_american": 414
-    },
-    {
-     "desc": "Anders Lee Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -622,
-     "fair_prob": 0.8053,
-     "fair_american": -414
-    },
-    {
-     "desc": "Ryan Nugent-Hopkins Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 310,
-     "fair_prob": 0.228,
-     "fair_american": 339
-    },
-    {
-     "desc": "Ryan Nugent-Hopkins Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -474,
-     "fair_prob": 0.772,
-     "fair_american": -339
-    },
-    {
-     "desc": "Mikhail Sergachev Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -148,
-     "fair_prob": 0.5574,
-     "fair_american": -126
-    },
-    {
-     "desc": "Mikhail Sergachev Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 111,
-     "fair_prob": 0.4426,
-     "fair_american": 126
-    },
-    {
-     "desc": "Anders Lee Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -140,
-     "fair_prob": 0.5446,
-     "fair_american": -120
-    },
-    {
-     "desc": "Anders Lee Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 105,
-     "fair_prob": 0.4554,
-     "fair_american": 120
-    },
-    {
-     "desc": "Connor McDavid Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 114,
-     "fair_prob": 0.4346,
-     "fair_american": 130
-    },
-    {
-     "desc": "Connor McDavid Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -155,
-     "fair_prob": 0.5654,
-     "fair_american": -130
-    },
-    {
-     "desc": "Nick Schmaltz Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 240,
-     "fair_prob": 0.2749,
-     "fair_american": 264
-    },
-    {
-     "desc": "Nick Schmaltz Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -346,
-     "fair_prob": 0.7251,
-     "fair_american": -264
-    },
-    {
-     "desc": "Clayton Keller Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 230,
-     "fair_prob": 0.2832,
-     "fair_american": 253
-    },
-    {
-     "desc": "Clayton Keller Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -329,
-     "fair_prob": 0.7168,
-     "fair_american": -253
-    },
-    {
-     "desc": "Vincent Trocheck Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 165,
-     "fair_prob": 0.3528,
-     "fair_american": 183
-    },
-    {
-     "desc": "Vincent Trocheck Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -225,
-     "fair_prob": 0.6472,
-     "fair_american": -183
-    },
-    {
-     "desc": "MacKenzie Weegar Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 220,
-     "fair_prob": 0.2924,
-     "fair_american": 242
-    },
-    {
-     "desc": "MacKenzie Weegar Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -310,
-     "fair_prob": 0.7076,
-     "fair_american": -242
-    },
-    {
-     "desc": "Leon Draisaitl Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -192,
-     "fair_prob": 0.6151,
-     "fair_american": -160
-    },
-    {
-     "desc": "Leon Draisaitl Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 143,
-     "fair_prob": 0.3849,
-     "fair_american": 160
-    },
-    {
-     "desc": "MacKenzie Weegar Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": 125,
-     "fair_prob": 0.4138,
-     "fair_american": 142
-    },
-    {
-     "desc": "MacKenzie Weegar Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": -170,
-     "fair_prob": 0.5862,
-     "fair_american": -142
-    },
-    {
-     "desc": "Vincent Trocheck Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 100,
-     "fair_prob": 0.4653,
-     "fair_american": 115
-    },
-    {
-     "desc": "Vincent Trocheck Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -135,
-     "fair_prob": 0.5347,
-     "fair_american": -115
-    },
-    {
-     "desc": "Evan Bouchard Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 2.5,
-     "american": 109,
-     "fair_prob": 0.447,
-     "fair_american": 124
-    },
-    {
-     "desc": "Evan Bouchard Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 2.5,
-     "american": -145,
-     "fair_prob": 0.553,
-     "fair_american": -124
-    },
-    {
-     "desc": "Logan Cooley Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -165,
-     "fair_prob": 0.578,
-     "fair_american": -137
-    },
-    {
-     "desc": "Logan Cooley Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 120,
-     "fair_prob": 0.422,
-     "fair_american": 137
-    },
-    {
-     "desc": "Dylan Guenther Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -150,
-     "fair_prob": 0.5575,
-     "fair_american": -126
-    },
-    {
-     "desc": "Dylan Guenther Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 110,
-     "fair_prob": 0.4425,
-     "fair_american": 126
-    },
-    {
-     "desc": "Logan Cooley Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 190,
-     "fair_prob": 0.3222,
-     "fair_american": 210
-    },
-    {
-     "desc": "Logan Cooley Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -264,
-     "fair_prob": 0.6778,
-     "fair_american": -210
-    }
-   ]
-  },
-  {
-   "away": "Montreal Canadiens",
-   "home": "Minnesota Wild",
-   "start": "2026-12-20T00:07:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -157,
-     "fair_prob": 0.5955,
-     "fair_american": -147
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": 141,
-     "fair_prob": 0.4045,
-     "fair_american": 147
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -1.5,
-     "american": 169,
-     "fair_prob": 0.3604,
-     "fair_american": 178
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 1.5,
-     "american": -194,
-     "fair_prob": 0.6396,
-     "fair_american": -178
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 6.0,
-     "american": 102,
-     "fair_prob": 0.4817,
-     "fair_american": 108
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 6.0,
-     "american": -114,
-     "fair_prob": 0.5183,
-     "fair_american": -108
-    }
-   ],
-   "props": [
-    {
-     "desc": "Juraj Slafkovsky Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 164,
-     "fair_prob": 0.354,
-     "fair_american": 183
-    },
-    {
-     "desc": "Juraj Slafkovsky Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -224,
-     "fair_prob": 0.646,
-     "fair_american": -183
-    },
-    {
-     "desc": "Noah Dobson Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 185,
-     "fair_prob": 0.3294,
-     "fair_american": 204
-    },
-    {
-     "desc": "Noah Dobson Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -250,
-     "fair_prob": 0.6706,
-     "fair_american": -204
-    },
-    {
-     "desc": "Jacob Fowler Total Saves",
-     "units": "Saves",
-     "outcome": "Over",
-     "points": 24.5,
-     "american": -119,
-     "fair_prob": 0.5081,
-     "fair_american": -103
-    },
-    {
-     "desc": "Jacob Fowler Total Saves",
-     "units": "Saves",
-     "outcome": "Under",
-     "points": 24.5,
-     "american": -111,
-     "fair_prob": 0.4919,
-     "fair_american": 103
-    },
-    {
-     "desc": "Nick Suzuki Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 220,
-     "fair_prob": 0.2921,
-     "fair_american": 242
-    },
-    {
-     "desc": "Nick Suzuki Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -312,
-     "fair_prob": 0.7079,
-     "fair_american": -242
-    },
-    {
-     "desc": "Ryan Hartman Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 110,
-     "fair_prob": 0.4425,
-     "fair_american": 126
-    },
-    {
-     "desc": "Ryan Hartman Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -150,
-     "fair_prob": 0.5575,
-     "fair_american": -126
-    },
-    {
-     "desc": "Maxim Shabanov Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -105,
-     "fair_prob": 0.4754,
-     "fair_american": 110
-    },
-    {
-     "desc": "Maxim Shabanov Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -130,
-     "fair_prob": 0.5246,
-     "fair_american": -110
-    },
-    {
-     "desc": "Brock Faber Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 125,
-     "fair_prob": 0.4165,
-     "fair_american": 140
-    },
-    {
-     "desc": "Brock Faber Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -165,
-     "fair_prob": 0.5835,
-     "fair_american": -140
-    },
-    {
-     "desc": "Dylan Larkin Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -132,
-     "fair_prob": 0.5323,
-     "fair_american": -114
-    },
-    {
-     "desc": "Dylan Larkin Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -100,
-     "fair_prob": 0.4677,
-     "fair_american": 114
-    },
-    {
-     "desc": "Lane Hutson Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -140,
-     "fair_prob": 0.5446,
-     "fair_american": -120
-    },
-    {
-     "desc": "Lane Hutson Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 105,
-     "fair_prob": 0.4554,
-     "fair_american": 120
-    },
-    {
-     "desc": "Lane Hutson Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -109,
-     "fair_prob": 0.4878,
-     "fair_american": 105
-    },
-    {
-     "desc": "Lane Hutson Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -121,
-     "fair_prob": 0.5122,
-     "fair_american": -105
-    },
-    {
-     "desc": "Blake Coleman Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 230,
-     "fair_prob": 0.2832,
-     "fair_american": 253
-    },
-    {
-     "desc": "Blake Coleman Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -329,
-     "fair_prob": 0.7168,
-     "fair_american": -253
-    },
-    {
-     "desc": "Ryan Hartman Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -157,
-     "fair_prob": 0.5711,
-     "fair_american": -133
-    },
-    {
-     "desc": "Ryan Hartman Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 118,
-     "fair_prob": 0.4289,
-     "fair_american": 133
-    },
-    {
-     "desc": "Joel Eriksson Ek Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -140,
-     "fair_prob": 0.5458,
-     "fair_american": -120
-    },
-    {
-     "desc": "Joel Eriksson Ek Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 106,
-     "fair_prob": 0.4542,
-     "fair_american": 120
-    },
-    {
-     "desc": "Danila Yurov Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 340,
-     "fair_prob": 0.2124,
-     "fair_american": 371
-    },
-    {
-     "desc": "Danila Yurov Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -535,
-     "fair_prob": 0.7876,
-     "fair_american": -371
-    },
-    {
-     "desc": "Cole Caufield Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 2.5,
-     "american": -119,
-     "fair_prob": 0.5081,
-     "fair_american": -103
-    },
-    {
-     "desc": "Cole Caufield Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 2.5,
-     "american": -111,
-     "fair_prob": 0.4919,
-     "fair_american": 103
-    },
-    {
-     "desc": "Joel Eriksson Ek Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 180,
-     "fair_prob": 0.3338,
-     "fair_american": 200
-    },
-    {
-     "desc": "Joel Eriksson Ek Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -248,
-     "fair_prob": 0.6662,
-     "fair_american": -200
-    },
-    {
-     "desc": "Juraj Slafkovsky Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -190,
-     "fair_prob": 0.6113,
-     "fair_american": -157
-    },
-    {
-     "desc": "Juraj Slafkovsky Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 140,
-     "fair_prob": 0.3887,
-     "fair_american": 157
-    },
-    {
-     "desc": "Nick Suzuki Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -180,
-     "fair_prob": 0.5965,
-     "fair_american": -148
-    },
-    {
-     "desc": "Nick Suzuki Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 130,
-     "fair_prob": 0.4035,
-     "fair_american": 148
-    },
-    {
-     "desc": "Maxim Shabanov Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -124,
-     "fair_prob": 0.5171,
-     "fair_american": -107
-    },
-    {
-     "desc": "Maxim Shabanov Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": -107,
-     "fair_prob": 0.4829,
-     "fair_american": 107
-    },
-    {
-     "desc": "Nick Suzuki Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -175,
-     "fair_prob": 0.5941,
-     "fair_american": -146
-    },
-    {
-     "desc": "Nick Suzuki Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 130,
-     "fair_prob": 0.4059,
-     "fair_american": 146
-    },
-    {
-     "desc": "Quinn Hughes Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 330,
-     "fair_prob": 0.2174,
-     "fair_american": 360
-    },
-    {
-     "desc": "Quinn Hughes Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -514,
-     "fair_prob": 0.7826,
-     "fair_american": -360
-    },
-    {
-     "desc": "Maxim Shabanov Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 195,
-     "fair_prob": 0.317,
-     "fair_american": 215
-    },
-    {
-     "desc": "Maxim Shabanov Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -271,
-     "fair_prob": 0.683,
-     "fair_american": -215
-    },
-    {
-     "desc": "Ryan Hartman Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -475,
-     "fair_prob": 0.7631,
-     "fair_american": -322
-    },
-    {
-     "desc": "Ryan Hartman Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 290,
-     "fair_prob": 0.2369,
-     "fair_american": 322
-    },
-    {
-     "desc": "Dylan Larkin Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 2.5,
-     "american": 104,
-     "fair_prob": 0.4581,
-     "fair_american": 118
-    },
-    {
-     "desc": "Dylan Larkin Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 2.5,
-     "american": -138,
-     "fair_prob": 0.5419,
-     "fair_american": -118
-    },
-    {
-     "desc": "Dylan Larkin Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 210,
-     "fair_prob": 0.3015,
-     "fair_american": 232
-    },
-    {
-     "desc": "Dylan Larkin Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -296,
-     "fair_prob": 0.6985,
-     "fair_american": -232
-    },
-    {
-     "desc": "Noah Dobson Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -138,
-     "fair_prob": 0.5419,
-     "fair_american": -118
-    },
-    {
-     "desc": "Noah Dobson Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 104,
-     "fair_prob": 0.4581,
-     "fair_american": 118
-    },
-    {
-     "desc": "Brock Faber Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 2.5,
-     "american": 150,
-     "fair_prob": 0.3738,
-     "fair_american": 167
-    },
-    {
-     "desc": "Brock Faber Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 2.5,
-     "american": -203,
-     "fair_prob": 0.6262,
-     "fair_american": -167
-    },
-    {
-     "desc": "Brock Faber Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 185,
-     "fair_prob": 0.3279,
-     "fair_american": 205
-    },
-    {
-     "desc": "Brock Faber Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -256,
-     "fair_prob": 0.6721,
-     "fair_american": -205
-    },
-    {
-     "desc": "Ryan Hartman Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 215,
-     "fair_prob": 0.2967,
-     "fair_american": 237
-    },
-    {
-     "desc": "Ryan Hartman Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -304,
-     "fair_prob": 0.7033,
-     "fair_american": -237
-    },
-    {
-     "desc": "Bobby Brink Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 420,
-     "fair_prob": 0.1798,
-     "fair_american": 456
-    },
-    {
-     "desc": "Bobby Brink Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -716,
-     "fair_prob": 0.8202,
-     "fair_american": -456
-    },
-    {
-     "desc": "Quinn Hughes Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 2.5,
-     "american": 100,
-     "fair_prob": 0.4615,
-     "fair_american": 117
-    },
-    {
-     "desc": "Quinn Hughes Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 2.5,
-     "american": -140,
-     "fair_prob": 0.5385,
-     "fair_american": -117
-    },
-    {
-     "desc": "Cole Caufield Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 190,
-     "fair_prob": 0.3222,
-     "fair_american": 210
-    },
-    {
-     "desc": "Cole Caufield Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -264,
-     "fair_prob": 0.6778,
-     "fair_american": -210
-    },
-    {
-     "desc": "Cole Caufield Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 170,
-     "fair_prob": 0.3461,
-     "fair_american": 189
-    },
-    {
-     "desc": "Cole Caufield Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -233,
-     "fair_prob": 0.6539,
-     "fair_american": -189
-    },
-    {
-     "desc": "Juraj Slafkovsky Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 290,
-     "fair_prob": 0.2397,
-     "fair_american": 317
-    },
-    {
-     "desc": "Juraj Slafkovsky Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -436,
-     "fair_prob": 0.7603,
-     "fair_american": -317
-    },
-    {
-     "desc": "Matt Boldy Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 3.5,
-     "american": 104,
-     "fair_prob": 0.4589,
-     "fair_american": 118
-    },
-    {
-     "desc": "Matt Boldy Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 3.5,
-     "american": -137,
-     "fair_prob": 0.5411,
-     "fair_american": -118
-    },
-    {
-     "desc": "Joel Eriksson Ek Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 136,
-     "fair_prob": 0.3959,
-     "fair_american": 153
-    },
-    {
-     "desc": "Joel Eriksson Ek Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -183,
-     "fair_prob": 0.6041,
-     "fair_american": -153
-    },
-    {
-     "desc": "Matt Boldy Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -104,
-     "fair_prob": 0.4768,
-     "fair_american": 110
-    },
-    {
-     "desc": "Matt Boldy Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -127,
-     "fair_prob": 0.5232,
-     "fair_american": -110
-    },
-    {
-     "desc": "Joel Eriksson Ek Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 2.5,
-     "american": -155,
-     "fair_prob": 0.5665,
-     "fair_american": -131
-    },
-    {
-     "desc": "Joel Eriksson Ek Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 2.5,
-     "american": 115,
-     "fair_prob": 0.4335,
-     "fair_american": 131
-    },
-    {
-     "desc": "Lane Hutson Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -125,
-     "fair_prob": 0.5147,
-     "fair_american": -106
-    },
-    {
-     "desc": "Lane Hutson Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": -110,
-     "fair_prob": 0.4853,
-     "fair_american": 106
-    },
-    {
-     "desc": "Quinn Hughes Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": -235,
-     "fair_prob": 0.6545,
-     "fair_american": -189
-    },
-    {
-     "desc": "Quinn Hughes Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": 170,
-     "fair_prob": 0.3455,
-     "fair_american": 189
-    },
-    {
-     "desc": "Nick Suzuki Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -107,
-     "fair_prob": 0.4829,
-     "fair_american": 107
-    },
-    {
-     "desc": "Nick Suzuki Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -124,
-     "fair_prob": 0.5171,
-     "fair_american": -107
-    },
-    {
-     "desc": "Quinn Hughes Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -174,
-     "fair_prob": 0.5936,
-     "fair_american": -146
-    },
-    {
-     "desc": "Quinn Hughes Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 130,
-     "fair_prob": 0.4064,
-     "fair_american": 146
-    },
-    {
-     "desc": "Juraj Slafkovsky Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -120,
-     "fair_prob": 0.5049,
-     "fair_american": -102
-    },
-    {
-     "desc": "Juraj Slafkovsky Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
+     "points": 56.5,
      "american": -115,
-     "fair_prob": 0.4951,
-     "fair_american": 102
-    },
-    {
-     "desc": "Matt Boldy Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 130,
-     "fair_prob": 0.4064,
-     "fair_american": 146
-    },
-    {
-     "desc": "Matt Boldy Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -174,
-     "fair_prob": 0.5936,
-     "fair_american": -146
-    },
-    {
-     "desc": "Cole Caufield Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -151,
-     "fair_prob": 0.5628,
-     "fair_american": -129
-    },
-    {
-     "desc": "Cole Caufield Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 114,
-     "fair_prob": 0.4372,
-     "fair_american": 129
-    },
-    {
-     "desc": "Maxim Shabanov Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 275,
-     "fair_prob": 0.2493,
-     "fair_american": 301
-    },
-    {
-     "desc": "Maxim Shabanov Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -408,
-     "fair_prob": 0.7507,
-     "fair_american": -301
-    },
-    {
-     "desc": "Dylan Larkin Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 190,
-     "fair_prob": 0.3222,
-     "fair_american": 210
-    },
-    {
-     "desc": "Dylan Larkin Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -264,
-     "fair_prob": 0.6778,
-     "fair_american": -210
-    },
-    {
-     "desc": "Alex Newhook Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 420,
-     "fair_prob": 0.1798,
-     "fair_american": 456
-    },
-    {
-     "desc": "Alex Newhook Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -716,
-     "fair_prob": 0.8202,
-     "fair_american": -456
-    },
-    {
-     "desc": "Matt Boldy Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": 180,
-     "fair_prob": 0.3346,
-     "fair_american": 199
-    },
-    {
-     "desc": "Matt Boldy Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": -245,
-     "fair_prob": 0.6654,
-     "fair_american": -199
-    },
-    {
-     "desc": "Jesper Wallstedt Total Saves",
-     "units": "Saves",
-     "outcome": "Over",
-     "points": 22.5,
-     "american": -105,
-     "fair_prob": 0.4754,
-     "fair_american": 110
-    },
-    {
-     "desc": "Jesper Wallstedt Total Saves",
-     "units": "Saves",
-     "outcome": "Under",
-     "points": 22.5,
-     "american": -130,
-     "fair_prob": 0.5246,
-     "fair_american": -110
+     "fair_prob": 0.5156,
+     "fair_american": -106
     }
-   ]
+   ],
+   "props": []
   },
   {
    "away": "Los Angeles Kings",
@@ -4129,49 +5170,49 @@
      "type": "moneyline",
      "side": "home",
      "points": null,
-     "american": -101,
-     "fair_prob": 0.4907,
-     "fair_american": 104
+     "american": 100,
+     "fair_prob": 0.4873,
+     "fair_american": 105
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
-     "american": -109,
-     "fair_prob": 0.5093,
-     "fair_american": -104
+     "american": -111,
+     "fair_prob": 0.5127,
+     "fair_american": -105
     },
     {
      "type": "spread",
      "side": "home",
      "points": 1.5,
-     "american": -274,
-     "fair_prob": 0.7093,
-     "fair_american": -244
+     "american": -272,
+     "fair_prob": 0.7076,
+     "fair_american": -242
     },
     {
      "type": "spread",
      "side": "away",
      "points": -1.5,
-     "american": 233,
-     "fair_prob": 0.2907,
-     "fair_american": 244
+     "american": 231,
+     "fair_prob": 0.2924,
+     "fair_american": 242
     },
     {
      "type": "total",
      "side": "over",
      "points": 6.0,
-     "american": 101,
-     "fair_prob": 0.4839,
-     "fair_american": 107
+     "american": 100,
+     "fair_prob": 0.4852,
+     "fair_american": 106
     },
     {
      "type": "total",
      "side": "under",
      "points": 6.0,
      "american": -113,
-     "fair_prob": 0.5161,
-     "fair_american": -107
+     "fair_prob": 0.5148,
+     "fair_american": -106
     }
    ],
    "props": [
@@ -4198,18 +5239,18 @@
      "units": "Goals",
      "outcome": "Over",
      "points": 0.5,
-     "american": 250,
-     "fair_prob": 0.2671,
-     "fair_american": 274
+     "american": 240,
+     "fair_prob": 0.272,
+     "fair_american": 268
     },
     {
      "desc": "Adam Fantilli Total Goals",
      "units": "Goals",
      "outcome": "Under",
      "points": 0.5,
-     "american": -363,
-     "fair_prob": 0.7329,
-     "fair_american": -274
+     "american": -370,
+     "fair_prob": 0.728,
+     "fair_american": -268
     },
     {
      "desc": "Kevin Fiala Total Goals",
@@ -4360,18 +5401,18 @@
      "units": "Assists",
      "outcome": "Over",
      "points": 0.5,
-     "american": 178,
-     "fair_prob": 0.3362,
-     "fair_american": 197
+     "american": 177,
+     "fair_prob": 0.3376,
+     "fair_american": 196
     },
     {
      "desc": "Matthew Knies Total Assists",
      "units": "Assists",
      "outcome": "Under",
      "points": 0.5,
-     "american": -245,
-     "fair_prob": 0.6638,
-     "fair_american": -197
+     "american": -243,
+     "fair_prob": 0.6624,
+     "fair_american": -196
     },
     {
      "desc": "Alex Laferriere Total Assists",
@@ -4396,18 +5437,18 @@
      "units": "Points",
      "outcome": "Over",
      "points": 0.5,
-     "american": -115,
-     "fair_prob": 0.4951,
-     "fair_american": 102
+     "american": -106,
+     "fair_prob": 0.4808,
+     "fair_american": 108
     },
     {
      "desc": "Adam Fantilli Total Points",
      "units": "Points",
      "outcome": "Under",
      "points": 0.5,
-     "american": -120,
-     "fair_prob": 0.5049,
-     "fair_american": -102
+     "american": -125,
+     "fair_prob": 0.5192,
+     "fair_american": -108
     },
     {
      "desc": "Alex Laferriere Total Goals",
@@ -4685,7 +5726,7 @@
      "outcome": "Over",
      "points": 0.5,
      "american": 210,
-     "fair_prob": 0.3015,
+     "fair_prob": 0.3016,
      "fair_american": 232
     },
     {
@@ -4693,8 +5734,8 @@
      "units": "Assists",
      "outcome": "Under",
      "points": 0.5,
-     "american": -296,
-     "fair_prob": 0.6985,
+     "american": -295,
+     "fair_prob": 0.6984,
      "fair_american": -232
     },
     {
@@ -5166,1618 +6207,6 @@
      "fair_american": 189
     }
    ]
-  },
-  {
-   "away": "Tampa Bay Lightning",
-   "home": "Toronto Maple Leafs",
-   "start": "2026-12-20T00:07:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": 121,
-     "fair_prob": 0.4414,
-     "fair_american": 127
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": -134,
-     "fair_prob": 0.5586,
-     "fair_american": -127
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": 1.5,
-     "american": -214,
-     "fair_prob": 0.6609,
-     "fair_american": -195
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": -1.5,
-     "american": 186,
-     "fair_prob": 0.3391,
-     "fair_american": 195
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 6.0,
-     "american": -115,
-     "fair_prob": 0.5193,
-     "fair_american": -108
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 6.0,
-     "american": 102,
-     "fair_prob": 0.4807,
-     "fair_american": 108
-    }
-   ],
-   "props": [
-    {
-     "desc": "John Tavares Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -146,
-     "fair_prob": 0.5548,
-     "fair_american": -125
-    },
-    {
-     "desc": "John Tavares Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 110,
-     "fair_prob": 0.4452,
-     "fair_american": 125
-    },
-    {
-     "desc": "Kirill Marchenko Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 128,
-     "fair_prob": 0.4095,
-     "fair_american": 144
-    },
-    {
-     "desc": "Kirill Marchenko Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -172,
-     "fair_prob": 0.5905,
-     "fair_american": -144
-    },
-    {
-     "desc": "Auston Matthews Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 160,
-     "fair_prob": 0.3594,
-     "fair_american": 178
-    },
-    {
-     "desc": "Auston Matthews Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -218,
-     "fair_prob": 0.6406,
-     "fair_american": -178
-    },
-    {
-     "desc": "Nikita Kucherov Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -190,
-     "fair_prob": 0.6122,
-     "fair_american": -158
-    },
-    {
-     "desc": "Nikita Kucherov Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 141,
-     "fair_prob": 0.3878,
-     "fair_american": 158
-    },
-    {
-     "desc": "Gavin McKenna Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 154,
-     "fair_prob": 0.3679,
-     "fair_american": 172
-    },
-    {
-     "desc": "Gavin McKenna Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -209,
-     "fair_prob": 0.6321,
-     "fair_american": -172
-    },
-    {
-     "desc": "Gage Goncalves Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 340,
-     "fair_prob": 0.2124,
-     "fair_american": 371
-    },
-    {
-     "desc": "Gage Goncalves Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -535,
-     "fair_prob": 0.7876,
-     "fair_american": -371
-    },
-    {
-     "desc": "Anthony Cirelli Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 300,
-     "fair_prob": 0.2337,
-     "fair_american": 328
-    },
-    {
-     "desc": "Anthony Cirelli Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -455,
-     "fair_prob": 0.7663,
-     "fair_american": -328
-    },
-    {
-     "desc": "Anthony Cirelli Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 110,
-     "fair_prob": 0.4425,
-     "fair_american": 126
-    },
-    {
-     "desc": "Anthony Cirelli Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -150,
-     "fair_prob": 0.5575,
-     "fair_american": -126
-    },
-    {
-     "desc": "Kirill Marchenko Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 230,
-     "fair_prob": 0.2832,
-     "fair_american": 253
-    },
-    {
-     "desc": "Kirill Marchenko Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -329,
-     "fair_prob": 0.7168,
-     "fair_american": -253
-    },
-    {
-     "desc": "Gavin McKenna Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 330,
-     "fair_prob": 0.2174,
-     "fair_american": 360
-    },
-    {
-     "desc": "Gavin McKenna Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -514,
-     "fair_prob": 0.7826,
-     "fair_american": -360
-    },
-    {
-     "desc": "William Nylander Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 260,
-     "fair_prob": 0.2587,
-     "fair_american": 287
-    },
-    {
-     "desc": "William Nylander Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -390,
-     "fair_prob": 0.7413,
-     "fair_american": -287
-    },
-    {
-     "desc": "William Nylander Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -259,
-     "fair_prob": 0.6743,
-     "fair_american": -207
-    },
-    {
-     "desc": "William Nylander Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 187,
-     "fair_prob": 0.3257,
-     "fair_american": 207
-    },
-    {
-     "desc": "John Carlson Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 100,
-     "fair_prob": 0.4677,
-     "fair_american": 114
-    },
-    {
-     "desc": "John Carlson Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -132,
-     "fair_prob": 0.5323,
-     "fair_american": -114
-    },
-    {
-     "desc": "William Nylander Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -198,
-     "fair_prob": 0.6214,
-     "fair_american": -164
-    },
-    {
-     "desc": "William Nylander Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 147,
-     "fair_prob": 0.3786,
-     "fair_american": 164
-    },
-    {
-     "desc": "Jack Roslovic Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 330,
-     "fair_prob": 0.2174,
-     "fair_american": 360
-    },
-    {
-     "desc": "Jack Roslovic Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -514,
-     "fair_prob": 0.7826,
-     "fair_american": -360
-    },
-    {
-     "desc": "Brayden Point Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 175,
-     "fair_prob": 0.3373,
-     "fair_american": 196
-    },
-    {
-     "desc": "Brayden Point Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -250,
-     "fair_prob": 0.6627,
-     "fair_american": -196
-    },
-    {
-     "desc": "Darren Raddysh Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -146,
-     "fair_prob": 0.5548,
-     "fair_american": -125
-    },
-    {
-     "desc": "Darren Raddysh Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 110,
-     "fair_prob": 0.4452,
-     "fair_american": 125
-    },
-    {
-     "desc": "Nikita Kucherov Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 150,
-     "fair_prob": 0.3738,
-     "fair_american": 167
-    },
-    {
-     "desc": "Nikita Kucherov Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -203,
-     "fair_prob": 0.6262,
-     "fair_american": -167
-    },
-    {
-     "desc": "John Tavares Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 160,
-     "fair_prob": 0.3594,
-     "fair_american": 178
-    },
-    {
-     "desc": "John Tavares Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -218,
-     "fair_prob": 0.6406,
-     "fair_american": -178
-    },
-    {
-     "desc": "Jake Guentzel Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 120,
-     "fair_prob": 0.4248,
-     "fair_american": 135
-    },
-    {
-     "desc": "Jake Guentzel Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -160,
-     "fair_prob": 0.5752,
-     "fair_american": -135
-    },
-    {
-     "desc": "John Tavares Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 260,
-     "fair_prob": 0.2596,
-     "fair_american": 285
-    },
-    {
-     "desc": "John Tavares Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -381,
-     "fair_prob": 0.7404,
-     "fair_american": -285
-    },
-    {
-     "desc": "Darren Raddysh Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 2.5,
-     "american": 112,
-     "fair_prob": 0.4428,
-     "fair_american": 126
-    },
-    {
-     "desc": "Darren Raddysh Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 2.5,
-     "american": -146,
-     "fair_prob": 0.5572,
-     "fair_american": -126
-    },
-    {
-     "desc": "Auston Matthews Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 106,
-     "fair_prob": 0.4535,
-     "fair_american": 121
-    },
-    {
-     "desc": "Auston Matthews Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -141,
-     "fair_prob": 0.5465,
-     "fair_american": -121
-    },
-    {
-     "desc": "Kirill Marchenko Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 2.5,
-     "american": 136,
-     "fair_prob": 0.3959,
-     "fair_american": 153
-    },
-    {
-     "desc": "Kirill Marchenko Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 2.5,
-     "american": -183,
-     "fair_prob": 0.6041,
-     "fair_american": -153
-    },
-    {
-     "desc": "Jake Guentzel Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 130,
-     "fair_prob": 0.4059,
-     "fair_american": 146
-    },
-    {
-     "desc": "Jake Guentzel Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -175,
-     "fair_prob": 0.5941,
-     "fair_american": -146
-    }
-   ]
-  },
-  {
-   "away": "San Jose Sharks",
-   "home": "Vancouver Canucks",
-   "start": "2026-12-20T03:07:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": 146,
-     "fair_prob": 0.3967,
-     "fair_american": 152
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": -162,
-     "fair_prob": 0.6033,
-     "fair_american": -152
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": 1.5,
-     "american": -168,
-     "fair_prob": 0.6086,
-     "fair_american": -155
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": -1.5,
-     "american": 148,
-     "fair_prob": 0.3914,
-     "fair_american": 155
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 6.5,
-     "american": -134,
-     "fair_prob": 0.5564,
-     "fair_american": -125
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 6.5,
-     "american": 119,
-     "fair_prob": 0.4436,
-     "fair_american": 125
-    }
-   ],
-   "props": [
-    {
-     "desc": "Ivar Stenberg Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 130,
-     "fair_prob": 0.4069,
-     "fair_american": 146
-    },
-    {
-     "desc": "Ivar Stenberg Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -173,
-     "fair_prob": 0.5931,
-     "fair_american": -146
-    },
-    {
-     "desc": "Liam Ohgren Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -112,
-     "fair_prob": 0.4939,
-     "fair_american": 102
-    },
-    {
-     "desc": "Liam Ohgren Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -118,
-     "fair_prob": 0.5061,
-     "fair_american": -102
-    },
-    {
-     "desc": "Mason Marchment Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 196,
-     "fair_prob": 0.3158,
-     "fair_american": 217
-    },
-    {
-     "desc": "Mason Marchment Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -273,
-     "fair_prob": 0.6842,
-     "fair_american": -217
-    },
-    {
-     "desc": "Kiefer Sherwood Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 125,
-     "fair_prob": 0.4112,
-     "fair_american": 143
-    },
-    {
-     "desc": "Kiefer Sherwood Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -175,
-     "fair_prob": 0.5888,
-     "fair_american": -143
-    },
-    {
-     "desc": "Brock Boeser Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -209,
-     "fair_prob": 0.6321,
-     "fair_american": -172
-    },
-    {
-     "desc": "Brock Boeser Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 154,
-     "fair_prob": 0.3679,
-     "fair_american": 172
-    },
-    {
-     "desc": "Mason Marchment Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -120,
-     "fair_prob": 0.5123,
-     "fair_american": -105
-    },
-    {
-     "desc": "Mason Marchment Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": -108,
-     "fair_prob": 0.4877,
-     "fair_american": 105
-    },
-    {
-     "desc": "Macklin Celebrini Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 3.5,
-     "american": -105,
-     "fair_prob": 0.4788,
-     "fair_american": 109
-    },
-    {
-     "desc": "Macklin Celebrini Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 3.5,
-     "american": -126,
-     "fair_prob": 0.5212,
-     "fair_american": -109
-    },
-    {
-     "desc": "Liam Ohgren Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 200,
-     "fair_prob": 0.3117,
-     "fair_american": 221
-    },
-    {
-     "desc": "Liam Ohgren Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -279,
-     "fair_prob": 0.6883,
-     "fair_american": -221
-    },
-    {
-     "desc": "Luca Cagnoni Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -114,
-     "fair_prob": 0.498,
-     "fair_american": 101
-    },
-    {
-     "desc": "Luca Cagnoni Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": -116,
-     "fair_prob": 0.502,
-     "fair_american": -101
-    },
-    {
-     "desc": "Will Smith Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 2.5,
-     "american": 129,
-     "fair_prob": 0.4085,
-     "fair_american": 145
-    },
-    {
-     "desc": "Will Smith Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 2.5,
-     "american": -172,
-     "fair_prob": 0.5915,
-     "fair_american": -145
-    },
-    {
-     "desc": "Alex Wennberg Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 310,
-     "fair_prob": 0.228,
-     "fair_american": 339
-    },
-    {
-     "desc": "Alex Wennberg Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -474,
-     "fair_prob": 0.772,
-     "fair_american": -339
-    },
-    {
-     "desc": "Ivar Stenberg Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -185,
-     "fair_prob": 0.604,
-     "fair_american": -153
-    },
-    {
-     "desc": "Ivar Stenberg Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 135,
-     "fair_prob": 0.396,
-     "fair_american": 153
-    },
-    {
-     "desc": "Michael Misa Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 330,
-     "fair_prob": 0.2174,
-     "fair_american": 360
-    },
-    {
-     "desc": "Michael Misa Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -514,
-     "fair_prob": 0.7826,
-     "fair_american": -360
-    },
-    {
-     "desc": "Will Smith Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -170,
-     "fair_prob": 0.5862,
-     "fair_american": -142
-    },
-    {
-     "desc": "Will Smith Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 125,
-     "fair_prob": 0.4138,
-     "fair_american": 142
-    },
-    {
-     "desc": "Jonathan Lekkerim\u00e4ki Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -160,
-     "fair_prob": 0.5774,
-     "fair_american": -137
-    },
-    {
-     "desc": "Jonathan Lekkerim\u00e4ki Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 122,
-     "fair_prob": 0.4226,
-     "fair_american": 137
-    },
-    {
-     "desc": "Tyler Toffoli Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 210,
-     "fair_prob": 0.3015,
-     "fair_american": 232
-    },
-    {
-     "desc": "Tyler Toffoli Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -296,
-     "fair_prob": 0.6985,
-     "fair_american": -232
-    },
-    {
-     "desc": "Marco Rossi Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -140,
-     "fair_prob": 0.5482,
-     "fair_american": -121
-    },
-    {
-     "desc": "Marco Rossi Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 108,
-     "fair_prob": 0.4518,
-     "fair_american": 121
-    },
-    {
-     "desc": "Dmitry Orlov Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 176,
-     "fair_prob": 0.3386,
-     "fair_american": 195
-    },
-    {
-     "desc": "Dmitry Orlov Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -242,
-     "fair_prob": 0.6614,
-     "fair_american": -195
-    },
-    {
-     "desc": "Kiefer Sherwood Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 240,
-     "fair_prob": 0.2749,
-     "fair_american": 264
-    },
-    {
-     "desc": "Kiefer Sherwood Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -346,
-     "fair_prob": 0.7251,
-     "fair_american": -264
-    },
-    {
-     "desc": "Jonathan Lekkerim\u00e4ki Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 158,
-     "fair_prob": 0.3625,
-     "fair_american": 176
-    },
-    {
-     "desc": "Jonathan Lekkerim\u00e4ki Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -214,
-     "fair_prob": 0.6375,
-     "fair_american": -176
-    },
-    {
-     "desc": "Alex Wennberg Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 145,
-     "fair_prob": 0.3813,
-     "fair_american": 162
-    },
-    {
-     "desc": "Alex Wennberg Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -196,
-     "fair_prob": 0.6187,
-     "fair_american": -162
-    },
-    {
-     "desc": "Liam Ohgren Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 2.5,
-     "american": 130,
-     "fair_prob": 0.4064,
-     "fair_american": 146
-    },
-    {
-     "desc": "Liam Ohgren Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 2.5,
-     "american": -174,
-     "fair_prob": 0.5936,
-     "fair_american": -146
-    },
-    {
-     "desc": "Filip Hronek Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -140,
-     "fair_prob": 0.5446,
-     "fair_american": -120
-    },
-    {
-     "desc": "Filip Hronek Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 105,
-     "fair_prob": 0.4554,
-     "fair_american": 120
-    },
-    {
-     "desc": "Kiefer Sherwood Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -127,
-     "fair_prob": 0.5221,
-     "fair_american": -109
-    },
-    {
-     "desc": "Kiefer Sherwood Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": -105,
-     "fair_prob": 0.4779,
-     "fair_american": 109
-    },
-    {
-     "desc": "Luca Cagnoni Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 124,
-     "fair_prob": 0.4176,
-     "fair_american": 139
-    },
-    {
-     "desc": "Luca Cagnoni Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -165,
-     "fair_prob": 0.5824,
-     "fair_american": -139
-    },
-    {
-     "desc": "Macklin Celebrini Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -105,
-     "fair_prob": 0.4779,
-     "fair_american": 109
-    },
-    {
-     "desc": "Macklin Celebrini Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -127,
-     "fair_prob": 0.5221,
-     "fair_american": -109
-    },
-    {
-     "desc": "Linus Karlsson Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 320,
-     "fair_prob": 0.2226,
-     "fair_american": 349
-    },
-    {
-     "desc": "Linus Karlsson Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -494,
-     "fair_prob": 0.7774,
-     "fair_american": -349
-    },
-    {
-     "desc": "Michael Misa Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 125,
-     "fair_prob": 0.4138,
-     "fair_american": 142
-    },
-    {
-     "desc": "Michael Misa Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -170,
-     "fair_prob": 0.5862,
-     "fair_american": -142
-    },
-    {
-     "desc": "Brock Boeser Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 2.5,
-     "american": 131,
-     "fair_prob": 0.4044,
-     "fair_american": 147
-    },
-    {
-     "desc": "Brock Boeser Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 2.5,
-     "american": -176,
-     "fair_prob": 0.5956,
-     "fair_american": -147
-    },
-    {
-     "desc": "Marco Rossi Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 200,
-     "fair_prob": 0.3117,
-     "fair_american": 221
-    },
-    {
-     "desc": "Marco Rossi Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -279,
-     "fair_prob": 0.6883,
-     "fair_american": -221
-    },
-    {
-     "desc": "Brock Boeser Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 196,
-     "fair_prob": 0.3138,
-     "fair_american": 219
-    },
-    {
-     "desc": "Brock Boeser Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -283,
-     "fair_prob": 0.6862,
-     "fair_american": -219
-    },
-    {
-     "desc": "Macklin Celebrini Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -100,
-     "fair_prob": 0.4677,
-     "fair_american": 114
-    },
-    {
-     "desc": "Macklin Celebrini Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": -132,
-     "fair_prob": 0.5323,
-     "fair_american": -114
-    },
-    {
-     "desc": "Liam Ohgren Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 290,
-     "fair_prob": 0.2397,
-     "fair_american": 317
-    },
-    {
-     "desc": "Liam Ohgren Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -436,
-     "fair_prob": 0.7603,
-     "fair_american": -317
-    },
-    {
-     "desc": "Luca Cagnoni Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 145,
-     "fair_prob": 0.3813,
-     "fair_american": 162
-    },
-    {
-     "desc": "Luca Cagnoni Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -196,
-     "fair_prob": 0.6187,
-     "fair_american": -162
-    },
-    {
-     "desc": "Tyler Toffoli Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -110,
-     "fair_prob": 0.4853,
-     "fair_american": 106
-    },
-    {
-     "desc": "Tyler Toffoli Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -125,
-     "fair_prob": 0.5147,
-     "fair_american": -106
-    },
-    {
-     "desc": "Kiefer Sherwood Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 330,
-     "fair_prob": 0.2156,
-     "fair_american": 364
-    },
-    {
-     "desc": "Kiefer Sherwood Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -550,
-     "fair_prob": 0.7844,
-     "fair_american": -364
-    },
-    {
-     "desc": "Mason Marchment Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -120,
-     "fair_prob": 0.5049,
-     "fair_american": -102
-    },
-    {
-     "desc": "Mason Marchment Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -115,
-     "fair_prob": 0.4951,
-     "fair_american": 102
-    },
-    {
-     "desc": "Jonathan Lekkerim\u00e4ki Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 211,
-     "fair_prob": 0.3006,
-     "fair_american": 233
-    },
-    {
-     "desc": "Jonathan Lekkerim\u00e4ki Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -297,
-     "fair_prob": 0.6994,
-     "fair_american": -233
-    },
-    {
-     "desc": "Will Smith Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 170,
-     "fair_prob": 0.3441,
-     "fair_american": 191
-    },
-    {
-     "desc": "Will Smith Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -240,
-     "fair_prob": 0.6559,
-     "fair_american": -191
-    },
-    {
-     "desc": "Michael Misa Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 200,
-     "fair_prob": 0.3117,
-     "fair_american": 221
-    },
-    {
-     "desc": "Michael Misa Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -279,
-     "fair_prob": 0.6883,
-     "fair_american": -221
-    },
-    {
-     "desc": "Mason Marchment Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 260,
-     "fair_prob": 0.2596,
-     "fair_american": 285
-    },
-    {
-     "desc": "Mason Marchment Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -381,
-     "fair_prob": 0.7404,
-     "fair_american": -285
-    },
-    {
-     "desc": "Filip Hronek Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -155,
-     "fair_prob": 0.5665,
-     "fair_american": -131
-    },
-    {
-     "desc": "Filip Hronek Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 115,
-     "fair_prob": 0.4335,
-     "fair_american": 131
-    },
-    {
-     "desc": "Tyler Toffoli Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 176,
-     "fair_prob": 0.3386,
-     "fair_american": 195
-    },
-    {
-     "desc": "Tyler Toffoli Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -242,
-     "fair_prob": 0.6614,
-     "fair_american": -195
-    },
-    {
-     "desc": "Alex Wennberg Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": 110,
-     "fair_prob": 0.4425,
-     "fair_american": 126
-    },
-    {
-     "desc": "Alex Wennberg Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": -150,
-     "fair_prob": 0.5575,
-     "fair_american": -126
-    },
-    {
-     "desc": "Ivar Stenberg Total Goals",
-     "units": "Goals",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 162,
-     "fair_prob": 0.357,
-     "fair_american": 180
-    },
-    {
-     "desc": "Ivar Stenberg Total Goals",
-     "units": "Goals",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -220,
-     "fair_prob": 0.643,
-     "fair_american": -180
-    },
-    {
-     "desc": "Tyler Toffoli Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -171,
-     "fair_prob": 0.5899,
-     "fair_american": -144
-    },
-    {
-     "desc": "Tyler Toffoli Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 128,
-     "fair_prob": 0.4101,
-     "fair_american": 144
-    },
-    {
-     "desc": "Marco Rossi Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 122,
-     "fair_prob": 0.4209,
-     "fair_american": 138
-    },
-    {
-     "desc": "Marco Rossi Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -163,
-     "fair_prob": 0.5791,
-     "fair_american": -138
-    },
-    {
-     "desc": "Macklin Celebrini Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -181,
-     "fair_prob": 0.6022,
-     "fair_american": -151
-    },
-    {
-     "desc": "Macklin Celebrini Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 135,
-     "fair_prob": 0.3978,
-     "fair_american": 151
-    },
-    {
-     "desc": "Darnell Nurse Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -110,
-     "fair_prob": 0.4853,
-     "fair_american": 106
-    },
-    {
-     "desc": "Darnell Nurse Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": -125,
-     "fair_prob": 0.5147,
-     "fair_american": -106
-    },
-    {
-     "desc": "Dmitry Orlov Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 150,
-     "fair_prob": 0.3731,
-     "fair_american": 168
-    },
-    {
-     "desc": "Dmitry Orlov Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -205,
-     "fair_prob": 0.6269,
-     "fair_american": -168
-    },
-    {
-     "desc": "Brock Boeser Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -104,
-     "fair_prob": 0.4768,
-     "fair_american": 110
-    },
-    {
-     "desc": "Brock Boeser Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -127,
-     "fair_prob": 0.5232,
-     "fair_american": -110
-    },
-    {
-     "desc": "Marco Rossi Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -175,
-     "fair_prob": 0.5941,
-     "fair_american": -146
-    },
-    {
-     "desc": "Marco Rossi Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 130,
-     "fair_prob": 0.4059,
-     "fair_american": 146
-    },
-    {
-     "desc": "Will Smith Total Assists",
-     "units": "Assists",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": 132,
-     "fair_prob": 0.4028,
-     "fair_american": 148
-    },
-    {
-     "desc": "Will Smith Total Assists",
-     "units": "Assists",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": -177,
-     "fair_prob": 0.5972,
-     "fair_american": -148
-    },
-    {
-     "desc": "Linus Karlsson Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -146,
-     "fair_prob": 0.5572,
-     "fair_american": -126
-    },
-    {
-     "desc": "Linus Karlsson Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 112,
-     "fair_prob": 0.4428,
-     "fair_american": 126
-    },
-    {
-     "desc": "Ivar Stenberg Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -164,
-     "fair_prob": 0.5829,
-     "fair_american": -140
-    },
-    {
-     "desc": "Ivar Stenberg Total Shots On Goal",
-     "units": "Shots On Goal",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 125,
-     "fair_prob": 0.4171,
-     "fair_american": 140
-    },
-    {
-     "desc": "Jonathan Lekkerim\u00e4ki Total Points",
-     "units": "Points",
-     "outcome": "Over",
-     "points": 0.5,
-     "american": -135,
-     "fair_prob": 0.5371,
-     "fair_american": -116
-    },
-    {
-     "desc": "Jonathan Lekkerim\u00e4ki Total Points",
-     "units": "Points",
-     "outcome": "Under",
-     "points": 0.5,
-     "american": 102,
-     "fair_prob": 0.4629,
-     "fair_american": 116
-    }
-   ]
-  },
-  {
-   "away": "Away Goals (9 Games)",
-   "home": "Home Goals (9 Games)",
-   "start": "2026-12-19T16:59:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -178,
-     "fair_prob": 0.6164,
-     "fair_american": -161
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": 151,
-     "fair_prob": 0.3836,
-     "fair_american": 161
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 56.5,
-     "american": -101,
-     "fair_prob": 0.4844,
-     "fair_american": 106
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 56.5,
-     "american": -115,
-     "fair_prob": 0.5156,
-     "fair_american": -106
-    }
-   ],
-   "props": []
   }
  ]
 }
