@@ -1,24 +1,17 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-19 20:50 UTC: 35 games, 42 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-19 22:54 UTC: 34 games, 42 props
 
-## South Dakota @ South Dakota State  2026-12-19T21:00:00Z
-- moneyline home : -487 (fair -367)
-- moneyline away : 342 (fair 367)
-- spread home -12.0: -102 (fair 107)
-- spread away 12.0: -117 (fair -107)
-- total over 56.5: -112 (fair -104)
-- total under 56.5: -104 (fair 104)
 ## Texas Tech @ Miami Florida  2026-12-20T00:30:00Z
-- moneyline home : -295 (fair -264)
-- moneyline away : 254 (fair 264)
-- spread home -7.5: -113 (fair -106)
-- spread away 7.5: 100 (fair 106)
+- moneyline home : -313 (fair -279)
+- moneyline away : 268 (fair 279)
+- spread home -7.5: -114 (fair -107)
+- spread away 7.5: 101 (fair 107)
 - total over 62.0: -104 (fair 104)
 - total under 62.0: -112 (fair -104)
 ## Stephen F. Austin @ Montana State  2026-12-20T01:00:00Z
-- moneyline home : -320 (fair -262)
-- moneyline away : 244 (fair 262)
-- spread home -7.5: -109 (fair 100)
-- spread away 7.5: -109 (fair 100)
+- moneyline home : -335 (fair -273)
+- moneyline away : 254 (fair 273)
+- spread home -7.5: -115 (fair -105)
+- spread away 7.5: -103 (fair 105)
 - total over 60.0: -117 (fair -108)
 - total under 60.0: 100 (fair 108)
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
@@ -71,10 +64,10 @@
 - total over 54.5: -111 (fair -101)
 - total under 54.5: -109 (fair 101)
 ## Stanford @ Oregon State  2026-12-24T00:30:00Z
-- moneyline home : -111 (fair -103)
-- moneyline away : -104 (fair 103)
-- spread home -1.0: -102 (fair 105)
-- spread away 1.0: -114 (fair -105)
+- moneyline home : -128 (fair -118)
+- moneyline away : 111 (fair 118)
+- spread home -1.0: -119 (fair -110)
+- spread away 1.0: 102 (fair 110)
 - total over 65.0: -109 (fair 101)
 - total under 65.0: -111 (fair -101)
 ## Liberty @ New Mexico  2026-12-24T02:00:00Z
@@ -85,10 +78,10 @@
 - total over 44.0: -105 (fair 104)
 - total under 44.0: -115 (fair -104)
 ## Wyoming @ Tulane  2026-12-24T19:30:00Z
-- moneyline home : 118 (fair 126)
-- moneyline away : -136 (fair -126)
-- spread home 2.5: -106 (fair 102)
-- spread away -2.5: -110 (fair -102)
+- moneyline home : 116 (fair 123)
+- moneyline away : -133 (fair -123)
+- spread home 2.5: -108 (fair 100)
+- spread away -2.5: -108 (fair 100)
 - total over 45.5: -110 (fair 100)
 - total under 45.5: -110 (fair 100)
 ## San Diego State @ UNLV  2026-12-25T00:00:00Z
@@ -150,10 +143,10 @@
 ## East Carolina @ South Carolina  2026-12-29T19:00:00Z
 - moneyline home : -591 (fair -452)
 - moneyline away : 428 (fair 452)
-- spread home -14.0: -113 (fair -105)
+- spread home -14.0: -114 (fair -105)
 - spread away 14.0: -103 (fair 105)
-- total over 45.5: -115 (fair -104)
-- total under 45.5: -105 (fair 104)
+- total over 47.0: -109 (fair 101)
+- total under 47.0: -112 (fair -101)
 ## Oklahoma State @ Clemson  2026-12-29T22:30:00Z
 - moneyline home : -131 (fair -121)
 - moneyline away : 114 (fair 121)
