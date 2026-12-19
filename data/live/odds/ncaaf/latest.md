@@ -1,19 +1,19 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-19 22:54 UTC: 34 games, 42 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-19 23:09 UTC: 34 games, 42 props
 
 ## Texas Tech @ Miami Florida  2026-12-20T00:30:00Z
-- moneyline home : -313 (fair -279)
-- moneyline away : 268 (fair 279)
-- spread home -7.5: -114 (fair -107)
-- spread away 7.5: 101 (fair 107)
-- total over 62.0: -104 (fair 104)
-- total under 62.0: -112 (fair -104)
+- moneyline home : -296 (fair -265)
+- moneyline away : 255 (fair 265)
+- spread home -7.5: -111 (fair -105)
+- spread away 7.5: -101 (fair 105)
+- total over 62.0: -106 (fair 102)
+- total under 62.0: -110 (fair -102)
 ## Stephen F. Austin @ Montana State  2026-12-20T01:00:00Z
-- moneyline home : -335 (fair -273)
+- moneyline home : -336 (fair -273)
 - moneyline away : 254 (fair 273)
 - spread home -7.5: -115 (fair -105)
 - spread away 7.5: -103 (fair 105)
-- total over 60.0: -117 (fair -108)
-- total under 60.0: 100 (fair 108)
+- total over 62.0: -105 (fair 103)
+- total under 62.0: -111 (fair -103)
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
 - moneyline home : 225 (fair 236)
 - moneyline away : -266 (fair -236)
