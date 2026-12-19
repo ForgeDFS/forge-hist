@@ -1,17 +1,17 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-19 14:16 UTC: 36 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-19 16:16 UTC: 37 games, 0 props
 
 ## Iowa @ Tennessee  2026-12-19T17:00:00Z
-- moneyline home : -189 (fair -178)
-- moneyline away : 172 (fair 178)
-- spread home -3.5: -114 (fair -108)
-- spread away 3.5: 103 (fair 108)
-- total over 37.0: -101 (fair 107)
-- total under 37.0: -116 (fair -107)
+- moneyline home : -179 (fair -169)
+- moneyline away : 163 (fair 169)
+- spread home -3.5: -103 (fair 102)
+- spread away 3.5: -107 (fair -102)
+- total over 37.0: -112 (fair -104)
+- total under 37.0: -104 (fair 104)
 ## Boise State @ Texas  2026-12-19T20:30:00Z
-- moneyline home : -783 (fair -611)
-- moneyline away : 589 (fair 611)
-- spread home -17.5: -106 (fair 100)
-- spread away 17.5: -106 (fair 100)
+- moneyline home : -805 (fair -624)
+- moneyline away : 602 (fair 624)
+- spread home -17.5: -112 (fair -106)
+- spread away 17.5: -100 (fair 106)
 - total over 51.5: -104 (fair 104)
 - total under 51.5: -112 (fair -104)
 ## South Dakota @ South Dakota State  2026-12-19T21:00:00Z
@@ -26,8 +26,8 @@
 - moneyline away : 243 (fair 253)
 - spread home -7.5: -105 (fair 101)
 - spread away 7.5: -107 (fair -101)
-- total over 62.0: -110 (fair -102)
-- total under 62.0: -106 (fair 102)
+- total over 62.0: -116 (fair -107)
+- total under 62.0: -101 (fair 107)
 ## Stephen F. Austin @ Montana State  2026-12-20T01:00:00Z
 - moneyline home : -301 (fair -249)
 - moneyline away : 232 (fair 249)
@@ -36,10 +36,10 @@
 - total over 59.0: -107 (fair 101)
 - total under 59.0: -109 (fair -101)
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
-- moneyline home : 216 (fair 226)
-- moneyline away : -253 (fair -226)
-- spread home 6.5: 101 (fair 108)
-- spread away -6.5: -115 (fair -108)
+- moneyline home : 225 (fair 236)
+- moneyline away : -266 (fair -236)
+- spread home 7.0: -104 (fair 103)
+- spread away -7.0: -110 (fair -103)
 - total over 51.5: -108 (fair 100)
 - total under 51.5: -108 (fair 100)
 ## Western Michigan @ Texas State  2026-12-21T19:30:00Z
@@ -75,8 +75,8 @@
 - moneyline away : -151 (fair -139)
 - spread home 3.0: -109 (fair -101)
 - spread away -3.0: -107 (fair 101)
-- total over 49.0: -108 (fair 102)
-- total under 49.0: -112 (fair -102)
+- total over 49.0: -104 (fair 105)
+- total under 49.0: -116 (fair -105)
 ## UTSA @ Air Force  2026-12-23T22:30:00Z
 - moneyline home : -353 (fair -297)
 - moneyline away : 281 (fair 297)
@@ -85,10 +85,10 @@
 - total over 54.5: -111 (fair -101)
 - total under 54.5: -109 (fair 101)
 ## Stanford @ Oregon State  2026-12-24T00:30:00Z
-- moneyline home : -117 (fair -109)
-- moneyline away : 103 (fair 109)
-- spread home -1.0: -109 (fair -101)
-- spread away 1.0: -107 (fair 101)
+- moneyline home : -111 (fair -103)
+- moneyline away : -104 (fair 103)
+- spread home -1.0: -102 (fair 105)
+- spread away 1.0: -114 (fair -105)
 - total over 65.0: -109 (fair 101)
 - total under 65.0: -111 (fair -101)
 ## Liberty @ New Mexico  2026-12-24T02:00:00Z
@@ -148,10 +148,10 @@
 - total over 41.5: -110 (fair 100)
 - total under 41.5: -110 (fair 100)
 ## Army @ Virginia Tech  2026-12-28T19:00:00Z
-- moneyline home : -136 (fair -126)
-- moneyline away : 118 (fair 126)
-- spread home -2.5: -109 (fair -101)
-- spread away 2.5: -107 (fair 101)
+- moneyline home : -127 (fair -118)
+- moneyline away : 111 (fair 118)
+- spread home -2.5: -101 (fair 106)
+- spread away 2.5: -115 (fair -106)
 - total over 49.5: -110 (fair 100)
 - total under 49.5: -110 (fair 100)
 ## Duke @ Arizona  2026-12-28T22:00:00Z
@@ -224,11 +224,18 @@
 - spread away 3.0: -113 (fair -104)
 - total over 42.0: -110 (fair 100)
 - total under 42.0: -110 (fair 100)
+## BYU @ Georgia  2027-01-01T21:00:00Z
+- moneyline home : -877 (fair -670)
+- moneyline away : 646 (fair 670)
+- spread home -17.5: 100 (fair 106)
+- spread away 17.5: -112 (fair -106)
+- total over 48.5: -112 (fair -102)
+- total under 48.5: -108 (fair 102)
 ## Oklahoma @ Wisconsin  2027-01-02T17:00:00Z
-- moneyline home : 138 (fair 146)
-- moneyline away : -159 (fair -146)
-- spread home 3.0: -108 (fair 100)
-- spread away -3.0: -108 (fair 100)
+- moneyline home : 129 (fair 137)
+- moneyline away : -149 (fair -137)
+- spread home 3.0: -116 (fair -107)
+- spread away -3.0: -100 (fair 107)
 - total over 37.5: -110 (fair 100)
 - total under 37.5: -110 (fair 100)
 ## Memphis @ Louisiana Tech  2027-01-02T20:30:00Z
