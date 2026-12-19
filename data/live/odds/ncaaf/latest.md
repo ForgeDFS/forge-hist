@@ -1,12 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-19 18:31 UTC: 36 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-19 18:37 UTC: 36 games, 0 props
 
 ## Boise State @ Texas  2026-12-19T20:30:00Z
-- moneyline home : -814 (fair -661)
-- moneyline away : 642 (fair 661)
-- spread home -18.5: -104 (fair 101)
-- spread away 18.5: -106 (fair -101)
-- total over 51.5: -102 (fair 105)
-- total under 51.5: -114 (fair -105)
+- moneyline home : -821 (fair -665)
+- moneyline away : 646 (fair 665)
+- spread home -18.5: -106 (fair -101)
+- spread away 18.5: -104 (fair 101)
+- total over 51.5: -104 (fair 104)
+- total under 51.5: -113 (fair -104)
 ## South Dakota @ South Dakota State  2026-12-19T21:00:00Z
 - moneyline home : -487 (fair -367)
 - moneyline away : 342 (fair 367)

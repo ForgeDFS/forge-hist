@@ -1,4 +1,4 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-19 18:31 UTC: 8 games, 704 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-19 18:37 UTC: 8 games, 704 props
 
 ## Away Goals (9 Games) @ Home Goals (9 Games)  2026-12-19T16:59:00Z
 - moneyline home : -178 (fair -161)
@@ -12,20 +12,6 @@
 - spread away 1.5: -246 (fair -221)
 - total over 6.0: -109 (fair -103)
 - total under 6.0: -103 (fair 103)
-## Montreal Canadiens @ Minnesota Wild  2026-12-20T00:07:00Z
-- moneyline home : -157 (fair -147)
-- moneyline away : 141 (fair 147)
-- spread home -1.5: 169 (fair 178)
-- spread away 1.5: -194 (fair -178)
-- total over 6.0: 102 (fair 108)
-- total under 6.0: -114 (fair -108)
-## Tampa Bay Lightning @ Toronto Maple Leafs  2026-12-20T00:07:00Z
-- moneyline home : 121 (fair 127)
-- moneyline away : -134 (fair -127)
-- spread home 1.5: -214 (fair -195)
-- spread away -1.5: 186 (fair 195)
-- total over 6.0: -115 (fair -108)
-- total under 6.0: 102 (fair 108)
 ## Dallas Stars @ Winnipeg Jets  2026-12-20T00:07:00Z
 - moneyline home : 135 (fair 141)
 - moneyline away : -149 (fair -141)
@@ -40,6 +26,13 @@
 - spread away 1.5: -158 (fair -146)
 - total over 6.5: 103 (fair 109)
 - total under 6.5: -116 (fair -109)
+## Montreal Canadiens @ Minnesota Wild  2026-12-20T00:07:00Z
+- moneyline home : -157 (fair -147)
+- moneyline away : 141 (fair 147)
+- spread home -1.5: 169 (fair 178)
+- spread away 1.5: -194 (fair -178)
+- total over 6.0: 102 (fair 108)
+- total under 6.0: -114 (fair -108)
 ## Los Angeles Kings @ Columbus Blue Jackets  2026-12-20T00:07:00Z
 - moneyline home : -101 (fair 104)
 - moneyline away : -109 (fair -104)
@@ -47,6 +40,13 @@
 - spread away -1.5: 233 (fair 244)
 - total over 6.0: 101 (fair 107)
 - total under 6.0: -113 (fair -107)
+## Tampa Bay Lightning @ Toronto Maple Leafs  2026-12-20T00:07:00Z
+- moneyline home : 121 (fair 127)
+- moneyline away : -134 (fair -127)
+- spread home 1.5: -214 (fair -195)
+- spread away -1.5: 186 (fair 195)
+- total over 6.0: -115 (fair -108)
+- total under 6.0: 102 (fair 108)
 ## San Jose Sharks @ Vancouver Canucks  2026-12-20T03:07:00Z
 - moneyline home : 146 (fair 152)
 - moneyline away : -162 (fair -152)

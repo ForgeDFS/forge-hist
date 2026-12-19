@@ -1,4 +1,4 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2026-12-19 18:31 UTC: 73 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2026-12-19 18:37 UTC: 73 games, 0 props
 
 ## Stonehill @ Massachusetts  2026-12-19T18:00:00Z
 - moneyline home : -1074 (fair -740)
