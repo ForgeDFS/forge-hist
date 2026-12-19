@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-19 01:24 UTC: 36 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-19 03:28 UTC: 36 games, 0 props
 
 ## Iowa @ Tennessee  2026-12-19T17:00:00Z
 - moneyline home : -183 (fair -168)
@@ -85,6 +85,12 @@
 - total over 54.5: -111 (fair -101)
 - total under 54.5: -109 (fair 101)
 ## Stanford @ Oregon State  2026-12-24T00:30:00Z
+- moneyline home : -117 (fair -109)
+- moneyline away : 103 (fair 109)
+- spread home -1.0: -109 (fair -101)
+- spread away 1.0: -107 (fair 101)
+- total over 65.0: -109 (fair 101)
+- total under 65.0: -111 (fair -101)
 ## Liberty @ New Mexico  2026-12-24T02:00:00Z
 - moneyline home : 132 (fair 140)
 - moneyline away : -152 (fair -140)
@@ -142,12 +148,12 @@
 - total over 41.5: -110 (fair 100)
 - total under 41.5: -110 (fair 100)
 ## Army @ Virginia Tech  2026-12-28T19:00:00Z
-- moneyline home : -147 (fair -135)
-- moneyline away : 127 (fair 135)
-- spread home -3.0: -103 (fair 105)
-- spread away 3.0: -113 (fair -105)
-- total over 49.5: -109 (fair 101)
-- total under 49.5: -111 (fair -101)
+- moneyline home : -136 (fair -126)
+- moneyline away : 118 (fair 126)
+- spread home -2.5: -109 (fair -101)
+- spread away 2.5: -107 (fair 101)
+- total over 49.5: -110 (fair 100)
+- total under 49.5: -110 (fair 100)
 ## Duke @ Arizona  2026-12-28T22:00:00Z
 - moneyline home : -201 (fair -181)
 - moneyline away : 171 (fair 181)
@@ -219,10 +225,10 @@
 - total over 42.0: -110 (fair 100)
 - total under 42.0: -110 (fair 100)
 ## Oklahoma @ Wisconsin  2027-01-02T17:00:00Z
-- moneyline home : 146 (fair 155)
-- moneyline away : -169 (fair -155)
-- spread home 3.5: -117 (fair -108)
-- spread away -3.5: -100 (fair 108)
+- moneyline home : 138 (fair 146)
+- moneyline away : -159 (fair -146)
+- spread home 3.0: -108 (fair 100)
+- spread away -3.0: -108 (fair 100)
 - total over 37.5: -110 (fair 100)
 - total under 37.5: -110 (fair 100)
 ## Memphis @ Louisiana Tech  2027-01-02T20:30:00Z
