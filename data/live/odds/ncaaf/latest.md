@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-20 14:47 UTC: 35 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-20 17:05 UTC: 35 games, 0 props
 
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
 - moneyline home : 225 (fair 236)
@@ -22,10 +22,10 @@
 - total over 56.0: -106 (fair 104)
 - total under 56.0: -114 (fair -104)
 ## Toledo @ Georgia Southern  2026-12-22T22:00:00Z
-- moneyline home : -445 (fair -360)
-- moneyline away : 341 (fair 360)
-- spread home -11.0: -108 (fair 100)
-- spread away 11.0: -108 (fair 100)
+- moneyline home : -422 (fair -344)
+- moneyline away : 326 (fair 344)
+- spread home -11.0: -103 (fair 105)
+- spread away 11.0: -113 (fair -105)
 - total over 53.5: -113 (fair -103)
 - total under 53.5: -107 (fair 103)
 ## Arizona State @ Washington  2026-12-23T01:30:00Z
@@ -162,12 +162,12 @@
 - total over 45.0: -110 (fair 100)
 - total under 45.0: -110 (fair 100)
 ## Miami Florida @ Utah  2026-12-31T00:30:00Z
-- moneyline home : 105 (fair 110)
-- moneyline away : -116 (fair -110)
-- spread home 1.5: -109 (fair -101)
-- spread away -1.5: -107 (fair 101)
-- total over 59.5: -106 (fair 102)
-- total under 59.5: -110 (fair -102)
+- moneyline home : 104 (fair 109)
+- moneyline away : -115 (fair -109)
+- spread home 1.5: -111 (fair -103)
+- spread away -1.5: -105 (fair 103)
+- total over 59.5: -107 (fair 101)
+- total under 59.5: -109 (fair -101)
 ## Florida @ Nebraska  2026-12-31T17:00:00Z
 - moneyline home : 118 (fair 126)
 - moneyline away : -136 (fair -126)
