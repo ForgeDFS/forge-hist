@@ -1,19 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-19 23:09 UTC: 34 games, 42 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-20 01:17 UTC: 35 games, 0 props
 
-## Texas Tech @ Miami Florida  2026-12-20T00:30:00Z
-- moneyline home : -296 (fair -265)
-- moneyline away : 255 (fair 265)
-- spread home -7.5: -111 (fair -105)
-- spread away 7.5: -101 (fair 105)
-- total over 62.0: -106 (fair 102)
-- total under 62.0: -110 (fair -102)
 ## Stephen F. Austin @ Montana State  2026-12-20T01:00:00Z
-- moneyline home : -336 (fair -273)
-- moneyline away : 254 (fair 273)
-- spread home -7.5: -115 (fair -105)
-- spread away 7.5: -103 (fair 105)
-- total over 62.0: -105 (fair 103)
-- total under 62.0: -111 (fair -103)
+- moneyline home : -368 (fair -294)
+- moneyline away : 274 (fair 294)
+- spread home -9.0: -112 (fair -103)
+- spread away 9.0: -106 (fair 103)
+- total over 62.0: -110 (fair -102)
+- total under 62.0: -106 (fair 102)
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
 - moneyline home : 225 (fair 236)
 - moneyline away : -266 (fair -236)
@@ -57,10 +50,10 @@
 - total over 49.0: -104 (fair 105)
 - total under 49.0: -116 (fair -105)
 ## UTSA @ Air Force  2026-12-23T22:30:00Z
-- moneyline home : -353 (fair -297)
-- moneyline away : 281 (fair 297)
-- spread home -9.5: -110 (fair -102)
-- spread away 9.5: -106 (fair 102)
+- moneyline home : -374 (fair -312)
+- moneyline away : 295 (fair 312)
+- spread home -10.0: -111 (fair -103)
+- spread away 10.0: -105 (fair 103)
 - total over 54.5: -111 (fair -101)
 - total under 54.5: -109 (fair 101)
 ## Stanford @ Oregon State  2026-12-24T00:30:00Z
@@ -203,13 +196,27 @@
 - spread away 3.0: -113 (fair -104)
 - total over 42.0: -110 (fair 100)
 - total under 42.0: -110 (fair 100)
+## Iowa @ Notre Dame  2027-01-01T17:00:00Z
+- moneyline home : -434 (fair -372)
+- moneyline away : 358 (fair 372)
+- spread home -10.5: 101 (fair 107)
+- spread away 10.5: -113 (fair -107)
+- total over 43.0: -108 (fair 102)
+- total under 43.0: -112 (fair -102)
 ## BYU @ Georgia  2027-01-01T21:00:00Z
-- moneyline home : -896 (fair -682)
-- moneyline away : 658 (fair 682)
-- spread home -17.5: -105 (fair 101)
-- spread away 17.5: -107 (fair -101)
+- moneyline home : -883 (fair -673)
+- moneyline away : 649 (fair 673)
+- spread home -17.5: -102 (fair 104)
+- spread away 17.5: -110 (fair -104)
 - total over 49.5: -111 (fair -101)
 - total under 49.5: -109 (fair 101)
+## Texas @ Wake Forest  2027-01-02T01:00:00Z
+- moneyline home : 155 (fair 162)
+- moneyline away : -173 (fair -162)
+- spread home 3.5: -107 (fair -101)
+- spread away -3.5: -105 (fair 101)
+- total over 51.5: -111 (fair -101)
+- total under 51.5: -109 (fair 101)
 ## Oklahoma @ Wisconsin  2027-01-02T17:00:00Z
 - moneyline home : 129 (fair 137)
 - moneyline away : -149 (fair -137)
