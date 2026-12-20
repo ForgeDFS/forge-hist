@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-20 05:13 UTC: 34 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-20 08:04 UTC: 34 games, 0 props
 
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
 - moneyline home : 225 (fair 236)
@@ -29,10 +29,10 @@
 - total over 53.5: -113 (fair -103)
 - total under 53.5: -107 (fair 103)
 ## Arizona State @ Washington  2026-12-23T01:30:00Z
-- moneyline home : -334 (fair -283)
-- moneyline away : 268 (fair 283)
-- spread home -9.0: -110 (fair -102)
-- spread away 9.0: -106 (fair 102)
+- moneyline home : -345 (fair -291)
+- moneyline away : 275 (fair 291)
+- spread home -9.0: -113 (fair -104)
+- spread away 9.0: -104 (fair 104)
 - total over 49.5: -110 (fair 100)
 - total under 49.5: -110 (fair 100)
 ## UL Lafayette @ Jacksonville State  2026-12-23T19:00:00Z
@@ -190,10 +190,10 @@
 - total over 42.0: -110 (fair 100)
 - total under 42.0: -110 (fair 100)
 ## Iowa @ Notre Dame  2027-01-01T17:00:00Z
-- moneyline home : -413 (fair -357)
-- moneyline away : 343 (fair 357)
+- moneyline home : -388 (fair -338)
+- moneyline away : 325 (fair 338)
 - spread home -10.0: -102 (fair 104)
-- spread away 10.0: -110 (fair -104)
+- spread away 10.0: -111 (fair -104)
 - total over 43.0: -108 (fair 102)
 - total under 43.0: -112 (fair -102)
 ## BYU @ Georgia  2027-01-01T21:00:00Z
@@ -204,10 +204,10 @@
 - total over 49.5: -110 (fair 100)
 - total under 49.5: -110 (fair 100)
 ## Texas @ Wake Forest  2027-01-02T01:00:00Z
-- moneyline home : 149 (fair 155)
-- moneyline away : -166 (fair -155)
-- spread home 3.5: -112 (fair -106)
-- spread away -3.5: -100 (fair 106)
+- moneyline home : 147 (fair 153)
+- moneyline away : -163 (fair -153)
+- spread home 3.5: -114 (fair -107)
+- spread away -3.5: 101 (fair 107)
 - total over 51.5: -111 (fair -101)
 - total under 51.5: -109 (fair 101)
 ## Oklahoma @ Wisconsin  2027-01-02T17:00:00Z
