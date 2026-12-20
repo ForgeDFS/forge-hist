@@ -1,1 +1,56 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2026-12-20 20:47 UTC: 0 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2026-12-20 22:49 UTC: 8 games, 0 props
+
+## North Dakota @ Montana State  2026-12-20T23:00:00Z
+- moneyline home : -615 (fair -483)
+- moneyline away : 461 (fair 483)
+- spread home -10.5: -108 (fair 100)
+- spread away 10.5: -108 (fair 100)
+- total over 149.5: -112 (fair -102)
+- total under 149.5: -108 (fair 102)
+## Florida Atlantic @ Colorado State  2026-12-20T23:00:00Z
+- moneyline home : -218 (fair -194)
+- moneyline away : 183 (fair 194)
+- spread home -5.0: -108 (fair 100)
+- spread away 5.0: -108 (fair 100)
+- total over 157.0: -105 (fair 104)
+- total under 157.0: -115 (fair -104)
+## San Diego @ Arizona State  2026-12-21T00:00:00Z
+- moneyline home : -1017 (fair -711)
+- moneyline away : 681 (fair 711)
+- spread home -14.0: -102 (fair 106)
+- spread away 14.0: -115 (fair -106)
+- total over 141.0: -111 (fair -101)
+- total under 141.0: -109 (fair 101)
+## Kent State @ Nebraska Omaha  2026-12-21T00:00:00Z
+- moneyline home : 399 (fair 418)
+- moneyline away : -517 (fair -418)
+- spread home 10.0: -115 (fair -106)
+- spread away -10.0: -102 (fair 106)
+- total over 145.0: -102 (fair 108)
+- total under 145.0: -119 (fair -108)
+## Illinois @ Missouri  2026-12-21T00:30:00Z
+- spread home 19.5: -112 (fair -104)
+- spread away -19.5: -104 (fair 104)
+- total over 170.0: -105 (fair 104)
+- total under 170.0: -115 (fair -104)
+## Nevada @ Loyola Chicago  2026-12-21T01:30:00Z
+- moneyline home : 252 (fair 266)
+- moneyline away : -307 (fair -266)
+- spread home 6.5: -100 (fair 107)
+- spread away -6.5: -116 (fair -107)
+- total over 142.5: -106 (fair 104)
+- total under 142.5: -114 (fair -104)
+## Howard @ UTEP  2026-12-21T02:00:00Z
+- moneyline home : -300 (fair -260)
+- moneyline away : 246 (fair 259)
+- spread home -7.0: -108 (fair 100)
+- spread away 7.0: -108 (fair 100)
+- total over 141.0: -112 (fair -102)
+- total under 141.0: -108 (fair 102)
+## Cal Irvine @ Hawaii  2026-12-21T03:00:00Z
+- moneyline home : -124 (fair -114)
+- moneyline away : 106 (fair 114)
+- spread home -1.5: -113 (fair -104)
+- spread away 1.5: -104 (fair 104)
+- total over 140.5: -114 (fair -104)
+- total under 140.5: -106 (fair 104)
