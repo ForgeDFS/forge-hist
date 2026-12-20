@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-20 17:05 UTC: 35 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-20 18:32 UTC: 35 games, 0 props
 
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
 - moneyline home : 225 (fair 236)
@@ -197,10 +197,10 @@
 - total over 42.0: -110 (fair 100)
 - total under 42.0: -110 (fair 100)
 ## Iowa @ Notre Dame  2027-01-01T17:00:00Z
-- moneyline home : -404 (fair -349)
-- moneyline away : 336 (fair 349)
-- spread home -10.0: -108 (fair -102)
-- spread away 10.0: -104 (fair 102)
+- moneyline home : -394 (fair -342)
+- moneyline away : 329 (fair 342)
+- spread home -10.0: -104 (fair 102)
+- spread away 10.0: -108 (fair -102)
 - total over 43.0: -108 (fair 102)
 - total under 43.0: -112 (fair -102)
 ## BYU @ Georgia  2027-01-01T21:00:00Z
