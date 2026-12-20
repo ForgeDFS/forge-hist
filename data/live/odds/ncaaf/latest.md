@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-20 10:05 UTC: 34 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-20 12:30 UTC: 34 games, 0 props
 
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
 - moneyline home : 225 (fair 236)
