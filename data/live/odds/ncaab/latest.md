@@ -1,4 +1,4 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2026-12-20 08:04 UTC: 16 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2026-12-20 10:05 UTC: 16 games, 0 props
 
 ## Houston @ Florida State  2026-12-20T18:00:00Z
 - moneyline home : 636 (fair 664)
@@ -14,13 +14,6 @@
 - spread away 16.0: -114 (fair -105)
 - total over 148.0: -121 (fair -110)
 - total under 148.0: -100 (fair 110)
-## Sacred Heart @ Dartmouth  2026-12-20T19:00:00Z
-- moneyline home : -162 (fair -147)
-- moneyline away : 138 (fair 147)
-- spread home -3.5: -112 (fair -104)
-- spread away 3.5: -104 (fair 104)
-- total over 154.5: -115 (fair -104)
-- total under 154.5: -105 (fair 104)
 ## Niagara @ Duquesne  2026-12-20T19:00:00Z
 - spread home -17.0: -111 (fair -103)
 - spread away 17.0: -105 (fair 103)
@@ -33,18 +26,25 @@
 - spread away 7.5: -108 (fair 100)
 - total over 154.0: -111 (fair -101)
 - total under 154.0: -109 (fair 101)
+## Sacred Heart @ Dartmouth  2026-12-20T19:00:00Z
+- moneyline home : -162 (fair -147)
+- moneyline away : 138 (fair 147)
+- spread home -3.5: -112 (fair -104)
+- spread away 3.5: -104 (fair 104)
+- total over 154.5: -115 (fair -104)
+- total under 154.5: -105 (fair 104)
 ## Marist @ Tennessee  2026-12-20T21:00:00Z
 - spread home -29.5: -104 (fair 104)
 - spread away 29.5: -112 (fair -104)
 - total over 131.0: -114 (fair -104)
 - total under 131.0: -106 (fair 104)
 ## Northern Kentucky @ Harvard  2026-12-20T21:00:00Z
-- moneyline home : -273 (fair -239)
-- moneyline away : 226 (fair 239)
-- spread home -6.5: -107 (fair 101)
-- spread away 6.5: -109 (fair -101)
-- total over 138.5: -106 (fair 104)
-- total under 138.5: -115 (fair -104)
+- moneyline home : -274 (fair -240)
+- moneyline away : 227 (fair 240)
+- spread home -6.5: -108 (fair 100)
+- spread away 6.5: -108 (fair 100)
+- total over 138.5: -109 (fair 101)
+- total under 138.5: -111 (fair -101)
 ## Portland State @ Oregon  2026-12-20T21:30:00Z
 - moneyline home : -1385 (fair -881)
 - moneyline away : 845 (fair 881)
@@ -59,13 +59,6 @@
 - spread away 9.0: -108 (fair 100)
 - total over 167.0: -108 (fair 102)
 - total under 167.0: -112 (fair -102)
-## Florida Atlantic @ Colorado State  2026-12-20T23:00:00Z
-- moneyline home : -222 (fair -197)
-- moneyline away : 186 (fair 197)
-- spread home -5.0: -111 (fair -103)
-- spread away 5.0: -105 (fair 103)
-- total over 157.0: -114 (fair -104)
-- total under 157.0: -106 (fair 104)
 ## North Dakota @ Montana State  2026-12-20T23:00:00Z
 - moneyline home : -636 (fair -496)
 - moneyline away : 474 (fair 496)
@@ -73,6 +66,13 @@
 - spread away 11.0: -115 (fair -106)
 - total over 149.5: -110 (fair 100)
 - total under 149.5: -110 (fair 100)
+## Florida Atlantic @ Colorado State  2026-12-20T23:00:00Z
+- moneyline home : -222 (fair -197)
+- moneyline away : 186 (fair 197)
+- spread home -5.0: -111 (fair -103)
+- spread away 5.0: -105 (fair 103)
+- total over 157.0: -114 (fair -104)
+- total under 157.0: -106 (fair 104)
 ## San Diego @ Arizona State  2026-12-21T00:00:00Z
 - moneyline home : -1036 (fair -720)
 - moneyline away : 690 (fair 720)
@@ -100,9 +100,9 @@
 - total over 142.5: -108 (fair 102)
 - total under 142.5: -112 (fair -102)
 ## Cal Irvine @ Hawaii  2026-12-21T03:00:00Z
-- moneyline home : -104 (fair 104)
-- moneyline away : -112 (fair -104)
-- spread home 1.0: -109 (fair -101)
-- spread away -1.0: -107 (fair 101)
+- moneyline home : -105 (fair 103)
+- moneyline away : -111 (fair -103)
+- spread home 1.0: -111 (fair -103)
+- spread away -1.0: -105 (fair 103)
 - total over 142.0: -106 (fair 104)
 - total under 142.0: -114 (fair -104)
