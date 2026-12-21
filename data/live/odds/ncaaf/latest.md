@@ -1,19 +1,19 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-21 14:34 UTC: 35 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-21 15:40 UTC: 35 games, 0 props
 
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
 - moneyline home : 224 (fair 231)
-- moneyline away : -250 (fair -231)
+- moneyline away : -249 (fair -231)
 - spread home 7.0: -102 (fair 103)
 - spread away -7.0: -108 (fair -103)
-- total over 51.0: 101 (fair 109)
-- total under 51.0: -118 (fair -109)
+- total over 50.5: -103 (fair 105)
+- total under 50.5: -113 (fair -105)
 ## Western Michigan @ Texas State  2026-12-21T19:30:00Z
-- moneyline home : -538 (fair -447)
-- moneyline away : 430 (fair 447)
-- spread home -13.5: -112 (fair -106)
-- spread away 13.5: -100 (fair 106)
-- total over 56.5: -108 (fair 100)
-- total under 56.5: -108 (fair 100)
+- moneyline home : -526 (fair -439)
+- moneyline away : 422 (fair 439)
+- spread home -13.5: -113 (fair -106)
+- spread away 13.5: 100 (fair 106)
+- total over 58.5: -111 (fair -103)
+- total under 58.5: -105 (fair 103)
 ## Delaware @ Miami Ohio  2026-12-22T18:30:00Z
 - moneyline home : 119 (fair 127)
 - moneyline away : -137 (fair -127)

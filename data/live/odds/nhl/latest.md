@@ -1,12 +1,24 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-21 14:34 UTC: 5 games, 0 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-21 15:40 UTC: 6 games, 388 props
 
+## Away Goals (5 Games) @ Home Goals (5 Games)  2026-12-21T19:06:00Z
+- moneyline home : 131 (fair 140)
+- moneyline away : -153 (fair -140)
+- total over 31.5: -113 (fair -105)
+- total under 31.5: -103 (fair 105)
 ## Washington Capitals @ Toronto Maple Leafs  2026-12-21T19:07:00Z
-- moneyline home : 131 (fair 137)
-- moneyline away : -145 (fair -137)
-- spread home 1.5: -191 (fair -175)
-- spread away -1.5: 167 (fair 175)
-- total over 6.5: 100 (fair 106)
-- total under 6.5: -112 (fair -106)
+- moneyline home : 132 (fair 138)
+- moneyline away : -146 (fair -138)
+- spread home 1.5: -190 (fair -174)
+- spread away -1.5: 166 (fair 174)
+- total over 6.5: -101 (fair 105)
+- total under 6.5: -111 (fair -105)
+## Columbus Blue Jackets @ Philadelphia Flyers  2026-12-22T00:07:00Z
+- moneyline home : -103 (fair 102)
+- moneyline away : -107 (fair -102)
+- spread home 1.5: -270 (fair -241)
+- spread away -1.5: 230 (fair 241)
+- total over 6.0: 101 (fair 107)
+- total under 6.0: -113 (fair -107)
 ## St. Louis Blues @ Florida Panthers  2026-12-22T00:07:00Z
 - moneyline home : -193 (fair -179)
 - moneyline away : 172 (fair 179)
@@ -14,13 +26,6 @@
 - spread away 1.5: -150 (fair -140)
 - total over 6.5: 104 (fair 110)
 - total under 6.5: -117 (fair -110)
-## Columbus Blue Jackets @ Philadelphia Flyers  2026-12-22T00:07:00Z
-- moneyline home : -102 (fair 103)
-- moneyline away : -108 (fair -103)
-- spread home 1.5: -269 (fair -240)
-- spread away -1.5: 229 (fair 240)
-- total over 6.0: 101 (fair 107)
-- total under 6.0: -114 (fair -107)
 ## Utah Mammoth @ Vancouver Canucks  2026-12-22T02:07:00Z
 - moneyline home : 242 (fair 252)
 - moneyline away : -278 (fair -252)
@@ -33,5 +38,5 @@
 - moneyline away : -165 (fair -154)
 - spread home 1.5: -177 (fair -163)
 - spread away -1.5: 155 (fair 163)
-- total over 6.5: 102 (fair 108)
-- total under 6.5: -115 (fair -108)
+- total over 6.5: 105 (fair 111)
+- total under 6.5: -118 (fair -111)
