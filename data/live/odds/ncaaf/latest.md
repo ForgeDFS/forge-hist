@@ -1,19 +1,19 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-21 03:34 UTC: 35 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-21 05:49 UTC: 35 games, 0 props
 
 ## Appalachian State @ Middle Tennessee State  2026-12-21T16:00:00Z
 - moneyline home : 226 (fair 237)
 - moneyline away : -266 (fair -237)
 - spread home 7.0: -104 (fair 103)
 - spread away -7.0: -110 (fair -103)
-- total over 51.5: -108 (fair 100)
-- total under 51.5: -108 (fair 100)
+- total over 51.5: -105 (fair 103)
+- total under 51.5: -111 (fair -103)
 ## Western Michigan @ Texas State  2026-12-21T19:30:00Z
-- moneyline home : -545 (fair -438)
-- moneyline away : 418 (fair 438)
+- moneyline home : -544 (fair -437)
+- moneyline away : 417 (fair 437)
 - spread home -13.5: -112 (fair -105)
 - spread away 13.5: -102 (fair 105)
-- total over 55.5: -108 (fair 100)
-- total under 55.5: -108 (fair 100)
+- total over 56.5: -108 (fair 100)
+- total under 56.5: -108 (fair 100)
 ## Delaware @ Miami Ohio  2026-12-22T18:30:00Z
 - moneyline home : 120 (fair 128)
 - moneyline away : -138 (fair -128)
@@ -36,10 +36,10 @@
 - total over 49.5: -109 (fair 101)
 - total under 49.5: -111 (fair -101)
 ## UL Lafayette @ Jacksonville State  2026-12-23T19:00:00Z
-- moneyline home : 131 (fair 139)
-- moneyline away : -151 (fair -139)
-- spread home 3.0: -109 (fair -101)
-- spread away -3.0: -107 (fair 101)
+- moneyline home : 133 (fair 141)
+- moneyline away : -153 (fair -141)
+- spread home 3.0: -107 (fair 101)
+- spread away -3.0: -109 (fair -101)
 - total over 49.0: -106 (fair 104)
 - total under 49.0: -114 (fair -104)
 ## UTSA @ Air Force  2026-12-23T22:30:00Z
@@ -57,12 +57,12 @@
 - total over 65.0: -102 (fair 107)
 - total under 65.0: -118 (fair -107)
 ## Liberty @ New Mexico  2026-12-24T02:00:00Z
-- moneyline home : 144 (fair 153)
-- moneyline away : -167 (fair -153)
-- spread home 3.5: -115 (fair -106)
-- spread away -3.5: -101 (fair 106)
-- total over 44.0: -105 (fair 104)
-- total under 44.0: -115 (fair -104)
+- moneyline home : 142 (fair 151)
+- moneyline away : -165 (fair -151)
+- spread home 3.5: -117 (fair -108)
+- spread away -3.5: -100 (fair 108)
+- total over 44.0: -109 (fair 101)
+- total under 44.0: -111 (fair -101)
 ## Wyoming @ Tulane  2026-12-24T19:30:00Z
 - moneyline home : 112 (fair 119)
 - moneyline away : -128 (fair -119)
@@ -113,10 +113,10 @@
 - total over 41.5: -110 (fair 100)
 - total under 41.5: -110 (fair 100)
 ## Army @ Virginia Tech  2026-12-28T19:00:00Z
-- moneyline home : -128 (fair -119)
-- moneyline away : 112 (fair 119)
-- spread home -2.5: -102 (fair 105)
-- spread away 2.5: -114 (fair -105)
+- moneyline home : -131 (fair -121)
+- moneyline away : 114 (fair 121)
+- spread home -2.5: -105 (fair 103)
+- spread away 2.5: -111 (fair -103)
 - total over 49.5: -110 (fair 100)
 - total under 49.5: -110 (fair 100)
 ## Duke @ Arizona  2026-12-28T22:00:00Z
