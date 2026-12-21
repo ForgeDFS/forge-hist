@@ -1,33 +1,5 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-20 23:40 UTC: 8 games, 452 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-21 01:37 UTC: 5 games, 0 props
 
-## Anaheim Ducks @ Edmonton Oilers  2026-12-21T00:07:00Z
-- moneyline home : -141 (fair -133)
-- moneyline away : 127 (fair 133)
-- spread home -1.5: 170 (fair 178)
-- spread away 1.5: -194 (fair -178)
-- total over 6.5: -105 (fair 101)
-- total under 6.5: -107 (fair -101)
-## Nashville Predators @ New Jersey Devils  2026-12-21T00:07:00Z
-- moneyline home : -146 (fair -138)
-- moneyline away : 132 (fair 138)
-- spread home -1.5: 160 (fair 168)
-- spread away 1.5: -183 (fair -168)
-- total over 6.5: -100 (fair 106)
-- total under 6.5: -112 (fair -106)
-## New York Rangers @ New York Islanders  2026-12-21T00:07:00Z
-- moneyline home : -106 (fair -101)
-- moneyline away : -104 (fair 101)
-- spread home -1.5: 223 (fair 234)
-- spread away 1.5: -261 (fair -234)
-- total over 6.0: -103 (fair 103)
-- total under 6.0: -109 (fair -103)
-## Seattle Kraken @ Colorado Avalanche  2026-12-21T01:07:00Z
-- moneyline home : -376 (fair -331)
-- moneyline away : 319 (fair 331)
-- spread home -1.5: -139 (fair -130)
-- spread away 1.5: 124 (fair 130)
-- total over 7.0: 117 (fair 123)
-- total under 7.0: -131 (fair -123)
 ## Washington Capitals @ Toronto Maple Leafs  2026-12-21T19:07:00Z
 - moneyline home : 128 (fair 134)
 - moneyline away : -142 (fair -134)
@@ -42,11 +14,12 @@
 - spread away 1.5: -152 (fair -140)
 - total over 6.5: 104 (fair 110)
 - total under 6.5: -117 (fair -110)
+## Columbus Blue Jackets @ Philadelphia Flyers  2026-12-22T00:07:00Z
 ## Utah Mammoth @ Vancouver Canucks  2026-12-22T02:07:00Z
-- moneyline home : 232 (fair 241)
-- moneyline away : -265 (fair -241)
-- spread home 1.5: -113 (fair -105)
-- spread away -1.5: -102 (fair 105)
+- moneyline home : 240 (fair 249)
+- moneyline away : -275 (fair -249)
+- spread home 1.5: -110 (fair -103)
+- spread away -1.5: -104 (fair 103)
 - total over 6.5: 100 (fair 106)
 - total under 6.5: -113 (fair -106)
 ## Carolina Hurricanes @ Vegas Golden Knights  2026-12-22T03:07:00Z
