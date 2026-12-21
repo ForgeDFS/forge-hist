@@ -1,17 +1,17 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-21 21:49 UTC: 33 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-21 23:05 UTC: 33 games, 0 props
 
 ## Delaware @ Miami Ohio  2026-12-22T18:30:00Z
-- moneyline home : 119 (fair 127)
-- moneyline away : -137 (fair -127)
-- spread home 2.5: -104 (fair 104)
-- spread away -2.5: -112 (fair -104)
+- moneyline home : 113 (fair 120)
+- moneyline away : -130 (fair -120)
+- spread home 2.5: -109 (fair -101)
+- spread away -2.5: -107 (fair 101)
 - total over 56.0: -105 (fair 104)
 - total under 56.0: -113 (fair -104)
 ## Toledo @ Georgia Southern  2026-12-22T22:00:00Z
-- moneyline home : -421 (fair -343)
-- moneyline away : 325 (fair 343)
-- spread home -11.0: -102 (fair 105)
-- spread away 11.0: -114 (fair -105)
+- moneyline home : -434 (fair -353)
+- moneyline away : 334 (fair 353)
+- spread home -11.0: -107 (fair 101)
+- spread away 11.0: -109 (fair -101)
 - total over 53.5: 100 (fair 109)
 - total under 53.5: -119 (fair -109)
 ## Arizona State @ Washington  2026-12-23T01:30:00Z
@@ -120,10 +120,10 @@
 - total over 47.0: -109 (fair 101)
 - total under 47.0: -111 (fair -101)
 ## Oklahoma State @ Clemson  2026-12-29T22:30:00Z
-- moneyline home : -131 (fair -121)
-- moneyline away : 114 (fair 121)
-- spread home -2.0: -112 (fair -104)
-- spread away 2.0: -104 (fair 104)
+- moneyline home : -129 (fair -119)
+- moneyline away : 112 (fair 119)
+- spread home -2.0: -110 (fair -102)
+- spread away 2.0: -106 (fair 102)
 - total over 51.5: -111 (fair -101)
 - total under 51.5: -109 (fair 101)
 ## Houston @ Oregon  2026-12-30T02:00:00Z
@@ -190,10 +190,10 @@
 - total over 44.0: -100 (fair 110)
 - total under 44.0: -121 (fair -110)
 ## BYU @ Georgia  2027-01-01T21:00:00Z
-- moneyline home : -865 (fair -662)
-- moneyline away : 639 (fair 662)
-- spread home -17.5: 101 (fair 107)
-- spread away 17.5: -114 (fair -107)
+- moneyline home : -874 (fair -668)
+- moneyline away : 644 (fair 668)
+- spread home -17.5: -100 (fair 106)
+- spread away 17.5: -112 (fair -106)
 - total over 49.5: -111 (fair -101)
 - total under 49.5: -109 (fair 101)
 ## Texas @ Wake Forest  2027-01-02T01:00:00Z
