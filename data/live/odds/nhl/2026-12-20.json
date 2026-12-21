@@ -1,5 +1,5 @@
 {
- "read_utc": "2026-12-21 01:37",
+ "read_utc": "2026-12-21 03:34",
  "league": [
   null
  ],
@@ -14,16 +14,16 @@
      "side": "home",
      "points": null,
      "american": 128,
-     "fair_prob": 0.4277,
-     "fair_american": 134
+     "fair_prob": 0.4285,
+     "fair_american": 133
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
-     "american": -142,
-     "fair_prob": 0.5723,
-     "fair_american": -134
+     "american": -141,
+     "fair_prob": 0.5715,
+     "fair_american": -133
     },
     {
      "type": "spread",
@@ -45,17 +45,17 @@
      "type": "total",
      "side": "over",
      "points": 6.5,
-     "american": 103,
-     "fair_prob": 0.4784,
-     "fair_american": 109
+     "american": 100,
+     "fair_prob": 0.4852,
+     "fair_american": 106
     },
     {
      "type": "total",
      "side": "under",
      "points": 6.5,
-     "american": -116,
-     "fair_prob": 0.5216,
-     "fair_american": -109
+     "american": -113,
+     "fair_prob": 0.5148,
+     "fair_american": -106
     }
    ],
    "props": []
@@ -117,13 +117,6 @@
    "props": []
   },
   {
-   "away": "Columbus Blue Jackets",
-   "home": "Philadelphia Flyers",
-   "start": "2026-12-22T00:07:00Z",
-   "lines": [],
-   "props": []
-  },
-  {
    "away": "Utah Mammoth",
    "home": "Vancouver Canucks",
    "start": "2026-12-22T02:07:00Z",
@@ -174,6 +167,62 @@
      "points": 6.5,
      "american": -113,
      "fair_prob": 0.5148,
+     "fair_american": -106
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "Columbus Blue Jackets",
+   "home": "Philadelphia Flyers",
+   "start": "2026-12-22T00:07:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -101,
+     "fair_prob": 0.4907,
+     "fair_american": 104
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": -109,
+     "fair_prob": 0.5093,
+     "fair_american": -104
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": 1.5,
+     "american": -266,
+     "fair_prob": 0.7038,
+     "fair_american": -238
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": -1.5,
+     "american": 227,
+     "fair_prob": 0.2962,
+     "fair_american": 238
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 6.0,
+     "american": -101,
+     "fair_prob": 0.4864,
+     "fair_american": 106
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 6.0,
+     "american": -113,
+     "fair_prob": 0.5136,
      "fair_american": -106
     }
    ],
