@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-22 15:50 UTC: 33 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-22 15:57 UTC: 33 games, 0 props
 
 ## Delaware @ Miami Ohio  2026-12-22T18:30:00Z
 - moneyline home : 133 (fair 139)
@@ -8,10 +8,10 @@
 - total over 57.0: -115 (fair -106)
 - total under 57.0: -102 (fair 106)
 ## Toledo @ Georgia Southern  2026-12-22T22:00:00Z
-- moneyline home : -408 (fair -353)
-- moneyline away : 339 (fair 353)
-- spread home -10.5: -105 (fair 101)
-- spread away 10.5: -107 (fair -101)
+- moneyline home : -415 (fair -358)
+- moneyline away : 344 (fair 358)
+- spread home -10.5: -107 (fair -101)
+- spread away 10.5: -105 (fair 101)
 - total over 50.5: -113 (fair -105)
 - total under 50.5: -103 (fair 105)
 ## Arizona State @ Washington  2026-12-23T01:30:00Z
