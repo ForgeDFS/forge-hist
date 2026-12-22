@@ -1,24 +1,24 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-22 06:49 UTC: 33 games, 0 props
+# NCAAF (['NCAA']) Pinnacle no-vig, read 2026-12-22 09:27 UTC: 33 games, 0 props
 
 ## Delaware @ Miami Ohio  2026-12-22T18:30:00Z
 - moneyline home : 118 (fair 126)
 - moneyline away : -136 (fair -126)
 - spread home 2.5: -104 (fair 104)
 - spread away -2.5: -112 (fair -104)
-- total over 56.0: -112 (fair -103)
-- total under 56.0: -106 (fair 103)
+- total over 56.0: -115 (fair -105)
+- total under 56.0: -104 (fair 105)
 ## Toledo @ Georgia Southern  2026-12-22T22:00:00Z
-- moneyline home : -438 (fair -355)
-- moneyline away : 336 (fair 355)
-- spread home -11.0: -108 (fair 100)
-- spread away 11.0: -108 (fair 100)
+- moneyline home : -433 (fair -352)
+- moneyline away : 333 (fair 352)
+- spread home -11.0: -106 (fair 102)
+- spread away 11.0: -110 (fair -102)
 - total over 53.5: -101 (fair 108)
 - total under 53.5: -118 (fair -108)
 ## Arizona State @ Washington  2026-12-23T01:30:00Z
-- moneyline home : -353 (fair -297)
-- moneyline away : 281 (fair 297)
-- spread home -9.0: -112 (fair -104)
-- spread away 9.0: -104 (fair 104)
+- moneyline home : -347 (fair -293)
+- moneyline away : 277 (fair 293)
+- spread home -9.0: -109 (fair -101)
+- spread away 9.0: -107 (fair 101)
 - total over 49.5: -108 (fair 101)
 - total under 49.5: -110 (fair -101)
 ## UL Lafayette @ Jacksonville State  2026-12-23T19:00:00Z
@@ -134,10 +134,10 @@
 - total over 55.5: -118 (fair -107)
 - total under 55.5: -103 (fair 107)
 ## Louisville @ Auburn  2026-12-30T16:30:00Z
-- moneyline home : -278 (fair -241)
-- moneyline away : 228 (fair 241)
-- spread home -7.0: -117 (fair -108)
-- spread away 7.0: 101 (fair 108)
+- moneyline home : -280 (fair -243)
+- moneyline away : 230 (fair 243)
+- spread home -7.5: -105 (fair 103)
+- spread away 7.5: -111 (fair -103)
 - total over 50.0: -111 (fair -101)
 - total under 50.0: -109 (fair 101)
 ## Penn State @ Kentucky  2026-12-30T20:00:00Z
