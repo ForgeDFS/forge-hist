@@ -1,10 +1,10 @@
-# NCAAF (['NCAA']) Pinnacle no-vig, read 2026-12-22 01:17 UTC: 33 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-22 03:18 UTC: 33 games, 0 props
 
 ## Delaware @ Miami Ohio  2026-12-22T18:30:00Z
-- moneyline home : 113 (fair 120)
-- moneyline away : -130 (fair -120)
-- spread home 2.5: -109 (fair -101)
-- spread away -2.5: -107 (fair 101)
+- moneyline home : 117 (fair 124)
+- moneyline away : -134 (fair -124)
+- spread home 2.5: -105 (fair 103)
+- spread away -2.5: -111 (fair -103)
 - total over 56.0: -105 (fair 104)
 - total under 56.0: -113 (fair -104)
 ## Toledo @ Georgia Southern  2026-12-22T22:00:00Z
@@ -47,8 +47,8 @@
 - moneyline away : -171 (fair -156)
 - spread home 3.5: -112 (fair -104)
 - spread away -3.5: -104 (fair 104)
-- total over 44.0: -109 (fair 100)
-- total under 44.0: -109 (fair 100)
+- total over 44.0: -111 (fair -102)
+- total under 44.0: -107 (fair 102)
 ## Wyoming @ Tulane  2026-12-24T19:30:00Z
 - moneyline home : 112 (fair 119)
 - moneyline away : -128 (fair -119)
@@ -120,10 +120,10 @@
 - total over 47.0: -109 (fair 101)
 - total under 47.0: -111 (fair -101)
 ## Oklahoma State @ Clemson  2026-12-29T22:30:00Z
-- moneyline home : -129 (fair -119)
-- moneyline away : 112 (fair 119)
-- spread home -2.0: -110 (fair -102)
-- spread away 2.0: -106 (fair 102)
+- moneyline home : -126 (fair -117)
+- moneyline away : 110 (fair 117)
+- spread home -2.0: -108 (fair 100)
+- spread away 2.0: -108 (fair 100)
 - total over 51.5: -111 (fair -101)
 - total under 51.5: -109 (fair 101)
 ## Houston @ Oregon  2026-12-30T02:00:00Z
