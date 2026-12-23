@@ -1,12 +1,12 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2026-12-23 10:01 UTC: 4 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2026-12-23 11:35 UTC: 4 games, 0 props
 
 ## Ohio @ Robert Morris  2026-12-23T19:00:00Z
 - moneyline home : 212 (fair 224)
 - moneyline away : -254 (fair -224)
 - spread home 6.0: -111 (fair -103)
 - spread away -6.0: -105 (fair 103)
-- total over 148.0: -112 (fair -102)
-- total under 148.0: -108 (fair 102)
+- total over 148.0: -106 (fair 104)
+- total under 148.0: -114 (fair -104)
 ## Georgetown @ Connecticut  2026-12-23T20:00:00Z
 - moneyline home : -1595 (fair -965)
 - moneyline away : 926 (fair 965)
