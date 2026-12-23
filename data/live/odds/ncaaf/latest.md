@@ -1,26 +1,26 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-23 04:40 UTC: 30 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-23 07:19 UTC: 30 games, 0 props
 
 ## UL Lafayette @ Jacksonville State  2026-12-23T19:00:00Z
-- moneyline home : 135 (fair 143)
-- moneyline away : -156 (fair -143)
-- spread home 3.0: -105 (fair 103)
-- spread away -3.0: -111 (fair -103)
+- moneyline home : 138 (fair 146)
+- moneyline away : -159 (fair -146)
+- spread home 3.0: -103 (fair 105)
+- spread away -3.0: -113 (fair -105)
 - total over 49.0: -110 (fair -101)
 - total under 49.0: -108 (fair 101)
 ## UTSA @ Air Force  2026-12-23T22:30:00Z
-- moneyline home : -363 (fair -304)
-- moneyline away : 288 (fair 304)
-- spread home -10.0: -107 (fair 101)
-- spread away 10.0: -109 (fair -101)
-- total over 54.5: -109 (fair 100)
-- total under 54.5: -109 (fair 100)
+- moneyline home : -376 (fair -313)
+- moneyline away : 296 (fair 313)
+- spread home -10.0: -111 (fair -103)
+- spread away 10.0: -105 (fair 103)
+- total over 54.5: -111 (fair -102)
+- total under 54.5: -107 (fair 102)
 ## Stanford @ Oregon State  2026-12-24T00:30:00Z
 - moneyline home : -117 (fair -109)
 - moneyline away : 102 (fair 109)
 - spread home -1.0: -109 (fair -101)
 - spread away 1.0: -107 (fair 101)
-- total over 65.0: -103 (fair 105)
-- total under 65.0: -115 (fair -105)
+- total over 65.0: -105 (fair 104)
+- total under 65.0: -113 (fair -104)
 ## Liberty @ New Mexico  2026-12-24T02:00:00Z
 - moneyline home : 147 (fair 156)
 - moneyline away : -171 (fair -156)
@@ -78,12 +78,12 @@
 - total over 41.5: -109 (fair 100)
 - total under 41.5: -109 (fair 100)
 ## Army @ Virginia Tech  2026-12-28T19:00:00Z
-- moneyline home : -130 (fair -120)
-- moneyline away : 113 (fair 120)
-- spread home -2.5: -103 (fair 105)
-- spread away 2.5: -113 (fair -105)
-- total over 49.5: -109 (fair 100)
-- total under 49.5: -109 (fair 100)
+- moneyline home : -126 (fair -117)
+- moneyline away : 110 (fair 117)
+- spread home -2.5: -101 (fair 107)
+- spread away 2.5: -116 (fair -107)
+- total over 49.5: -101 (fair 108)
+- total under 49.5: -118 (fair -108)
 ## Duke @ Arizona  2026-12-28T22:00:00Z
 - moneyline home : -203 (fair -183)
 - moneyline away : 173 (fair 183)
