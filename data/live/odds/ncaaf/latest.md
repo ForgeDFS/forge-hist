@@ -1,12 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-22 23:33 UTC: 31 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-23 01:40 UTC: 31 games, 0 props
 
 ## Arizona State @ Washington  2026-12-23T01:30:00Z
-- moneyline home : -349 (fair -307)
-- moneyline away : 295 (fair 307)
-- spread home -9.0: -107 (fair -101)
-- spread away 9.0: -105 (fair 101)
-- total over 47.0: -114 (fair -105)
-- total under 47.0: -103 (fair 105)
+- moneyline home : -340 (fair -307)
+- moneyline away : 297 (fair 307)
+- spread home -9.5: -106 (fair 100)
+- spread away 9.5: -106 (fair 100)
+- total over 47.0: -118 (fair -109)
+- total under 47.0: 101 (fair 109)
 ## UL Lafayette @ Jacksonville State  2026-12-23T19:00:00Z
 - moneyline home : 133 (fair 141)
 - moneyline away : -154 (fair -141)
@@ -50,8 +50,8 @@
 - total over 51.5: -101 (fair 108)
 - total under 51.5: -118 (fair -108)
 ## Virginia @ Northwestern  2026-12-26T17:00:00Z
-- moneyline home : -141 (fair -130)
-- moneyline away : 123 (fair 130)
+- moneyline home : -140 (fair -129)
+- moneyline away : 122 (fair 129)
 - spread home -2.5: -112 (fair -104)
 - spread away 2.5: -104 (fair 104)
 - total over 42.5: -112 (fair -103)
@@ -64,10 +64,10 @@
 - total over 51.5: -108 (fair 101)
 - total under 51.5: -110 (fair -101)
 ## Illinois @ North Carolina  2026-12-26T20:30:00Z
-- moneyline home : -237 (fair -210)
-- moneyline away : 199 (fair 210)
-- spread home -6.5: -105 (fair 103)
-- spread away 6.5: -111 (fair -103)
+- moneyline home : -245 (fair -216)
+- moneyline away : 204 (fair 216)
+- spread home -6.5: -109 (fair -101)
+- spread away 6.5: -107 (fair 101)
 - total over 48.0: -108 (fair 101)
 - total under 48.0: -110 (fair -101)
 ## Marshall @ Central Michigan  2026-12-26T22:30:00Z
@@ -127,10 +127,10 @@
 - total over 50.0: -111 (fair -101)
 - total under 50.0: -109 (fair 101)
 ## Penn State @ Kentucky  2026-12-30T20:00:00Z
-- moneyline home : -147 (fair -135)
-- moneyline away : 127 (fair 135)
-- spread home -3.0: -104 (fair 104)
-- spread away 3.0: -113 (fair -104)
+- moneyline home : -150 (fair -138)
+- moneyline away : 130 (fair 138)
+- spread home -3.0: -106 (fair 102)
+- spread away 3.0: -110 (fair -102)
 - total over 45.0: -110 (fair 100)
 - total under 45.0: -110 (fair 100)
 ## Miami Florida @ Utah  2026-12-31T00:30:00Z
