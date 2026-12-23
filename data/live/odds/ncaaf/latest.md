@@ -1,12 +1,5 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-23 01:40 UTC: 31 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-23 02:31 UTC: 30 games, 0 props
 
-## Arizona State @ Washington  2026-12-23T01:30:00Z
-- moneyline home : -340 (fair -307)
-- moneyline away : 297 (fair 307)
-- spread home -9.5: -106 (fair 100)
-- spread away 9.5: -106 (fair 100)
-- total over 47.0: -118 (fair -109)
-- total under 47.0: 101 (fair 109)
 ## UL Lafayette @ Jacksonville State  2026-12-23T19:00:00Z
 - moneyline home : 133 (fair 141)
 - moneyline away : -154 (fair -141)
