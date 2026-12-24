@@ -1,19 +1,19 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-24 06:30 UTC: 26 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-24 08:58 UTC: 26 games, 0 props
 
 ## Wyoming @ Tulane  2026-12-24T19:30:00Z
-- moneyline home : 102 (fair 108)
-- moneyline away : -114 (fair -108)
-- spread home 1.5: -112 (fair -105)
-- spread away -1.5: -102 (fair 105)
-- total over 45.5: -115 (fair -106)
-- total under 45.5: -102 (fair 106)
+- moneyline home : -101 (fair 105)
+- moneyline away : -111 (fair -105)
+- spread home 1.5: -115 (fair -108)
+- spread away -1.5: 101 (fair 108)
+- total over 45.5: -112 (fair -103)
+- total under 45.5: -105 (fair 103)
 ## San Diego State @ UNLV  2026-12-25T00:00:00Z
-- moneyline home : -155 (fair -144)
-- moneyline away : 137 (fair 144)
+- moneyline home : -156 (fair -145)
+- moneyline away : 138 (fair 145)
 - spread home -3.0: -109 (fair -102)
 - spread away 3.0: -105 (fair 102)
-- total over 51.5: -105 (fair 103)
-- total under 51.5: -111 (fair -103)
+- total over 51.5: -100 (fair 107)
+- total under 51.5: -116 (fair -107)
 ## Virginia @ Northwestern  2026-12-26T17:00:00Z
 - moneyline home : -139 (fair -130)
 - moneyline away : 123 (fair 130)
@@ -29,10 +29,10 @@
 - total over 51.5: -104 (fair 104)
 - total under 51.5: -113 (fair -104)
 ## Illinois @ North Carolina  2026-12-26T20:30:00Z
-- moneyline home : -241 (fair -217)
-- moneyline away : 207 (fair 217)
-- spread home -6.5: -108 (fair -101)
-- spread away 6.5: -106 (fair 101)
+- moneyline home : -255 (fair -228)
+- moneyline away : 217 (fair 228)
+- spread home -6.5: -116 (fair -108)
+- spread away 6.5: 102 (fair 108)
 - total over 47.0: -110 (fair -102)
 - total under 47.0: -106 (fair 102)
 ## Marshall @ Central Michigan  2026-12-26T22:30:00Z
@@ -43,10 +43,10 @@
 - total over 46.0: -108 (fair 100)
 - total under 46.0: -108 (fair 100)
 ## Minnesota @ Central Florida  2026-12-27T00:30:00Z
-- moneyline home : -158 (fair -146)
-- moneyline away : 139 (fair 146)
-- spread home -3.0: -112 (fair -104)
-- spread away 3.0: -103 (fair 104)
+- moneyline home : -168 (fair -155)
+- moneyline away : 148 (fair 155)
+- spread home -3.5: -103 (fair 104)
+- spread away 3.5: -112 (fair -104)
 - total over 41.5: -108 (fair 100)
 - total under 41.5: -108 (fair 100)
 ## Army @ Virginia Tech  2026-12-28T19:00:00Z
