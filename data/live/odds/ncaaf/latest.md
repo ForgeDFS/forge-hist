@@ -1,4 +1,4 @@
-# NCAAF (['NCAA']) Pinnacle no-vig, read 2026-12-24 02:25 UTC: 26 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-24 04:25 UTC: 26 games, 0 props
 
 ## Wyoming @ Tulane  2026-12-24T19:30:00Z
 - moneyline home : 109 (fair 115)
@@ -8,12 +8,12 @@
 - total over 45.5: -115 (fair -106)
 - total under 45.5: -102 (fair 106)
 ## San Diego State @ UNLV  2026-12-25T00:00:00Z
-- moneyline home : -156 (fair -145)
-- moneyline away : 138 (fair 145)
-- spread home -3.0: -109 (fair -102)
-- spread away 3.0: -105 (fair 102)
-- total over 51.5: -108 (fair 100)
-- total under 51.5: -108 (fair 100)
+- moneyline home : -161 (fair -149)
+- moneyline away : 141 (fair 149)
+- spread home -3.0: -112 (fair -105)
+- spread away 3.0: -102 (fair 105)
+- total over 51.5: -105 (fair 103)
+- total under 51.5: -111 (fair -103)
 ## Virginia @ Northwestern  2026-12-26T17:00:00Z
 - moneyline home : -139 (fair -130)
 - moneyline away : 123 (fair 130)
@@ -57,10 +57,10 @@
 - total over 49.5: -100 (fair 108)
 - total under 49.5: -117 (fair -108)
 ## Duke @ Arizona  2026-12-28T22:00:00Z
-- moneyline home : -203 (fair -183)
-- moneyline away : 173 (fair 183)
-- spread home -5.5: -100 (fair 107)
-- spread away 5.5: -116 (fair -107)
+- moneyline home : -211 (fair -189)
+- moneyline away : 179 (fair 189)
+- spread home -5.5: -105 (fair 103)
+- spread away 5.5: -111 (fair -103)
 - total over 51.0: -108 (fair 102)
 - total under 51.0: -112 (fair -102)
 ## East Carolina @ South Carolina  2026-12-29T19:00:00Z
