@@ -1,9 +1,65 @@
 {
- "read_utc": "2026-12-23 23:11",
+ "read_utc": "2026-12-24 00:28",
  "league": [
   null
  ],
  "games": [
+  {
+   "away": "St. John's",
+   "home": "Seton Hall",
+   "start": "2026-12-24T01:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": 300,
+     "fair_prob": 0.2408,
+     "fair_american": 315
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": -372,
+     "fair_prob": 0.7592,
+     "fair_american": -315
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": 8.0,
+     "american": -107,
+     "fair_prob": 0.4978,
+     "fair_american": 101
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": -8.0,
+     "american": -109,
+     "fair_prob": 0.5022,
+     "fair_american": -101
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 140.5,
+     "american": -108,
+     "fair_prob": 0.4957,
+     "fair_american": 102
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 140.5,
+     "american": -112,
+     "fair_prob": 0.5043,
+     "fair_american": -102
+    }
+   ],
+   "props": []
+  },
   {
    "away": "SE Louisiana",
    "home": "Dayton",
@@ -13,33 +69,33 @@
      "type": "moneyline",
      "side": "home",
      "points": null,
-     "american": -1984,
-     "fair_prob": 0.9168,
-     "fair_american": -1101
+     "american": -1621,
+     "fair_prob": 0.907,
+     "fair_american": -976
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
-     "american": 1057,
-     "fair_prob": 0.0832,
-     "fair_american": 1101
+     "american": 936,
+     "fair_prob": 0.093,
+     "fair_american": 976
     },
     {
      "type": "spread",
      "side": "home",
-     "points": -16.5,
-     "american": -109,
-     "fair_prob": 0.5022,
-     "fair_american": -101
+     "points": -15.5,
+     "american": -107,
+     "fair_prob": 0.4978,
+     "fair_american": 101
     },
     {
      "type": "spread",
      "side": "away",
-     "points": 16.5,
-     "american": -107,
-     "fair_prob": 0.4978,
-     "fair_american": 101
+     "points": 15.5,
+     "american": -109,
+     "fair_prob": 0.5022,
+     "fair_american": -101
     },
     {
      "type": "total",
@@ -61,69 +117,6 @@
    "props": []
   },
   {
-   "away": "St. John's",
-   "home": "Seton Hall",
-   "start": "2026-12-24T01:00:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": 288,
-     "fair_prob": 0.2482,
-     "fair_american": 303
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": -356,
-     "fair_prob": 0.7518,
-     "fair_american": -303
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": 8.0,
-     "american": -113,
-     "fair_prob": 0.5111,
-     "fair_american": -105
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": -8.0,
-     "american": -103,
-     "fair_prob": 0.4889,
-     "fair_american": 105
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 141.5,
-     "american": -102,
-     "fair_prob": 0.4817,
-     "fair_american": 108
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 141.5,
-     "american": -119,
-     "fair_prob": 0.5183,
-     "fair_american": -108
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Oregon State",
-   "home": "Santa Clara",
-   "start": "2026-12-23T23:10:00Z",
-   "lines": [],
-   "props": []
-  },
-  {
    "away": "Idaho",
    "home": "Arizona State",
    "start": "2026-12-24T01:00:00Z",
@@ -132,33 +125,33 @@
      "type": "spread",
      "side": "home",
      "points": -21.0,
-     "american": -118,
-     "fair_prob": 0.5211,
-     "fair_american": -109
+     "american": -110,
+     "fair_prob": 0.5045,
+     "fair_american": -102
     },
     {
      "type": "spread",
      "side": "away",
      "points": 21.0,
-     "american": 101,
-     "fair_prob": 0.4789,
-     "fair_american": 109
+     "american": -106,
+     "fair_prob": 0.4955,
+     "fair_american": 102
     },
     {
      "type": "total",
      "side": "over",
-     "points": 145.0,
-     "american": -110,
-     "fair_prob": 0.5,
-     "fair_american": 100
+     "points": 143.5,
+     "american": -113,
+     "fair_prob": 0.5054,
+     "fair_american": -102
     },
     {
      "type": "total",
      "side": "under",
-     "points": 145.0,
-     "american": -110,
-     "fair_prob": 0.5,
-     "fair_american": 100
+     "points": 143.5,
+     "american": -108,
+     "fair_prob": 0.4946,
+     "fair_american": 102
     }
    ],
    "props": []
