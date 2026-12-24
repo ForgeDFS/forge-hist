@@ -1,19 +1,5 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-24 00:28 UTC: 28 games, 0 props
+# NCAAF (['NCAA']) Pinnacle no-vig, read 2026-12-24 02:25 UTC: 26 games, 0 props
 
-## Stanford @ Oregon State  2026-12-24T00:30:00Z
-- moneyline home : -116 (fair -111)
-- moneyline away : 106 (fair 111)
-- spread home -2.0: 101 (fair 107)
-- spread away 2.0: -114 (fair -107)
-- total over 65.5: -113 (fair -105)
-- total under 65.5: -103 (fair 105)
-## Liberty @ New Mexico  2026-12-24T02:00:00Z
-- moneyline home : 134 (fair 140)
-- moneyline away : -149 (fair -140)
-- spread home 3.0: -108 (fair -102)
-- spread away -3.0: -104 (fair 102)
-- total over 45.5: -108 (fair 100)
-- total under 45.5: -108 (fair 100)
 ## Wyoming @ Tulane  2026-12-24T19:30:00Z
 - moneyline home : 109 (fair 115)
 - moneyline away : -122 (fair -115)
@@ -148,10 +134,10 @@
 - total over 43.5: -108 (fair 102)
 - total under 43.5: -113 (fair -102)
 ## Iowa @ Notre Dame  2027-01-01T17:00:00Z
-- moneyline home : -387 (fair -320)
-- moneyline away : 303 (fair 320)
-- spread home -9.0: -112 (fair -104)
-- spread away 9.0: -104 (fair 104)
+- moneyline home : -408 (fair -335)
+- moneyline away : 317 (fair 335)
+- spread home -10.0: -108 (fair 100)
+- spread away 10.0: -108 (fair 100)
 - total over 44.0: -101 (fair 109)
 - total under 44.0: -120 (fair -109)
 ## BYU @ Georgia  2027-01-01T21:00:00Z
