@@ -1,4 +1,4 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-25 19:56 UTC: 11 games, 0 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-25 21:55 UTC: 11 games, 0 props
 
 ## Tampa Bay Lightning @ Florida Panthers  2026-12-26T23:07:00Z
 - moneyline home : -117 (fair -111)
