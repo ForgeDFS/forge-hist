@@ -1,11 +1,11 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-25 03:11 UTC: 24 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-25 05:10 UTC: 24 games, 0 props
 
 ## Virginia @ Northwestern  2026-12-26T17:00:00Z
 ## James Madison @ Pittsburgh  2026-12-26T19:00:00Z
-- moneyline home : 185 (fair 194)
-- moneyline away : -214 (fair -194)
-- spread home 5.5: -106 (fair 101)
-- spread away -5.5: -108 (fair -101)
+- moneyline home : 189 (fair 198)
+- moneyline away : -218 (fair -198)
+- spread home 5.5: -104 (fair 103)
+- spread away -5.5: -110 (fair -103)
 - total over 51.5: -102 (fair 106)
 - total under 51.5: -115 (fair -106)
 ## Illinois @ North Carolina  2026-12-26T20:30:00Z
@@ -34,8 +34,8 @@
 - moneyline away : 109 (fair 115)
 - spread home -2.5: 102 (fair 109)
 - spread away 2.5: -117 (fair -109)
-- total over 49.5: -100 (fair 107)
-- total under 49.5: -116 (fair -107)
+- total over 48.5: -108 (fair 100)
+- total under 48.5: -108 (fair 100)
 ## Duke @ Arizona  2026-12-28T22:00:00Z
 - moneyline home : -231 (fair -205)
 - moneyline away : 194 (fair 205)
