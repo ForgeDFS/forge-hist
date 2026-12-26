@@ -1,9 +1,121 @@
 {
- "read_utc": "2026-12-26 08:54",
+ "read_utc": "2026-12-26 11:41",
  "league": [
   null
  ],
  "games": [
+  {
+   "away": "Tampa Bay Lightning",
+   "home": "Florida Panthers",
+   "start": "2026-12-26T23:07:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -117,
+     "fair_prob": 0.5262,
+     "fair_american": -111
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 106,
+     "fair_prob": 0.4738,
+     "fair_american": 111
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -1.5,
+     "american": 213,
+     "fair_prob": 0.3095,
+     "fair_american": 223
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 1.5,
+     "american": -248,
+     "fair_prob": 0.6905,
+     "fair_american": -223
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 6.0,
+     "american": -104,
+     "fair_prob": 0.4932,
+     "fair_american": 103
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 6.0,
+     "american": -110,
+     "fair_prob": 0.5068,
+     "fair_american": -103
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "Vegas Golden Knights",
+   "home": "San Jose Sharks",
+   "start": "2026-12-27T03:07:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": 145,
+     "fair_prob": 0.3976,
+     "fair_american": 151
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": -162,
+     "fair_prob": 0.6024,
+     "fair_american": -151
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": 1.5,
+     "american": -176,
+     "fair_prob": 0.6183,
+     "fair_american": -162
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": -1.5,
+     "american": 154,
+     "fair_prob": 0.3817,
+     "fair_american": 162
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 6.5,
+     "american": -105,
+     "fair_prob": 0.4955,
+     "fair_american": 102
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 6.5,
+     "american": -109,
+     "fair_prob": 0.5045,
+     "fair_american": -102
+    }
+   ],
+   "props": []
+  },
   {
    "away": "Winnipeg Jets",
    "home": "Minnesota Wild",
@@ -61,57 +173,57 @@
    "props": []
   },
   {
-   "away": "Columbus Blue Jackets",
-   "home": "Washington Capitals",
-   "start": "2026-12-27T01:07:00Z",
+   "away": "New York Islanders",
+   "home": "Boston Bruins",
+   "start": "2026-12-27T00:07:00Z",
    "lines": [
     {
      "type": "moneyline",
      "side": "home",
      "points": null,
-     "american": -192,
-     "fair_prob": 0.6414,
-     "fair_american": -179
+     "american": -128,
+     "fair_prob": 0.548,
+     "fair_american": -121
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
-     "american": 172,
-     "fair_prob": 0.3586,
-     "fair_american": 179
+     "american": 116,
+     "fair_prob": 0.452,
+     "fair_american": 121
     },
     {
      "type": "spread",
      "side": "home",
      "points": -1.5,
-     "american": 136,
-     "fair_prob": 0.4114,
-     "fair_american": 143
+     "american": 199,
+     "fair_prob": 0.3243,
+     "fair_american": 208
     },
     {
      "type": "spread",
      "side": "away",
      "points": 1.5,
-     "american": -154,
-     "fair_prob": 0.5886,
-     "fair_american": -143
+     "american": -230,
+     "fair_prob": 0.6757,
+     "fair_american": -208
     },
     {
      "type": "total",
      "side": "over",
      "points": 6.0,
-     "american": -118,
-     "fair_prob": 0.5235,
-     "fair_american": -110
+     "american": -116,
+     "fair_prob": 0.5191,
+     "fair_american": -108
     },
     {
      "type": "total",
      "side": "under",
      "points": 6.0,
-     "american": 103,
-     "fair_prob": 0.4765,
-     "fair_american": 110
+     "american": 101,
+     "fair_prob": 0.4809,
+     "fair_american": 108
     }
    ],
    "props": []
@@ -125,161 +237,49 @@
      "type": "moneyline",
      "side": "home",
      "points": null,
-     "american": 127,
-     "fair_prob": 0.4295,
-     "fair_american": 133
+     "american": 126,
+     "fair_prob": 0.4321,
+     "fair_american": 131
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
-     "american": -141,
-     "fair_prob": 0.5705,
-     "fair_american": -133
+     "american": -139,
+     "fair_prob": 0.5679,
+     "fair_american": -131
     },
     {
      "type": "spread",
      "side": "home",
      "points": 1.5,
-     "american": -199,
-     "fair_prob": 0.6458,
-     "fair_american": -182
+     "american": -201,
+     "fair_prob": 0.6474,
+     "fair_american": -184
     },
     {
      "type": "spread",
      "side": "away",
      "points": -1.5,
-     "american": 174,
-     "fair_prob": 0.3542,
-     "fair_american": 182
+     "american": 175,
+     "fair_prob": 0.3526,
+     "fair_american": 184
     },
     {
      "type": "total",
      "side": "over",
      "points": 6.5,
-     "american": -109,
-     "fair_prob": 0.5045,
-     "fair_american": -102
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 6.5,
-     "american": -105,
-     "fair_prob": 0.4955,
-     "fair_american": 102
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Detroit Red Wings",
-   "home": "Nashville Predators",
-   "start": "2026-12-27T00:07:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -136,
-     "fair_prob": 0.5624,
-     "fair_american": -129
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": 123,
-     "fair_prob": 0.4376,
-     "fair_american": 129
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -1.5,
-     "american": 179,
-     "fair_prob": 0.3478,
-     "fair_american": 188
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 1.5,
-     "american": -205,
-     "fair_prob": 0.6522,
-     "fair_american": -188
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 6.0,
-     "american": -104,
-     "fair_prob": 0.4932,
-     "fair_american": 103
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 6.0,
      "american": -110,
      "fair_prob": 0.5068,
      "fair_american": -103
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Toronto Maple Leafs",
-   "home": "Montreal Canadiens",
-   "start": "2026-12-27T00:07:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -175,
-     "fair_prob": 0.6206,
-     "fair_american": -164
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": 157,
-     "fair_prob": 0.3794,
-     "fair_american": 164
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -1.5,
-     "american": 144,
-     "fair_prob": 0.3981,
-     "fair_american": 151
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 1.5,
-     "american": -163,
-     "fair_prob": 0.6019,
-     "fair_american": -151
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 6.0,
-     "american": -114,
-     "fair_prob": 0.5158,
-     "fair_american": -107
     },
     {
      "type": "total",
      "side": "under",
-     "points": 6.0,
-     "american": -100,
-     "fair_prob": 0.4842,
-     "fair_american": 107
+     "points": 6.5,
+     "american": -104,
+     "fair_prob": 0.4932,
+     "fair_american": 103
     }
    ],
    "props": []
@@ -397,6 +397,174 @@
    "props": []
   },
   {
+   "away": "Columbus Blue Jackets",
+   "home": "Washington Capitals",
+   "start": "2026-12-27T01:07:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -192,
+     "fair_prob": 0.6414,
+     "fair_american": -179
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 172,
+     "fair_prob": 0.3586,
+     "fair_american": 179
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -1.5,
+     "american": 136,
+     "fair_prob": 0.4114,
+     "fair_american": 143
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 1.5,
+     "american": -154,
+     "fair_prob": 0.5886,
+     "fair_american": -143
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 6.0,
+     "american": -118,
+     "fair_prob": 0.5235,
+     "fair_american": -110
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 6.0,
+     "american": 103,
+     "fair_prob": 0.4765,
+     "fair_american": 110
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "Detroit Red Wings",
+   "home": "Nashville Predators",
+   "start": "2026-12-27T00:07:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -136,
+     "fair_prob": 0.5624,
+     "fair_american": -129
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 123,
+     "fair_prob": 0.4376,
+     "fair_american": 129
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -1.5,
+     "american": 179,
+     "fair_prob": 0.3478,
+     "fair_american": 188
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 1.5,
+     "american": -205,
+     "fair_prob": 0.6522,
+     "fair_american": -188
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 6.0,
+     "american": -104,
+     "fair_prob": 0.4932,
+     "fair_american": 103
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 6.0,
+     "american": -110,
+     "fair_prob": 0.5068,
+     "fair_american": -103
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "Toronto Maple Leafs",
+   "home": "Montreal Canadiens",
+   "start": "2026-12-27T00:07:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -175,
+     "fair_prob": 0.6206,
+     "fair_american": -164
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 157,
+     "fair_prob": 0.3794,
+     "fair_american": 164
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -1.5,
+     "american": 144,
+     "fair_prob": 0.3975,
+     "fair_american": 152
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 1.5,
+     "american": -164,
+     "fair_prob": 0.6025,
+     "fair_american": -152
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 6.0,
+     "american": -114,
+     "fair_prob": 0.5158,
+     "fair_american": -107
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 6.0,
+     "american": -100,
+     "fair_prob": 0.4842,
+     "fair_american": 107
+    }
+   ],
+   "props": []
+  },
+  {
    "away": "Utah Mammoth",
    "home": "Los Angeles Kings",
    "start": "2026-12-27T03:07:00Z",
@@ -448,174 +616,6 @@
      "american": 103,
      "fair_prob": 0.4774,
      "fair_american": 109
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "New York Islanders",
-   "home": "Boston Bruins",
-   "start": "2026-12-27T00:07:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -128,
-     "fair_prob": 0.548,
-     "fair_american": -121
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": 116,
-     "fair_prob": 0.452,
-     "fair_american": 121
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -1.5,
-     "american": 199,
-     "fair_prob": 0.3243,
-     "fair_american": 208
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 1.5,
-     "american": -230,
-     "fair_prob": 0.6757,
-     "fair_american": -208
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 6.0,
-     "american": -116,
-     "fair_prob": 0.5191,
-     "fair_american": -108
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 6.0,
-     "american": 101,
-     "fair_prob": 0.4809,
-     "fair_american": 108
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Vegas Golden Knights",
-   "home": "San Jose Sharks",
-   "start": "2026-12-27T03:07:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": 145,
-     "fair_prob": 0.3976,
-     "fair_american": 151
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": -162,
-     "fair_prob": 0.6024,
-     "fair_american": -151
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": 1.5,
-     "american": -176,
-     "fair_prob": 0.6183,
-     "fair_american": -162
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": -1.5,
-     "american": 154,
-     "fair_prob": 0.3817,
-     "fair_american": 162
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 6.5,
-     "american": -105,
-     "fair_prob": 0.4955,
-     "fair_american": 102
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 6.5,
-     "american": -109,
-     "fair_prob": 0.5045,
-     "fair_american": -102
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Tampa Bay Lightning",
-   "home": "Florida Panthers",
-   "start": "2026-12-26T23:07:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -117,
-     "fair_prob": 0.5262,
-     "fair_american": -111
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": 106,
-     "fair_prob": 0.4738,
-     "fair_american": 111
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -1.5,
-     "american": 214,
-     "fair_prob": 0.3086,
-     "fair_american": 224
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 1.5,
-     "american": -249,
-     "fair_prob": 0.6914,
-     "fair_american": -224
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 6.0,
-     "american": -103,
-     "fair_prob": 0.491,
-     "fair_american": 104
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 6.0,
-     "american": -111,
-     "fair_prob": 0.509,
-     "fair_american": -104
     }
    ],
    "props": []
