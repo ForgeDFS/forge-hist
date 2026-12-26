@@ -1,19 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-26 21:04 UTC: 21 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-26 23:04 UTC: 20 games, 0 props
 
-## Marshall @ Central Michigan  2026-12-26T22:30:00Z
-- moneyline home : 212 (fair 221)
-- moneyline away : -242 (fair -221)
-- spread home 7.0: -109 (fair -103)
-- spread away -7.0: -103 (fair 103)
-- total over 43.0: -113 (fair -105)
-- total under 43.0: -103 (fair 105)
 ## Minnesota @ Central Florida  2026-12-27T00:30:00Z
-- moneyline home : -162 (fair -152)
-- moneyline away : 146 (fair 152)
-- spread home -3.0: -113 (fair -106)
-- spread away 3.0: 100 (fair 106)
-- total over 41.5: -108 (fair 100)
-- total under 41.5: -108 (fair 100)
+- moneyline home : -158 (fair -148)
+- moneyline away : 142 (fair 148)
+- spread home -3.0: -109 (fair -103)
+- spread away 3.0: -103 (fair 103)
+- total over 41.5: -111 (fair -103)
+- total under 41.5: -105 (fair 103)
 ## Army @ Virginia Tech  2026-12-28T19:00:00Z
 - moneyline home : -118 (fair -111)
 - moneyline away : 105 (fair 111)
@@ -22,12 +15,12 @@
 - total over 46.0: -108 (fair 100)
 - total under 46.0: -108 (fair 100)
 ## Duke @ Arizona  2026-12-28T22:00:00Z
-- moneyline home : -241 (fair -213)
-- moneyline away : 201 (fair 213)
-- spread home -6.5: -109 (fair -101)
-- spread away 6.5: -107 (fair 101)
-- total over 51.0: -113 (fair -103)
-- total under 51.0: -107 (fair 103)
+- moneyline home : -242 (fair -214)
+- moneyline away : 202 (fair 214)
+- spread home -6.5: -110 (fair -102)
+- spread away 6.5: -106 (fair 102)
+- total over 51.0: -117 (fair -106)
+- total under 51.0: -104 (fair 106)
 ## East Carolina @ South Carolina  2026-12-29T19:00:00Z
 - moneyline home : -652 (fair -488)
 - moneyline away : 463 (fair 488)
@@ -36,19 +29,19 @@
 - total over 47.0: -109 (fair 101)
 - total under 47.0: -111 (fair -101)
 ## Oklahoma State @ Clemson  2026-12-29T22:30:00Z
-- moneyline home : -130 (fair -121)
+- moneyline home : -131 (fair -121)
 - moneyline away : 114 (fair 121)
 - spread home -2.0: -112 (fair -104)
 - spread away 2.0: -104 (fair 104)
-- total over 51.5: -107 (fair 103)
-- total under 51.5: -114 (fair -103)
+- total over 51.5: -104 (fair 106)
+- total under 51.5: -117 (fair -106)
 ## Houston @ Oregon  2026-12-30T02:00:00Z
-- moneyline home : -168 (fair -154)
-- moneyline away : 145 (fair 154)
-- spread home -3.0: -116 (fair -107)
-- spread away 3.0: -101 (fair 107)
-- total over 59.0: -113 (fair -103)
-- total under 59.0: -107 (fair 103)
+- moneyline home : -168 (fair -153)
+- moneyline away : 144 (fair 153)
+- spread home -3.0: -115 (fair -106)
+- spread away 3.0: -101 (fair 106)
+- total over 60.0: -110 (fair 100)
+- total under 60.0: -110 (fair 100)
 ## Louisville @ Auburn  2026-12-30T16:30:00Z
 ## Penn State @ Kentucky  2026-12-30T20:00:00Z
 - moneyline home : -169 (fair -154)
@@ -58,12 +51,12 @@
 - total over 45.0: -110 (fair 100)
 - total under 45.0: -110 (fair 100)
 ## Miami Florida @ Utah  2026-12-31T00:30:00Z
-- moneyline home : 102 (fair 108)
+- moneyline home : 101 (fair 108)
 - moneyline away : -116 (fair -108)
-- spread home 1.5: -111 (fair -103)
+- spread home 1.5: -112 (fair -103)
 - spread away -1.5: -105 (fair 103)
-- total over 59.5: -104 (fair 105)
-- total under 59.5: -116 (fair -105)
+- total over 59.5: -106 (fair 104)
+- total under 59.5: -114 (fair -104)
 ## Florida @ Nebraska  2026-12-31T17:00:00Z
 - moneyline home : 125 (fair 133)
 - moneyline away : -144 (fair -133)
