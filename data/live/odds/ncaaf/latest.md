@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-25 21:55 UTC: 24 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-26 00:03 UTC: 24 games, 0 props
 
 ## Virginia @ Northwestern  2026-12-26T17:00:00Z
 - moneyline home : -139 (fair -130)
@@ -50,10 +50,10 @@
 - total over 51.0: -108 (fair 102)
 - total under 51.0: -112 (fair -102)
 ## East Carolina @ South Carolina  2026-12-29T19:00:00Z
-- moneyline home : -637 (fair -479)
-- moneyline away : 454 (fair 479)
-- spread home -14.0: -117 (fair -108)
-- spread away 14.0: 101 (fair 108)
+- moneyline home : -644 (fair -483)
+- moneyline away : 458 (fair 483)
+- spread home -14.0: -118 (fair -109)
+- spread away 14.0: 101 (fair 109)
 - total over 47.0: -109 (fair 101)
 - total under 47.0: -111 (fair -101)
 ## Oklahoma State @ Clemson  2026-12-29T22:30:00Z
@@ -117,8 +117,8 @@
 - moneyline away : 135 (fair 143)
 - spread home -3.0: -111 (fair -103)
 - spread away 3.0: -105 (fair 103)
-- total over 43.5: -103 (fair 107)
-- total under 43.5: -118 (fair -107)
+- total over 42.5: -108 (fair 102)
+- total under 42.5: -112 (fair -102)
 ## Iowa @ Notre Dame  2027-01-01T17:00:00Z
 - moneyline home : -404 (fair -332)
 - moneyline away : 314 (fair 332)
