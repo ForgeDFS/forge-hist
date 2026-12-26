@@ -1,10 +1,10 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-26 23:04 UTC: 20 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-26 23:44 UTC: 20 games, 0 props
 
 ## Minnesota @ Central Florida  2026-12-27T00:30:00Z
-- moneyline home : -158 (fair -148)
-- moneyline away : 142 (fair 148)
-- spread home -3.0: -109 (fair -103)
-- spread away 3.0: -103 (fair 103)
+- moneyline home : -160 (fair -150)
+- moneyline away : 144 (fair 150)
+- spread home -3.0: -111 (fair -105)
+- spread away 3.0: -101 (fair 105)
 - total over 41.5: -111 (fair -103)
 - total under 41.5: -105 (fair 103)
 ## Army @ Virginia Tech  2026-12-28T19:00:00Z
