@@ -1,31 +1,10 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-27 01:55 UTC: 7 games, 350 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-27 03:55 UTC: 4 games, 0 props
 
 ## Away Goals (11 Games) @ Home Goals (11 Games)  2026-12-26T23:06:00Z
 - moneyline home : -235 (fair -208)
 - moneyline away : 196 (fair 208)
 - total over 69.5: -113 (fair -104)
 - total under 69.5: -105 (fair 104)
-## Utah Mammoth @ Los Angeles Kings  2026-12-27T03:07:00Z
-- moneyline home : 113 (fair 118)
-- moneyline away : -125 (fair -118)
-- spread home 1.5: -235 (fair -213)
-- spread away -1.5: 203 (fair 213)
-- total over 6.0: -111 (fair -104)
-- total under 6.0: -102 (fair 104)
-## Vegas Golden Knights @ San Jose Sharks  2026-12-27T03:07:00Z
-- moneyline home : 143 (fair 149)
-- moneyline away : -159 (fair -149)
-- spread home 1.5: -177 (fair -163)
-- spread away -1.5: 155 (fair 163)
-- total over 6.5: -103 (fair 103)
-- total under 6.5: -110 (fair -103)
-## Vancouver Canucks @ Calgary Flames  2026-12-27T03:07:00Z
-- moneyline home : -163 (fair -153)
-- moneyline away : 147 (fair 153)
-- spread home -1.5: 149 (fair 156)
-- spread away 1.5: -169 (fair -156)
-- total over 6.5: -108 (fair -102)
-- total under 6.5: -104 (fair 102)
 ## Philadelphia Flyers @ Chicago Blackhawks  2026-12-27T20:07:00Z
 - moneyline home : 135 (fair 141)
 - moneyline away : -150 (fair -141)

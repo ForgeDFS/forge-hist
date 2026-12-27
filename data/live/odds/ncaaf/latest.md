@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-27 01:55 UTC: 19 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-27 03:55 UTC: 19 games, 0 props
 
 ## Army @ Virginia Tech  2026-12-28T19:00:00Z
 - moneyline home : -116 (fair -109)
@@ -8,10 +8,10 @@
 - total over 46.0: -109 (fair -101)
 - total under 46.0: -107 (fair 101)
 ## Duke @ Arizona  2026-12-28T22:00:00Z
-- moneyline home : -254 (fair -223)
-- moneyline away : 211 (fair 223)
-- spread home -6.5: -116 (fair -107)
-- spread away 6.5: -100 (fair 107)
+- moneyline home : -257 (fair -226)
+- moneyline away : 214 (fair 226)
+- spread home -6.5: -117 (fair -108)
+- spread away 6.5: 101 (fair 108)
 - total over 51.0: -116 (fair -105)
 - total under 51.0: -104 (fair 105)
 ## East Carolina @ South Carolina  2026-12-29T19:00:00Z
