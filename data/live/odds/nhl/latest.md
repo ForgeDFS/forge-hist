@@ -1,6 +1,5 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-27 05:55 UTC: 4 games, 0 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-27 08:40 UTC: 3 games, 184 props
 
-## Away Goals (11 Games) @ Home Goals (11 Games)  2026-12-26T23:06:00Z
 ## Philadelphia Flyers @ Chicago Blackhawks  2026-12-27T20:07:00Z
 - moneyline home : 135 (fair 141)
 - moneyline away : -150 (fair -141)
@@ -9,10 +8,10 @@
 - total over 6.0: 102 (fair 109)
 - total under 6.0: -117 (fair -109)
 ## New York Rangers @ St. Louis Blues  2026-12-27T22:07:00Z
-- moneyline home : -123 (fair -116)
-- moneyline away : 111 (fair 116)
-- spread home -1.5: 199 (fair 209)
-- spread away 1.5: -231 (fair -209)
+- moneyline home : -122 (fair -115)
+- moneyline away : 110 (fair 115)
+- spread home -1.5: 200 (fair 210)
+- spread away 1.5: -232 (fair -210)
 - total over 6.0: -119 (fair -111)
 - total under 6.0: 104 (fair 111)
 ## Colorado Avalanche @ Anaheim Ducks  2026-12-28T01:07:00Z
