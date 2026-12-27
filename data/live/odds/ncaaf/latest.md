@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-27 17:37 UTC: 19 games, 0 props
+# NCAAF (['NCAA']) Pinnacle no-vig, read 2026-12-27 18:56 UTC: 19 games, 0 props
 
 ## Army @ Virginia Tech  2026-12-28T19:00:00Z
 - moneyline home : 117 (fair 123)
@@ -8,12 +8,12 @@
 - total over 44.5: -104 (fair 104)
 - total under 44.5: -112 (fair -104)
 ## Duke @ Arizona  2026-12-28T22:00:00Z
-- moneyline home : -260 (fair -228)
-- moneyline away : 215 (fair 228)
-- spread home -6.5: -117 (fair -108)
-- spread away 6.5: 100 (fair 108)
-- total over 51.0: -115 (fair -104)
-- total under 51.0: -105 (fair 104)
+- moneyline home : -290 (fair -251)
+- moneyline away : 237 (fair 251)
+- spread home -7.5: -108 (fair 100)
+- spread away 7.5: -108 (fair 100)
+- total over 51.0: -105 (fair 104)
+- total under 51.0: -115 (fair -104)
 ## East Carolina @ South Carolina  2026-12-29T19:00:00Z
 - moneyline home : -650 (fair -486)
 - moneyline away : 461 (fair 486)
@@ -43,10 +43,10 @@
 - total over 50.0: -108 (fair 102)
 - total under 50.0: -112 (fair -102)
 ## Penn State @ Kentucky  2026-12-30T20:00:00Z
-- moneyline home : -169 (fair -154)
-- moneyline away : 145 (fair 154)
-- spread home -3.5: -104 (fair 104)
-- spread away 3.5: -112 (fair -104)
+- moneyline home : -181 (fair -164)
+- moneyline away : 155 (fair 164)
+- spread home -3.5: -112 (fair -104)
+- spread away 3.5: -104 (fair 104)
 - total over 45.0: -110 (fair 100)
 - total under 45.0: -110 (fair 100)
 ## Miami Florida @ Utah  2026-12-31T00:30:00Z
@@ -127,9 +127,9 @@
 - total over 44.5: -109 (fair 101)
 - total under 44.5: -111 (fair -101)
 ## Iowa State @ LSU  2027-01-03T00:30:00Z
-- moneyline home : -270 (fair -236)
-- moneyline away : 223 (fair 236)
-- spread home -7.0: -108 (fair 100)
-- spread away 7.0: -108 (fair 100)
+- moneyline home : -265 (fair -232)
+- moneyline away : 219 (fair 232)
+- spread home -7.0: -105 (fair 103)
+- spread away 7.0: -111 (fair -103)
 - total over 52.0: -117 (fair -106)
 - total under 52.0: -104 (fair 106)
