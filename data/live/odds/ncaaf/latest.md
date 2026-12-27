@@ -1,12 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-27 15:40 UTC: 19 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-27 17:37 UTC: 19 games, 0 props
 
 ## Army @ Virginia Tech  2026-12-28T19:00:00Z
-- moneyline home : 110 (fair 116)
-- moneyline away : -124 (fair -116)
-- spread home 2.0: -108 (fair -101)
-- spread away -2.0: -106 (fair 101)
-- total over 45.0: -103 (fair 105)
-- total under 45.0: -113 (fair -105)
+- moneyline home : 117 (fair 123)
+- moneyline away : -132 (fair -123)
+- spread home 2.0: -101 (fair 106)
+- spread away -2.0: -114 (fair -106)
+- total over 44.5: -104 (fair 104)
+- total under 44.5: -112 (fair -104)
 ## Duke @ Arizona  2026-12-28T22:00:00Z
 - moneyline home : -260 (fair -228)
 - moneyline away : 215 (fair 228)
@@ -26,8 +26,8 @@
 - moneyline away : 114 (fair 121)
 - spread home -2.0: -112 (fair -104)
 - spread away 2.0: -104 (fair 104)
-- total over 51.5: -104 (fair 106)
-- total under 51.5: -117 (fair -106)
+- total over 51.0: -106 (fair 104)
+- total under 51.0: -114 (fair -104)
 ## Houston @ Oregon  2026-12-30T02:00:00Z
 - moneyline home : -166 (fair -152)
 - moneyline away : 143 (fair 152)
@@ -57,10 +57,10 @@
 - total over 59.5: -106 (fair 104)
 - total under 59.5: -114 (fair -104)
 ## Florida @ Nebraska  2026-12-31T17:00:00Z
-- moneyline home : 125 (fair 133)
-- moneyline away : -144 (fair -133)
-- spread home 3.0: -116 (fair -107)
-- spread away -3.0: -101 (fair 107)
+- moneyline home : 122 (fair 129)
+- moneyline away : -140 (fair -129)
+- spread home 3.0: -119 (fair -110)
+- spread away -3.0: 102 (fair 110)
 - total over 47.0: -109 (fair 101)
 - total under 47.0: -111 (fair -101)
 ## SMU @ UCLA  2026-12-31T19:00:00Z
