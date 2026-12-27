@@ -1,19 +1,19 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-27 03:55 UTC: 19 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-27 05:55 UTC: 19 games, 0 props
 
 ## Army @ Virginia Tech  2026-12-28T19:00:00Z
-- moneyline home : -116 (fair -109)
-- moneyline away : 103 (fair 109)
+- moneyline home : -115 (fair -108)
+- moneyline away : 102 (fair 108)
 - spread home -1.5: -103 (fair 104)
-- spread away 1.5: -111 (fair -104)
-- total over 46.0: -109 (fair -101)
-- total under 46.0: -107 (fair 101)
+- spread away 1.5: -112 (fair -104)
+- total over 46.0: -108 (fair 100)
+- total under 46.0: -108 (fair 100)
 ## Duke @ Arizona  2026-12-28T22:00:00Z
-- moneyline home : -257 (fair -226)
-- moneyline away : 214 (fair 226)
-- spread home -6.5: -117 (fair -108)
-- spread away 6.5: 101 (fair 108)
-- total over 51.0: -116 (fair -105)
-- total under 51.0: -104 (fair 105)
+- moneyline home : -259 (fair -227)
+- moneyline away : 215 (fair 227)
+- spread home -6.5: -118 (fair -109)
+- spread away 6.5: 101 (fair 109)
+- total over 51.0: -117 (fair -106)
+- total under 51.0: -103 (fair 106)
 ## East Carolina @ South Carolina  2026-12-29T19:00:00Z
 - moneyline home : -652 (fair -488)
 - moneyline away : 463 (fair 488)
@@ -33,8 +33,8 @@
 - moneyline away : 146 (fair 155)
 - spread home -3.0: -117 (fair -108)
 - spread away 3.0: 100 (fair 108)
-- total over 60.0: -109 (fair 101)
-- total under 60.0: -111 (fair -101)
+- total over 60.0: -118 (fair -107)
+- total under 60.0: -103 (fair 107)
 ## Louisville @ Auburn  2026-12-30T16:30:00Z
 ## Penn State @ Kentucky  2026-12-30T20:00:00Z
 - moneyline home : -169 (fair -154)
@@ -58,10 +58,10 @@
 - total over 47.0: -109 (fair 101)
 - total under 47.0: -111 (fair -101)
 ## SMU @ UCLA  2026-12-31T19:00:00Z
-- moneyline home : -241 (fair -213)
-- moneyline away : 201 (fair 213)
-- spread home -6.5: -109 (fair -101)
-- spread away 6.5: -107 (fair 101)
+- moneyline home : -244 (fair -216)
+- moneyline away : 204 (fair 216)
+- spread home -6.5: -111 (fair -103)
+- spread away 6.5: -105 (fair 103)
 - total over 49.0: -105 (fair 104)
 - total under 49.0: -115 (fair -104)
 ## USC @ Mississippi  2026-12-31T20:45:00Z
