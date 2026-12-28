@@ -1,4 +1,4 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2026-12-28 06:31 UTC: 4 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2026-12-28 06:50 UTC: 4 games, 0 props
 
 ## Campbell @ Mississippi State  2026-12-29T00:30:00Z
 - spread home -18.5: -109 (fair -101)
