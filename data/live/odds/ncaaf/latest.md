@@ -1,17 +1,17 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-28 04:11 UTC: 19 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-28 06:31 UTC: 19 games, 0 props
 
 ## Army @ Virginia Tech  2026-12-28T19:00:00Z
-- moneyline home : 153 (fair 161)
-- moneyline away : -174 (fair -161)
-- spread home 3.5: -111 (fair -104)
-- spread away -3.5: -103 (fair 104)
-- total over 44.0: 100 (fair 108)
-- total under 44.0: -117 (fair -108)
+- moneyline home : 160 (fair 168)
+- moneyline away : -182 (fair -168)
+- spread home 3.5: -104 (fair 103)
+- spread away -3.5: -110 (fair -103)
+- total over 43.5: -107 (fair 101)
+- total under 43.5: -109 (fair -101)
 ## Duke @ Arizona  2026-12-28T22:00:00Z
-- moneyline home : -336 (fair -284)
-- moneyline away : 269 (fair 284)
-- spread home -9.5: -110 (fair -102)
-- spread away 9.5: -106 (fair 102)
+- moneyline home : -348 (fair -294)
+- moneyline away : 278 (fair 294)
+- spread home -9.5: -115 (fair -106)
+- spread away 9.5: -101 (fair 106)
 - total over 51.0: -103 (fair 106)
 - total under 51.0: -117 (fair -106)
 ## East Carolina @ South Carolina  2026-12-29T19:00:00Z
@@ -78,10 +78,10 @@
 - total over 63.5: -119 (fair -108)
 - total under 63.5: -101 (fair 108)
 ## Baylor @ Missouri  2027-01-01T00:30:00Z
-- moneyline home : -156 (fair -143)
-- moneyline away : 135 (fair 143)
-- spread home -3.0: -111 (fair -103)
-- spread away 3.0: -105 (fair 103)
+- moneyline home : -148 (fair -137)
+- moneyline away : 129 (fair 137)
+- spread home -3.0: -104 (fair 104)
+- spread away 3.0: -112 (fair -104)
 - total over 42.5: -108 (fair 102)
 - total under 42.5: -112 (fair -102)
 ## Iowa @ Notre Dame  2027-01-01T17:00:00Z

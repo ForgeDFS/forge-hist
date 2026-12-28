@@ -1,4 +1,4 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2026-12-28 04:11 UTC: 4 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2026-12-28 06:31 UTC: 4 games, 0 props
 
 ## Campbell @ Mississippi State  2026-12-29T00:30:00Z
 - spread home -18.5: -109 (fair -101)
@@ -16,9 +16,9 @@
 - total over 152.5: -116 (fair -105)
 - total under 152.5: -104 (fair 105)
 ## Cornell @ Washington  2026-12-29T03:00:00Z
-- moneyline home : -1551 (fair -907)
-- moneyline away : 865 (fair 907)
-- spread home -14.5: -111 (fair -102)
-- spread away 14.5: -107 (fair 102)
-- total over 159.0: -114 (fair -103)
-- total under 159.0: -108 (fair 103)
+- moneyline home : -1428 (fair -899)
+- moneyline away : 862 (fair 899)
+- spread home -14.5: -109 (fair -101)
+- spread away 14.5: -107 (fair 101)
+- total over 159.0: -113 (fair -103)
+- total under 159.0: -107 (fair 103)
