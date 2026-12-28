@@ -1,9 +1,65 @@
 {
- "read_utc": "2026-12-28 06:50",
+ "read_utc": "2026-12-28 09:14",
  "league": [
   null
  ],
  "games": [
+  {
+   "away": "Cornell",
+   "home": "Washington",
+   "start": "2026-12-29T03:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -1491,
+     "fair_prob": 0.9024,
+     "fair_american": -925
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 887,
+     "fair_prob": 0.0976,
+     "fair_american": 925
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -14.5,
+     "american": -114,
+     "fair_prob": 0.5134,
+     "fair_american": -105
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 14.5,
+     "american": -102,
+     "fair_prob": 0.4866,
+     "fair_american": 105
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 159.0,
+     "american": -114,
+     "fair_prob": 0.5087,
+     "fair_american": -104
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 159.0,
+     "american": -106,
+     "fair_prob": 0.4913,
+     "fair_american": 104
+    }
+   ],
+   "props": []
+  },
   {
    "away": "UL - Monroe",
    "home": "Oklahoma",
@@ -13,33 +69,33 @@
      "type": "spread",
      "side": "home",
      "points": -27.5,
-     "american": -102,
-     "fair_prob": 0.4856,
-     "fair_american": 106
+     "american": -105,
+     "fair_prob": 0.4923,
+     "fair_american": 103
     },
     {
      "type": "spread",
      "side": "away",
      "points": 27.5,
-     "american": -115,
-     "fair_prob": 0.5144,
-     "fair_american": -106
+     "american": -112,
+     "fair_prob": 0.5077,
+     "fair_american": -103
     },
     {
      "type": "total",
      "side": "over",
      "points": 143.0,
-     "american": -111,
-     "fair_prob": 0.5022,
-     "fair_american": -101
+     "american": -112,
+     "fair_prob": 0.5043,
+     "fair_american": -102
     },
     {
      "type": "total",
      "side": "under",
      "points": 143.0,
-     "american": -109,
-     "fair_prob": 0.4978,
-     "fair_american": 101
+     "american": -108,
+     "fair_prob": 0.4957,
+     "fair_american": 102
     }
    ],
    "props": []
@@ -53,17 +109,17 @@
      "type": "spread",
      "side": "home",
      "points": -18.5,
-     "american": -109,
-     "fair_prob": 0.5022,
-     "fair_american": -101
+     "american": -110,
+     "fair_prob": 0.5045,
+     "fair_american": -102
     },
     {
      "type": "spread",
      "side": "away",
      "points": 18.5,
-     "american": -107,
-     "fair_prob": 0.4978,
-     "fair_american": 101
+     "american": -106,
+     "fair_prob": 0.4955,
+     "fair_american": 102
     },
     {
      "type": "total",
@@ -80,62 +136,6 @@
      "american": -100,
      "fair_prob": 0.4773,
      "fair_american": 110
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Cornell",
-   "home": "Washington",
-   "start": "2026-12-29T03:00:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -1428,
-     "fair_prob": 0.8999,
-     "fair_american": -899
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": 862,
-     "fair_prob": 0.1001,
-     "fair_american": 899
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -14.5,
-     "american": -109,
-     "fair_prob": 0.5022,
-     "fair_american": -101
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 14.5,
-     "american": -107,
-     "fair_prob": 0.4978,
-     "fair_american": 101
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 159.0,
-     "american": -113,
-     "fair_prob": 0.5065,
-     "fair_american": -103
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 159.0,
-     "american": -107,
-     "fair_prob": 0.4935,
-     "fair_american": 103
     }
    ],
    "props": []
