@@ -1,18 +1,18 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-28 00:00 UTC: 19 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-28 02:10 UTC: 19 games, 0 props
 
 ## Army @ Virginia Tech  2026-12-28T19:00:00Z
-- moneyline home : 141 (fair 148)
-- moneyline away : -160 (fair -148)
-- spread home 3.0: -101 (fair 106)
-- spread away -3.0: -113 (fair -106)
+- moneyline home : 143 (fair 151)
+- moneyline away : -163 (fair -151)
+- spread home 3.0: 100 (fair 107)
+- spread away -3.0: -115 (fair -107)
 - total over 44.5: -104 (fair 104)
 - total under 44.5: -113 (fair -104)
 ## Duke @ Arizona  2026-12-28T22:00:00Z
-- moneyline home : -332 (fair -282)
-- moneyline away : 267 (fair 282)
-- spread home -9.5: -108 (fair 100)
-- spread away 9.5: -108 (fair 100)
-- total over 51.0: -104 (fair 106)
+- moneyline home : -336 (fair -284)
+- moneyline away : 269 (fair 284)
+- spread home -9.5: -110 (fair -102)
+- spread away 9.5: -106 (fair 102)
+- total over 51.0: -103 (fair 106)
 - total under 51.0: -117 (fair -106)
 ## East Carolina @ South Carolina  2026-12-29T19:00:00Z
 - moneyline home : -622 (fair -470)
@@ -50,10 +50,10 @@
 - total over 45.0: -108 (fair 102)
 - total under 45.0: -112 (fair -102)
 ## Miami Florida @ Utah  2026-12-31T00:30:00Z
-- moneyline home : -102 (fair 105)
-- moneyline away : -112 (fair -105)
-- spread home 1.0: -109 (fair -101)
-- spread away -1.0: -107 (fair 101)
+- moneyline home : -106 (fair 101)
+- moneyline away : -108 (fair -101)
+- spread home 1.0: -114 (fair -105)
+- spread away -1.0: -103 (fair 105)
 - total over 59.5: -106 (fair 104)
 - total under 59.5: -114 (fair -104)
 ## Florida @ Nebraska  2026-12-31T17:00:00Z
@@ -71,10 +71,10 @@
 - total over 49.0: -105 (fair 105)
 - total under 49.0: -116 (fair -105)
 ## USC @ Mississippi  2026-12-31T20:45:00Z
-- moneyline home : 107 (fair 114)
-- moneyline away : -122 (fair -114)
-- spread home 1.0: -102 (fair 105)
-- spread away -1.0: -114 (fair -105)
+- moneyline home : 104 (fair 111)
+- moneyline away : -120 (fair -111)
+- spread home 1.0: -104 (fair 104)
+- spread away -1.0: -112 (fair -104)
 - total over 63.5: -119 (fair -108)
 - total under 63.5: -101 (fair 108)
 ## Baylor @ Missouri  2027-01-01T00:30:00Z
