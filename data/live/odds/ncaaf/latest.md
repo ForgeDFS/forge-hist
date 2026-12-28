@@ -1,19 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-28 18:41 UTC: 19 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-28 19:11 UTC: 18 games, 0 props
 
-## Army @ Virginia Tech  2026-12-28T19:00:00Z
-- moneyline home : 200 (fair 210)
-- moneyline away : -233 (fair -210)
-- spread home 6.5: -113 (fair -107)
-- spread away -6.5: 101 (fair 107)
-- total over 39.5: -104 (fair 104)
-- total under 39.5: -113 (fair -104)
 ## Duke @ Arizona  2026-12-28T22:00:00Z
-- moneyline home : -432 (fair -361)
-- moneyline away : 344 (fair 361)
-- spread home -12.0: -110 (fair -103)
-- spread away 12.0: -104 (fair 103)
-- total over 51.0: -101 (fair 107)
-- total under 51.0: -116 (fair -107)
+- moneyline home : -426 (fair -356)
+- moneyline away : 340 (fair 356)
+- spread home -12.0: -108 (fair -101)
+- spread away 12.0: -106 (fair 101)
+- total over 50.0: -113 (fair -105)
+- total under 50.0: -103 (fair 105)
 ## East Carolina @ South Carolina  2026-12-29T19:00:00Z
 - moneyline home : -619 (fair -468)
 - moneyline away : 444 (fair 468)
@@ -29,10 +22,10 @@
 - total over 51.0: -105 (fair 104)
 - total under 51.0: -113 (fair -104)
 ## Houston @ Oregon  2026-12-30T02:00:00Z
-- moneyline home : -174 (fair -159)
-- moneyline away : 150 (fair 159)
-- spread home -3.5: -105 (fair 103)
-- spread away 3.5: -111 (fair -103)
+- moneyline home : -176 (fair -160)
+- moneyline away : 151 (fair 160)
+- spread home -3.5: -106 (fair 102)
+- spread away 3.5: -110 (fair -102)
 - total over 60.0: -109 (fair 100)
 - total under 60.0: -109 (fair 100)
 ## Louisville @ Auburn  2026-12-30T16:30:00Z
@@ -103,8 +96,8 @@
 - moneyline away : -163 (fair -149)
 - spread home 3.0: -101 (fair 106)
 - spread away -3.0: -115 (fair -106)
-- total over 47.0: -105 (fair 104)
-- total under 47.0: -113 (fair -104)
+- total over 47.0: -103 (fair 105)
+- total under 47.0: -115 (fair -105)
 ## Oklahoma @ Wisconsin  2027-01-02T17:00:00Z
 - moneyline home : 129 (fair 137)
 - moneyline away : -149 (fair -137)
