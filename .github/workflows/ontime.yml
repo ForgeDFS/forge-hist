@@ -20,3 +20,7 @@ jobs:
         with: { sparse-checkout: .github, sparse-checkout-cone-mode: false }
       - env: { TOKEN: "${{ secrets.FORGE_OS_TOKEN }}", LAB_TOKEN: "${{ github.token }}" }
         run: python3 -u .github/scripts/ontime.py
+      # (2026-12-29) GitHub skipped the 4-hourly start and none was waiting from 1:40 PM ET: each copy now starts the next one itself, the schedule stays as a backup
+      - if: success()
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/workflows/ontime.yml/dispatches" -f ref=main
