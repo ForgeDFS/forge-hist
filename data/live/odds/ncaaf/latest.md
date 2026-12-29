@@ -1,12 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-29 01:25 UTC: 17 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-29 03:02 UTC: 17 games, 0 props
 
 ## East Carolina @ South Carolina  2026-12-29T19:00:00Z
-- moneyline home : -608 (fair -462)
-- moneyline away : 438 (fair 462)
+- moneyline home : -609 (fair -463)
+- moneyline away : 439 (fair 463)
 - spread home -14.0: -105 (fair 103)
 - spread away 14.0: -111 (fair -103)
-- total over 47.0: -106 (fair 103)
-- total under 47.0: -112 (fair -103)
+- total over 47.0: -108 (fair 101)
+- total under 47.0: -110 (fair -101)
 ## Oklahoma State @ Clemson  2026-12-29T22:30:00Z
 - moneyline home : -151 (fair -138)
 - moneyline away : 130 (fair 138)
@@ -57,10 +57,10 @@
 - total over 49.0: -103 (fair 105)
 - total under 49.0: -115 (fair -105)
 ## USC @ Mississippi  2026-12-31T20:45:00Z
-- moneyline home : -122 (fair -113)
-- moneyline away : 106 (fair 113)
-- spread home -1.0: -113 (fair -105)
-- spread away 1.0: -103 (fair 105)
+- moneyline home : -127 (fair -118)
+- moneyline away : 111 (fair 118)
+- spread home -1.0: -118 (fair -109)
+- spread away 1.0: 101 (fair 109)
 - total over 66.0: -114 (fair -104)
 - total under 66.0: -104 (fair 104)
 ## Baylor @ Missouri  2027-01-01T00:30:00Z
@@ -89,8 +89,8 @@
 - moneyline away : -165 (fair -151)
 - spread home 3.0: 100 (fair 108)
 - spread away -3.0: -117 (fair -108)
-- total over 47.0: -101 (fair 108)
-- total under 47.0: -118 (fair -108)
+- total over 47.0: 101 (fair 110)
+- total under 47.0: -120 (fair -110)
 ## Oklahoma @ Wisconsin  2027-01-02T17:00:00Z
 - moneyline home : 129 (fair 137)
 - moneyline away : -149 (fair -137)

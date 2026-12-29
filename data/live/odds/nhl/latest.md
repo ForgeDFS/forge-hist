@@ -1,17 +1,10 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-29 01:25 UTC: 8 games, 114 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-29 03:02 UTC: 8 games, 0 props
 
 ## Away Goals (7 Games) @ Home Goals (7 Games)  2026-12-28T19:06:00Z
 - moneyline home : -190 (fair -171)
 - moneyline away : 161 (fair 171)
 - total over 44.5: -104 (fair 104)
 - total under 44.5: -112 (fair -104)
-## Los Angeles Kings @ Vancouver Canucks  2026-12-29T02:37:00Z
-- moneyline home : 196 (fair 204)
-- moneyline away : -222 (fair -204)
-- spread home 1.5: -131 (fair -122)
-- spread away -1.5: 116 (fair 122)
-- total over 6.0: -114 (fair -107)
-- total under 6.0: 101 (fair 107)
 ## Dallas Stars @ Ottawa Senators  2026-12-30T00:07:00Z
 - moneyline home : -134 (fair -127)
 - moneyline away : 121 (fair 127)
@@ -26,13 +19,13 @@
 - spread away 1.5: -198 (fair -181)
 - total over 6.0: -103 (fair 104)
 - total under 6.0: -111 (fair -104)
-## St. Louis Blues @ Colorado Avalanche  2026-12-30T02:07:00Z
-- moneyline home : -202 (fair -187)
-- moneyline away : 179 (fair 187)
-- spread home -1.5: 125 (fair 132)
-- spread away 1.5: -141 (fair -132)
-- total over 6.5: -112 (fair -105)
-- total under 6.5: -102 (fair 105)
+## Vegas Golden Knights @ Chicago Blackhawks  2026-12-30T01:07:00Z
+- moneyline home : 161 (fair 168)
+- moneyline away : -180 (fair -168)
+- spread home 1.5: -161 (fair -149)
+- spread away -1.5: 142 (fair 149)
+- total over 6.5: 102 (fair 109)
+- total under 6.5: -117 (fair -109)
 ## New Jersey Devils @ Utah Mammoth  2026-12-30T02:07:00Z
 - moneyline home : -102 (fair 103)
 - moneyline away : -108 (fair -103)
@@ -40,6 +33,13 @@
 - spread away -1.5: 225 (fair 235)
 - total over 6.5: -103 (fair 104)
 - total under 6.5: -111 (fair -104)
+## St. Louis Blues @ Colorado Avalanche  2026-12-30T02:07:00Z
+- moneyline home : -202 (fair -187)
+- moneyline away : 179 (fair 187)
+- spread home -1.5: 125 (fair 132)
+- spread away 1.5: -141 (fair -132)
+- total over 6.5: -112 (fair -105)
+- total under 6.5: -102 (fair 105)
 ## Philadelphia Flyers @ Seattle Kraken  2026-12-30T02:47:00Z
 - moneyline home : 112 (fair 117)
 - moneyline away : -123 (fair -117)
@@ -48,9 +48,9 @@
 - total over 6.5: -101 (fair 106)
 - total under 6.5: -114 (fair -106)
 ## Toronto Maple Leafs @ Anaheim Ducks  2026-12-30T03:07:00Z
-- moneyline home : -118 (fair -112)
-- moneyline away : 107 (fair 112)
-- spread home -1.5: 199 (fair 208)
-- spread away 1.5: -230 (fair -208)
+- moneyline home : -116 (fair -110)
+- moneyline away : 105 (fair 110)
+- spread home -1.5: 201 (fair 211)
+- spread away 1.5: -233 (fair -211)
 - total over 6.5: -116 (fair -108)
 - total under 6.5: 101 (fair 108)
