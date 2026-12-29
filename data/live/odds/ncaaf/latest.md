@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-28 23:22 UTC: 17 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-29 01:25 UTC: 17 games, 0 props
 
 ## East Carolina @ South Carolina  2026-12-29T19:00:00Z
 - moneyline home : -608 (fair -462)
@@ -8,10 +8,10 @@
 - total over 47.0: -106 (fair 103)
 - total under 47.0: -112 (fair -103)
 ## Oklahoma State @ Clemson  2026-12-29T22:30:00Z
-- moneyline home : -146 (fair -134)
-- moneyline away : 126 (fair 134)
-- spread home -3.0: -103 (fair 105)
-- spread away 3.0: -113 (fair -105)
+- moneyline home : -151 (fair -138)
+- moneyline away : 130 (fair 138)
+- spread home -3.0: -106 (fair 102)
+- spread away 3.0: -110 (fair -102)
 - total over 51.0: -105 (fair 104)
 - total under 51.0: -114 (fair -104)
 ## Houston @ Oregon  2026-12-30T02:00:00Z
@@ -40,8 +40,8 @@
 - moneyline away : -109 (fair -103)
 - spread home 1.0: -112 (fair -105)
 - spread away -1.0: -102 (fair 105)
-- total over 59.5: -106 (fair 102)
-- total under 59.5: -110 (fair -102)
+- total over 59.5: -117 (fair -108)
+- total under 59.5: -100 (fair 108)
 ## Florida @ Nebraska  2026-12-31T17:00:00Z
 - moneyline home : 122 (fair 129)
 - moneyline away : -140 (fair -129)
@@ -50,17 +50,17 @@
 - total over 47.0: -108 (fair 101)
 - total under 47.0: -110 (fair -101)
 ## SMU @ UCLA  2026-12-31T19:00:00Z
-- moneyline home : -282 (fair -244)
-- moneyline away : 231 (fair 244)
-- spread home -7.0: -117 (fair -108)
-- spread away 7.0: 100 (fair 108)
+- moneyline home : -286 (fair -247)
+- moneyline away : 234 (fair 247)
+- spread home -7.5: -104 (fair 104)
+- spread away 7.5: -113 (fair -104)
 - total over 49.0: -103 (fair 105)
 - total under 49.0: -115 (fair -105)
 ## USC @ Mississippi  2026-12-31T20:45:00Z
-- moneyline home : -110 (fair -103)
-- moneyline away : -104 (fair 103)
-- spread home -1.0: -101 (fair 106)
-- spread away 1.0: -115 (fair -106)
+- moneyline home : -122 (fair -113)
+- moneyline away : 106 (fair 113)
+- spread home -1.0: -113 (fair -105)
+- spread away 1.0: -103 (fair 105)
 - total over 66.0: -114 (fair -104)
 - total under 66.0: -104 (fair 104)
 ## Baylor @ Missouri  2027-01-01T00:30:00Z
@@ -85,10 +85,10 @@
 - total over 49.5: -115 (fair -105)
 - total under 49.5: -103 (fair 105)
 ## Texas @ Wake Forest  2027-01-02T01:00:00Z
-- moneyline home : 140 (fair 149)
-- moneyline away : -163 (fair -149)
-- spread home 3.0: -101 (fair 106)
-- spread away -3.0: -115 (fair -106)
+- moneyline home : 142 (fair 151)
+- moneyline away : -165 (fair -151)
+- spread home 3.0: 100 (fair 108)
+- spread away -3.0: -117 (fair -108)
 - total over 47.0: -101 (fair 108)
 - total under 47.0: -118 (fair -108)
 ## Oklahoma @ Wisconsin  2027-01-02T17:00:00Z
@@ -106,8 +106,8 @@
 - total over 56.0: -106 (fair 103)
 - total under 56.0: -112 (fair -103)
 ## Ohio @ North Dakota State  2027-01-02T21:30:00Z
-- moneyline home : -418 (fair -342)
-- moneyline away : 324 (fair 342)
+- moneyline home : -421 (fair -343)
+- moneyline away : 325 (fair 343)
 - spread home -10.5: -105 (fair 103)
 - spread away 10.5: -111 (fair -103)
 - total over 44.5: -108 (fair 101)
