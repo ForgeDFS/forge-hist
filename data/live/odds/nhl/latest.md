@@ -1,38 +1,10 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-29 20:40 UTC: 15 games, 1196 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-29 21:16 UTC: 15 games, 1196 props
 
 ## Away Goals (11 Games) @ Home Goals (11 Games)  2026-12-30T00:06:00Z
 - moneyline home : -139 (fair -127)
 - moneyline away : 119 (fair 127)
 - total over 68.5: -118 (fair -109)
 - total under 68.5: 101 (fair 109)
-## Detroit Red Wings @ New York Rangers  2026-12-30T00:07:00Z
-- moneyline home : -151 (fair -142)
-- moneyline away : 136 (fair 142)
-- spread home -1.5: 168 (fair 177)
-- spread away 1.5: -193 (fair -177)
-- total over 6.0: -106 (fair 100)
-- total under 6.0: -106 (fair 100)
-## Carolina Hurricanes @ Pittsburgh Penguins  2026-12-30T00:07:00Z
-- moneyline home : 190 (fair 198)
-- moneyline away : -215 (fair -198)
-- spread home 1.5: -131 (fair -122)
-- spread away -1.5: 116 (fair 122)
-- total over 6.5: -100 (fair 106)
-- total under 6.5: -112 (fair -106)
-## Dallas Stars @ Ottawa Senators  2026-12-30T00:07:00Z
-- moneyline home : -152 (fair -143)
-- moneyline away : 137 (fair 143)
-- spread home -1.5: 181 (fair 190)
-- spread away 1.5: -208 (fair -190)
-- total over 5.5: 110 (fair 116)
-- total under 5.5: -123 (fair -116)
-## Columbus Blue Jackets @ Montreal Canadiens  2026-12-30T00:07:00Z
-- moneyline home : -126 (fair -119)
-- moneyline away : 114 (fair 119)
-- spread home -1.5: 193 (fair 202)
-- spread away 1.5: -223 (fair -202)
-- total over 6.0: 102 (fair 108)
-- total under 6.0: -115 (fair -108)
 ## Nashville Predators @ Tampa Bay Lightning  2026-12-30T00:07:00Z
 - moneyline home : -115 (fair -110)
 - moneyline away : 105 (fair 110)
@@ -40,6 +12,34 @@
 - spread away 1.5: -237 (fair -214)
 - total over 6.0: 106 (fair 112)
 - total under 6.0: -119 (fair -112)
+## Dallas Stars @ Ottawa Senators  2026-12-30T00:07:00Z
+- moneyline home : -152 (fair -143)
+- moneyline away : 137 (fair 143)
+- spread home -1.5: 182 (fair 191)
+- spread away 1.5: -210 (fair -191)
+- total over 5.5: 115 (fair 121)
+- total under 5.5: -129 (fair -121)
+## Columbus Blue Jackets @ Montreal Canadiens  2026-12-30T00:07:00Z
+- moneyline home : -126 (fair -119)
+- moneyline away : 114 (fair 119)
+- spread home -1.5: 193 (fair 202)
+- spread away 1.5: -223 (fair -202)
+- total over 6.0: 102 (fair 108)
+- total under 6.0: -115 (fair -108)
+## Carolina Hurricanes @ Pittsburgh Penguins  2026-12-30T00:07:00Z
+- moneyline home : 191 (fair 199)
+- moneyline away : -216 (fair -199)
+- spread home 1.5: -130 (fair -122)
+- spread away -1.5: 116 (fair 122)
+- total over 6.5: -102 (fair 104)
+- total under 6.5: -110 (fair -104)
+## Detroit Red Wings @ New York Rangers  2026-12-30T00:07:00Z
+- moneyline home : -151 (fair -142)
+- moneyline away : 136 (fair 142)
+- spread home -1.5: 168 (fair 177)
+- spread away 1.5: -193 (fair -177)
+- total over 6.0: -106 (fair 100)
+- total under 6.0: -106 (fair 100)
 ## Vegas Golden Knights @ Chicago Blackhawks  2026-12-30T01:07:00Z
 - moneyline home : 146 (fair 152)
 - moneyline away : -162 (fair -152)
@@ -54,6 +54,13 @@
 - spread away 1.5: -221 (fair -200)
 - total over 6.5: -108 (fair -102)
 - total under 6.5: -104 (fair 102)
+## St. Louis Blues @ Colorado Avalanche  2026-12-30T02:07:00Z
+- moneyline home : -204 (fair -189)
+- moneyline away : 181 (fair 189)
+- spread home -1.5: 124 (fair 131)
+- spread away 1.5: -140 (fair -131)
+- total over 6.5: -114 (fair -108)
+- total under 6.5: 102 (fair 108)
 ## New Jersey Devils @ Utah Mammoth  2026-12-30T02:07:00Z
 - moneyline home : -118 (fair -112)
 - moneyline away : 107 (fair 112)
@@ -61,13 +68,6 @@
 - spread away 1.5: -249 (fair -224)
 - total over 6.0: -109 (fair -103)
 - total under 6.0: -103 (fair 103)
-## St. Louis Blues @ Colorado Avalanche  2026-12-30T02:07:00Z
-- moneyline home : -201 (fair -186)
-- moneyline away : 179 (fair 186)
-- spread home -1.5: 126 (fair 133)
-- spread away 1.5: -142 (fair -133)
-- total over 6.5: -111 (fair -105)
-- total under 6.5: -101 (fair 105)
 ## Philadelphia Flyers @ Seattle Kraken  2026-12-30T02:47:00Z
 - moneyline home : 119 (fair 125)
 - moneyline away : -132 (fair -125)
@@ -83,10 +83,10 @@
 - total over 6.5: -116 (fair -109)
 - total under 6.5: 103 (fair 109)
 ## Washington Capitals @ New York Islanders  2026-12-30T21:07:00Z
-- moneyline home : 121 (fair 127)
-- moneyline away : -134 (fair -127)
-- spread home 1.5: -224 (fair -200)
-- spread away -1.5: 189 (fair 200)
+- moneyline home : 122 (fair 128)
+- moneyline away : -136 (fair -128)
+- spread home 1.5: -218 (fair -195)
+- spread away -1.5: 185 (fair 195)
 - total over 6.0: -102 (fair 104)
 - total under 6.0: -111 (fair -104)
 ## Buffalo Sabres @ Florida Panthers  2026-12-31T00:07:00Z
