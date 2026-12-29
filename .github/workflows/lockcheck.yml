@@ -5,10 +5,28 @@ on:
   workflow_dispatch:
     inputs:
       test_hours: { description: "test: run the NFL check for slates locking within this many hours", default: "" }
-concurrency: { group: lockcheck, cancel-in-progress: false }
+      fd_now: { description: "1 = only the FanDuel update, now", default: "" }
 permissions: { contents: read }
 jobs:
+  # (2026-12-29) the last FanDuel NBA update before a tipoff (forge-os tools/fd_last.sh): a job of its own, no queue, so a slow or stuck check never holds it back
+  fdlast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - name: run
+        env:
+          GH_TOKEN: ${{ secrets.FORGE_OS_TOKEN }}
+          FD_NOW: ${{ github.event.inputs.fd_now }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "secret FORGE_OS_TOKEN not set"; exit 0; fi
+          case "$FD_NOW" in 1) ;; *) unset FD_NOW;; esac
+          git clone -q --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/ForgeDFS/forge-os.git" fo 2>/dev/null
+          (cd fo && bash tools/fd_last.sh > /tmp/fd.txt 2>&1) || true
+          grep -hE '^F (start|published) [0-9:]+$' /tmp/fd.txt || true   # step times only
+          echo done
   lockcheck:
+    if: ${{ github.event.inputs.fd_now != '1' }}
+    concurrency: { group: lockcheck, cancel-in-progress: false }
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
