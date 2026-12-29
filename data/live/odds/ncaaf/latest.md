@@ -1,12 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-29 08:19 UTC: 17 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-29 11:08 UTC: 17 games, 0 props
 
 ## East Carolina @ South Carolina  2026-12-29T19:00:00Z
-- moneyline home : -623 (fair -470)
-- moneyline away : 446 (fair 470)
-- spread home -14.0: -109 (fair -101)
-- spread away 14.0: -107 (fair 101)
-- total over 47.0: -109 (fair 100)
-- total under 47.0: -109 (fair 100)
+- moneyline home : -612 (fair -464)
+- moneyline away : 440 (fair 464)
+- spread home -14.0: -106 (fair 102)
+- spread away 14.0: -110 (fair -102)
+- total over 47.0: -108 (fair 101)
+- total under 47.0: -110 (fair -101)
 ## Oklahoma State @ Clemson  2026-12-29T22:30:00Z
 - moneyline home : -149 (fair -137)
 - moneyline away : 129 (fair 137)
@@ -15,10 +15,10 @@
 - total over 50.5: -100 (fair 108)
 - total under 50.5: -118 (fair -108)
 ## Houston @ Oregon  2026-12-30T02:00:00Z
-- moneyline home : -186 (fair -168)
-- moneyline away : 159 (fair 168)
-- spread home -3.5: -114 (fair -105)
-- spread away 3.5: -102 (fair 105)
+- moneyline home : -191 (fair -173)
+- moneyline away : 163 (fair 173)
+- spread home -3.5: -116 (fair -107)
+- spread away 3.5: -100 (fair 107)
 - total over 60.0: -110 (fair -101)
 - total under 60.0: -108 (fair 101)
 ## Louisville @ Auburn  2026-12-30T16:30:00Z
@@ -43,10 +43,10 @@
 - total over 59.5: -117 (fair -108)
 - total under 59.5: -100 (fair 108)
 ## Florida @ Nebraska  2026-12-31T17:00:00Z
-- moneyline home : 122 (fair 129)
-- moneyline away : -140 (fair -129)
-- spread home 2.5: -101 (fair 106)
-- spread away -2.5: -115 (fair -106)
+- moneyline home : 117 (fair 125)
+- moneyline away : -135 (fair -125)
+- spread home 2.5: -105 (fair 103)
+- spread away -2.5: -111 (fair -103)
 - total over 47.0: -108 (fair 101)
 - total under 47.0: -110 (fair -101)
 ## SMU @ UCLA  2026-12-31T19:00:00Z
@@ -64,10 +64,10 @@
 - total over 66.0: -114 (fair -104)
 - total under 66.0: -104 (fair 104)
 ## Baylor @ Missouri  2027-01-01T00:30:00Z
-- moneyline home : -148 (fair -137)
-- moneyline away : 129 (fair 137)
-- spread home -3.0: -104 (fair 104)
-- spread away 3.0: -112 (fair -104)
+- moneyline home : -151 (fair -138)
+- moneyline away : 130 (fair 138)
+- spread home -3.0: -106 (fair 102)
+- spread away 3.0: -110 (fair -102)
 - total over 42.5: -108 (fair 101)
 - total under 42.5: -111 (fair -101)
 ## Iowa @ Notre Dame  2027-01-01T17:00:00Z
