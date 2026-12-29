@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-29 03:02 UTC: 17 games, 0 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-29 05:10 UTC: 17 games, 0 props
 
 ## East Carolina @ South Carolina  2026-12-29T19:00:00Z
 - moneyline home : -609 (fair -463)
@@ -8,11 +8,11 @@
 - total over 47.0: -108 (fair 101)
 - total under 47.0: -110 (fair -101)
 ## Oklahoma State @ Clemson  2026-12-29T22:30:00Z
-- moneyline home : -151 (fair -138)
-- moneyline away : 130 (fair 138)
-- spread home -3.0: -106 (fair 102)
-- spread away 3.0: -110 (fair -102)
-- total over 51.0: -105 (fair 104)
+- moneyline home : -152 (fair -140)
+- moneyline away : 132 (fair 140)
+- spread home -3.0: -107 (fair 101)
+- spread away 3.0: -109 (fair -101)
+- total over 51.0: -104 (fair 104)
 - total under 51.0: -114 (fair -104)
 ## Houston @ Oregon  2026-12-30T02:00:00Z
 - moneyline home : -173 (fair -158)
@@ -22,12 +22,12 @@
 - total over 60.0: -109 (fair 100)
 - total under 60.0: -109 (fair 100)
 ## Louisville @ Auburn  2026-12-30T16:30:00Z
-- moneyline home : -387 (fair -321)
-- moneyline away : 304 (fair 321)
-- spread home -11.0: -109 (fair -101)
-- spread away 11.0: -107 (fair 101)
-- total over 50.0: -107 (fair 102)
-- total under 50.0: -111 (fair -102)
+- moneyline home : -397 (fair -328)
+- moneyline away : 310 (fair 328)
+- spread home -11.0: -111 (fair -103)
+- spread away 11.0: -105 (fair 103)
+- total over 50.0: -106 (fair 103)
+- total under 50.0: -112 (fair -103)
 ## Penn State @ Kentucky  2026-12-30T20:00:00Z
 - moneyline home : -200 (fair -180)
 - moneyline away : 170 (fair 180)
@@ -87,10 +87,10 @@
 ## Texas @ Wake Forest  2027-01-02T01:00:00Z
 - moneyline home : 142 (fair 151)
 - moneyline away : -165 (fair -151)
-- spread home 3.0: 100 (fair 108)
+- spread home 3.0: 101 (fair 108)
 - spread away -3.0: -117 (fair -108)
-- total over 47.0: 101 (fair 110)
-- total under 47.0: -120 (fair -110)
+- total over 45.5: -103 (fair 105)
+- total under 45.5: -115 (fair -105)
 ## Oklahoma @ Wisconsin  2027-01-02T17:00:00Z
 - moneyline home : 129 (fair 137)
 - moneyline away : -149 (fair -137)
