@@ -1,4 +1,4 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-30 07:34 UTC: 3 games, 180 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-30 10:17 UTC: 3 games, 178 props
 
 ## Washington Capitals @ New York Islanders  2026-12-30T21:07:00Z
 - moneyline home : 127 (fair 132)

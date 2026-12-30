@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-30 07:34 UTC: 14 games, 118 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-30 10:17 UTC: 14 games, 118 props
 
 ## Louisville @ Auburn  2026-12-30T16:30:00Z
 ## Penn State @ Kentucky  2026-12-30T20:00:00Z
@@ -34,8 +34,8 @@
 - moneyline away : 154 (fair 163)
 - spread home -3.5: -103 (fair 105)
 - spread away 3.5: -113 (fair -105)
-- total over 67.0: -110 (fair -101)
-- total under 67.0: -108 (fair 101)
+- total over 67.0: -112 (fair -103)
+- total under 67.0: -106 (fair 103)
 ## Baylor @ Missouri  2027-01-01T00:30:00Z
 - moneyline home : -144 (fair -133)
 - moneyline away : 125 (fair 133)
