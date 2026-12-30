@@ -1,24 +1,10 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-30 01:25 UTC: 8 games, 464 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-30 02:46 UTC: 6 games, 216 props
 
 ## Away Goals (11 Games) @ Home Goals (11 Games)  2026-12-30T00:06:00Z
 - moneyline home : -139 (fair -127)
 - moneyline away : 119 (fair 127)
 - total over 68.5: -114 (fair -105)
 - total under 68.5: -103 (fair 105)
-## St. Louis Blues @ Colorado Avalanche  2026-12-30T02:07:00Z
-- moneyline home : -201 (fair -186)
-- moneyline away : 179 (fair 186)
-- spread home -1.5: 129 (fair 136)
-- spread away 1.5: -146 (fair -136)
-- total over 6.5: -115 (fair -108)
-- total under 6.5: 102 (fair 108)
-## New Jersey Devils @ Utah Mammoth  2026-12-30T02:07:00Z
-- moneyline home : -121 (fair -114)
-- moneyline away : 109 (fair 114)
-- spread home -1.5: 211 (fair 221)
-- spread away 1.5: -246 (fair -221)
-- total over 6.0: -108 (fair -102)
-- total under 6.0: -104 (fair 102)
 ## Philadelphia Flyers @ Seattle Kraken  2026-12-30T02:47:00Z
 - moneyline home : 117 (fair 123)
 - moneyline away : -130 (fair -123)
@@ -27,10 +13,10 @@
 - total over 6.5: -102 (fair 104)
 - total under 6.5: -110 (fair -104)
 ## Toronto Maple Leafs @ Anaheim Ducks  2026-12-30T03:07:00Z
-- moneyline home : 101 (fair 106)
-- moneyline away : -112 (fair -106)
-- spread home -1.5: 219 (fair 229)
-- spread away 1.5: -256 (fair -229)
+- moneyline home : -102 (fair 103)
+- moneyline away : -109 (fair -103)
+- spread home -1.5: 215 (fair 225)
+- spread away 1.5: -251 (fair -225)
 - total over 6.5: -116 (fair -109)
 - total under 6.5: 103 (fair 109)
 ## Washington Capitals @ New York Islanders  2026-12-30T21:07:00Z
