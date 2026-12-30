@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-30 10:17 UTC: 14 games, 118 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-30 11:58 UTC: 14 games, 118 props
 
 ## Louisville @ Auburn  2026-12-30T16:30:00Z
 ## Penn State @ Kentucky  2026-12-30T20:00:00Z
@@ -9,10 +9,10 @@
 - total over 43.5: -105 (fair 104)
 - total under 43.5: -113 (fair -104)
 ## Miami Florida @ Utah  2026-12-31T00:30:00Z
-- moneyline home : -104 (fair 102)
-- moneyline away : -108 (fair -102)
-- spread home 1.0: -114 (fair -106)
-- spread away -1.0: -101 (fair 106)
+- moneyline home : -102 (fair 103)
+- moneyline away : -108 (fair -103)
+- spread home 1.0: -111 (fair -105)
+- spread away -1.0: -101 (fair 105)
 - total over 63.5: -106 (fair 102)
 - total under 63.5: -110 (fair -102)
 ## Florida @ Nebraska  2026-12-31T17:00:00Z
