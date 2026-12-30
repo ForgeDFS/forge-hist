@@ -1,4 +1,4 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-30 21:41 UTC: 12 games, 452 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-30 23:43 UTC: 12 games, 452 props
 
 ## Away Goals (5 Games) @ Home Goals (5 Games)  2026-12-30T21:06:00Z
 - moneyline home : -124 (fair -114)
@@ -6,24 +6,24 @@
 - total over 31.5: -116 (fair -107)
 - total under 31.5: -101 (fair 107)
 ## Buffalo Sabres @ Florida Panthers  2026-12-31T00:07:00Z
-- moneyline home : -181 (fair -169)
-- moneyline away : 162 (fair 169)
-- spread home -1.5: 140 (fair 147)
-- spread away 1.5: -159 (fair -147)
-- total over 6.5: -108 (fair -102)
-- total under 6.5: -104 (fair 102)
+- moneyline home : -186 (fair -173)
+- moneyline away : 166 (fair 173)
+- spread home -1.5: 138 (fair 145)
+- spread away 1.5: -156 (fair -145)
+- total over 6.5: -111 (fair -105)
+- total under 6.5: -101 (fair 105)
 ## Edmonton Oilers @ Boston Bruins  2026-12-31T00:37:00Z
-- moneyline home : 118 (fair 124)
-- moneyline away : -131 (fair -124)
-- spread home 1.5: -217 (fair -197)
-- spread away -1.5: 188 (fair 197)
+- moneyline home : 120 (fair 126)
+- moneyline away : -133 (fair -126)
+- spread home 1.5: -215 (fair -196)
+- spread away -1.5: 187 (fair 196)
 - total over 6.5: 105 (fair 111)
 - total under 6.5: -118 (fair -111)
 ## Seattle Kraken @ Vancouver Canucks  2026-12-31T02:37:00Z
-- moneyline home : 103 (fair 108)
-- moneyline away : -113 (fair -108)
-- spread home 1.5: -247 (fair -222)
-- spread away -1.5: 212 (fair 222)
+- moneyline home : 106 (fair 111)
+- moneyline away : -117 (fair -111)
+- spread home 1.5: -241 (fair -217)
+- spread away -1.5: 207 (fair 217)
 - total over 6.5: -108 (fair -102)
 - total under 6.5: -104 (fair 102)
 ## Toronto Maple Leafs @ Los Angeles Kings  2026-12-31T03:07:00Z
@@ -34,6 +34,12 @@
 - total over 6.5: 103 (fair 109)
 - total under 6.5: -116 (fair -109)
 ## Montreal Canadiens @ Tampa Bay Lightning  2026-12-31T19:07:00Z
+- moneyline home : -108 (fair -103)
+- moneyline away : -102 (fair 103)
+- spread home -1.5: 227 (fair 238)
+- spread away 1.5: -267 (fair -238)
+- total over 5.5: -102 (fair 105)
+- total under 5.5: -112 (fair -105)
 ## Pittsburgh Penguins @ Ottawa Senators  2026-12-31T19:07:00Z
 - moneyline home : -198 (fair -183)
 - moneyline away : 176 (fair 183)
