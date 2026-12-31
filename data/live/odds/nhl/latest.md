@@ -1,12 +1,5 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-31 21:55 UTC: 7 games, 358 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-31 23:42 UTC: 6 games, 240 props
 
-## Colorado Avalanche @ Utah Mammoth  2026-12-31T23:24:00Z
-- moneyline home : 118 (fair 124)
-- moneyline away : -131 (fair -124)
-- spread home 1.5: -221 (fair -200)
-- spread away -1.5: 191 (fair 200)
-- total over 6.5: -114 (fair -108)
-- total under 6.5: 102 (fair 108)
 ## Winnipeg Jets @ Calgary Flames  2027-01-01T01:07:00Z
 - moneyline home : 121 (fair 127)
 - moneyline away : -134 (fair -127)
@@ -16,11 +9,11 @@
 - total under 6.5: -118 (fair -111)
 ## New York Rangers @ Dallas Stars  2027-01-01T02:07:00Z
 - moneyline home : -131 (fair -124)
-- moneyline away : 119 (fair 124)
-- spread home -1.5: 183 (fair 192)
-- spread away 1.5: -211 (fair -192)
-- total over 6.0: -108 (fair -102)
-- total under 6.0: -104 (fair 102)
+- moneyline away : 118 (fair 124)
+- spread home -1.5: 184 (fair 193)
+- spread away 1.5: -212 (fair -193)
+- total over 6.0: -109 (fair -103)
+- total under 6.0: -103 (fair 103)
 ## Florida Panthers @ Nashville Predators  2027-01-01T19:07:00Z
 - moneyline home : 111 (fair 116)
 - moneyline away : -123 (fair -116)
@@ -35,13 +28,6 @@
 - spread away -1.5: 170 (fair 178)
 - total over 6.0: -115 (fair -107)
 - total under 6.0: 100 (fair 107)
-## Philadelphia Flyers @ San Jose Sharks  2027-01-01T21:07:00Z
-- moneyline home : -105 (fair 100)
-- moneyline away : -105 (fair 100)
-- spread home -1.5: 228 (fair 241)
-- spread away 1.5: -275 (fair -241)
-- total over 6.0: -117 (fair -110)
-- total under 6.0: 104 (fair 110)
 ## New Jersey Devils @ Anaheim Ducks  2027-01-01T21:07:00Z
 - moneyline home : 128 (fair 133)
 - moneyline away : -141 (fair -133)
@@ -49,3 +35,10 @@
 - spread away -1.5: 168 (fair 177)
 - total over 6.5: -128 (fair -118)
 - total under 6.5: 111 (fair 118)
+## Philadelphia Flyers @ San Jose Sharks  2027-01-01T21:07:00Z
+- moneyline home : -105 (fair 100)
+- moneyline away : -105 (fair 100)
+- spread home -1.5: 228 (fair 241)
+- spread away 1.5: -275 (fair -241)
+- total over 6.0: -117 (fair -110)
+- total under 6.0: 104 (fair 110)

@@ -1,12 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-31 21:55 UTC: 8 games, 76 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-31 23:42 UTC: 8 games, 76 props
 
 ## Baylor @ Missouri  2027-01-01T00:30:00Z
-- moneyline home : -156 (fair -146)
-- moneyline away : 140 (fair 146)
-- spread home -3.5: 102 (fair 108)
-- spread away 3.5: -115 (fair -108)
-- total over 46.0: -115 (fair -106)
-- total under 46.0: -101 (fair 106)
+- moneyline home : -163 (fair -153)
+- moneyline away : 147 (fair 153)
+- spread home -3.5: -103 (fair 103)
+- spread away 3.5: -109 (fair -103)
+- total over 46.0: -112 (fair -103)
+- total under 46.0: -105 (fair 103)
 ## Iowa @ Notre Dame  2027-01-01T17:00:00Z
 - moneyline home : -384 (fair -326)
 - moneyline away : 311 (fair 326)
@@ -26,8 +26,8 @@
 - moneyline away : -169 (fair -156)
 - spread home 3.5: -109 (fair -102)
 - spread away -3.5: -105 (fair 102)
-- total over 44.0: -107 (fair 101)
-- total under 44.0: -109 (fair -101)
+- total over 44.0: -105 (fair 103)
+- total under 44.0: -111 (fair -103)
 ## Oklahoma @ Wisconsin  2027-01-02T17:00:00Z
 - moneyline home : 114 (fair 120)
 - moneyline away : -128 (fair -120)
