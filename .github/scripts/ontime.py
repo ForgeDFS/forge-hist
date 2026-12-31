@@ -25,10 +25,17 @@ def lab_dispatch(sport):
     r = urllib.request.Request('https://api.github.com/repos/ForgeDFS/forge-hist/actions/workflows/news.yml/dispatches', data=json.dumps(dict(ref='main', inputs=dict(sport=sport))).encode(), method='POST',
                                headers={'Authorization': f'Bearer {LAB_TOK}', 'Accept': 'application/vnd.github+json', 'User-Agent': 'forge-ontime'})
     urllib.request.urlopen(r, timeout=30).read()
-def start_check():   # (2026-12-16) lockcheck.yml in THIS repo; forge-os pulse.yml is refused by GitHub (billing), so no check it started ever ran
-    r = urllib.request.Request('https://api.github.com/repos/ForgeDFS/forge-hist/actions/workflows/lockcheck.yml/dispatches', data=json.dumps(dict(ref='main')).encode(), method='POST',
+def start_check(**inp):   # (2026-12-16) lockcheck.yml in THIS repo; forge-os pulse.yml is refused by GitHub (billing), so no check it started ever ran
+    r = urllib.request.Request('https://api.github.com/repos/ForgeDFS/forge-hist/actions/workflows/lockcheck.yml/dispatches', data=json.dumps(dict(ref='main', **(dict(inputs=inp) if inp else {}))).encode(), method='POST',
                                headers={'Authorization': f'Bearer {LAB_TOK}', 'Accept': 'application/vnd.github+json', 'User-Agent': 'forge-ontime'})
     urllib.request.urlopen(r, timeout=30).read()
+HOLD = [None]
+def hold(aims, at, t):
+    # (2026-12-31) research runs filled GitHub's machines and the checks waited: with the first check of an NBA night (90 min before the tip) one machine is taken for the FanDuel
+    # updates before every tipoff of the next 340 min (lockcheck.yml fd_hold). At most one start in 5 hours; without a FanDuel NBA slate that job ends at once.
+    if not any(a['at'] == at and a.get('sport') == 'nba' and a.get('check') == 'T-90m' for a in aims) or (HOLD[0] and (t - HOLD[0]).total_seconds() < 5 * 3600): return
+    try: start_check(fd_hold='1'); HOLD[0] = t; print(t.strftime('%H:%M:%SZ'), 'machine kept for the FanDuel updates')
+    except Exception as e: print('hold failed:', str(e)[:100])
 def inbox_watch():
     # (2026-11-25, one source of truth) a new entries upload from Drew (forge-os inbox/dkentries) starts the public news/fill job within ~1 min
     if time.time() - LAST['inbox'] < 60: return
@@ -91,7 +98,7 @@ while now() < end:
         if 0 <= lag <= 10:   # its time has come (allow up to 10 min, e.g. right after a restart)
             try: start_check(); print(t.strftime('%H:%M:%SZ'), 'started lock check for', at)
             except Exception as e: print('dispatch failed:', at, e); continue
-            fired.add(at)
+            fired.add(at); hold(aims, at, t)
         elif lag > 10: fired.add(at)
     nxt = [ts(a) for a in due if a not in fired and ts(a) > now()]
     time.sleep(max(5, min(60, ((min(nxt) - now()).total_seconds() if nxt else 60))))   # 60 s max: the news watcher polls every 3 min inside it
