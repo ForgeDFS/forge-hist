@@ -1,17 +1,17 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-31 01:07 UTC: 11 games, 76 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-31 03:10 UTC: 11 games, 76 props
 
 ## Florida @ Nebraska  2026-12-31T17:00:00Z
-- moneyline home : 114 (fair 120)
-- moneyline away : -128 (fair -120)
-- spread home 2.5: -109 (fair -102)
-- spread away -2.5: -105 (fair 102)
-- total over 47.0: -106 (fair 102)
-- total under 47.0: -110 (fair -102)
+- moneyline home : 119 (fair 125)
+- moneyline away : -134 (fair -125)
+- spread home 2.5: -103 (fair 104)
+- spread away -2.5: -111 (fair -104)
+- total over 47.0: -107 (fair 101)
+- total under 47.0: -109 (fair -101)
 ## SMU @ UCLA  2026-12-31T19:00:00Z
-- moneyline home : -324 (fair -276)
-- moneyline away : 261 (fair 276)
-- spread home -9.0: -107 (fair 101)
-- spread away 9.0: -109 (fair -101)
+- moneyline home : -329 (fair -279)
+- moneyline away : 264 (fair 279)
+- spread home -9.0: -110 (fair -102)
+- spread away 9.0: -106 (fair 102)
 - total over 49.0: -107 (fair 102)
 - total under 49.0: -111 (fair -102)
 ## USC @ Mississippi  2026-12-31T20:45:00Z
@@ -43,12 +43,12 @@
 - total over 49.5: -115 (fair -106)
 - total under 49.5: -102 (fair 106)
 ## Texas @ Wake Forest  2027-01-02T01:00:00Z
-- moneyline home : 146 (fair 154)
-- moneyline away : -166 (fair -154)
-- spread home 3.5: -112 (fair -104)
-- spread away -3.5: -103 (fair 104)
-- total over 44.5: 101 (fair 109)
-- total under 44.5: -118 (fair -109)
+- moneyline home : 148 (fair 156)
+- moneyline away : -169 (fair -156)
+- spread home 3.5: -109 (fair -102)
+- spread away -3.5: -105 (fair 102)
+- total over 44.0: -107 (fair 101)
+- total under 44.0: -109 (fair -101)
 ## Oklahoma @ Wisconsin  2027-01-02T17:00:00Z
 - moneyline home : 125 (fair 132)
 - moneyline away : -142 (fair -132)
