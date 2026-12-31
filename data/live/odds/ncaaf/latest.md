@@ -1,26 +1,19 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-31 17:57 UTC: 10 games, 76 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-31 19:56 UTC: 9 games, 76 props
 
-## SMU @ UCLA  2026-12-31T19:00:00Z
-- moneyline home : -355 (fair -298)
-- moneyline away : 282 (fair 298)
-- spread home -10.0: -110 (fair -102)
-- spread away 10.0: -106 (fair 102)
-- total over 49.0: -106 (fair 103)
-- total under 49.0: -112 (fair -103)
 ## USC @ Mississippi  2026-12-31T20:45:00Z
-- moneyline home : -273 (fair -247)
-- moneyline away : 237 (fair 247)
-- spread home -7.5: -108 (fair -102)
-- spread away 7.5: -104 (fair 102)
-- total over 69.5: -108 (fair 100)
-- total under 69.5: -108 (fair 100)
+- moneyline home : -275 (fair -249)
+- moneyline away : 239 (fair 249)
+- spread home -7.5: -110 (fair -104)
+- spread away 7.5: -102 (fair 104)
+- total over 70.5: -109 (fair -101)
+- total under 70.5: -107 (fair 101)
 ## Baylor @ Missouri  2027-01-01T00:30:00Z
-- moneyline home : -146 (fair -138)
-- moneyline away : 132 (fair 138)
-- spread home -3.0: -103 (fair 103)
-- spread away 3.0: -110 (fair -103)
-- total over 44.5: -114 (fair -105)
-- total under 44.5: -102 (fair 105)
+- moneyline home : -171 (fair -160)
+- moneyline away : 154 (fair 160)
+- spread home -3.5: -110 (fair -104)
+- spread away 3.5: -102 (fair 104)
+- total over 46.0: -115 (fair -106)
+- total under 46.0: -101 (fair 106)
 ## Iowa @ Notre Dame  2027-01-01T17:00:00Z
 - moneyline home : -390 (fair -330)
 - moneyline away : 315 (fair 330)
@@ -57,10 +50,10 @@
 - total over 56.0: -105 (fair 104)
 - total under 56.0: -114 (fair -104)
 ## Ohio @ North Dakota State  2027-01-02T21:30:00Z
-- moneyline home : -406 (fair -333)
-- moneyline away : 315 (fair 333)
-- spread home -10.5: 100 (fair 108)
-- spread away 10.5: -117 (fair -108)
+- moneyline home : -412 (fair -338)
+- moneyline away : 320 (fair 338)
+- spread home -10.5: -102 (fair 106)
+- spread away 10.5: -115 (fair -106)
 - total over 44.5: -108 (fair 101)
 - total under 44.5: -110 (fair -101)
 ## Iowa State @ LSU  2027-01-03T00:30:00Z
