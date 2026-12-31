@@ -1,26 +1,26 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-31 09:32 UTC: 11 games, 76 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-31 12:20 UTC: 11 games, 76 props
 
 ## Florida @ Nebraska  2026-12-31T17:00:00Z
-- moneyline home : 112 (fair 119)
-- moneyline away : -127 (fair -119)
-- spread home 2.5: -110 (fair -103)
-- spread away -2.5: -104 (fair 103)
-- total over 47.0: -111 (fair -103)
-- total under 47.0: -105 (fair 103)
+- moneyline home : 114 (fair 121)
+- moneyline away : -129 (fair -121)
+- spread home 2.5: -109 (fair -102)
+- spread away -2.5: -105 (fair 102)
+- total over 47.0: -109 (fair -101)
+- total under 47.0: -107 (fair 101)
 ## SMU @ UCLA  2026-12-31T19:00:00Z
 - moneyline home : -365 (fair -305)
 - moneyline away : 289 (fair 305)
-- spread home -10.0: -116 (fair -107)
-- spread away 10.0: -101 (fair 107)
-- total over 49.0: -110 (fair -101)
-- total under 49.0: -108 (fair 101)
+- spread home -10.0: -115 (fair -106)
+- spread away 10.0: -102 (fair 106)
+- total over 49.0: -106 (fair 103)
+- total under 49.0: -112 (fair -103)
 ## USC @ Mississippi  2026-12-31T20:45:00Z
 - moneyline home : -183 (fair -168)
 - moneyline away : 160 (fair 168)
 - spread home -3.5: -109 (fair -102)
 - spread away 3.5: -105 (fair 102)
-- total over 68.5: -116 (fair -107)
-- total under 68.5: -101 (fair 107)
+- total over 68.5: -118 (fair -109)
+- total under 68.5: 101 (fair 109)
 ## Baylor @ Missouri  2027-01-01T00:30:00Z
 - moneyline home : -143 (fair -134)
 - moneyline away : 127 (fair 134)
@@ -50,10 +50,10 @@
 - total over 44.0: -107 (fair 101)
 - total under 44.0: -109 (fair -101)
 ## Oklahoma @ Wisconsin  2027-01-02T17:00:00Z
-- moneyline home : 125 (fair 132)
-- moneyline away : -142 (fair -132)
-- spread home 2.5: -101 (fair 106)
-- spread away -2.5: -113 (fair -106)
+- moneyline home : 124 (fair 131)
+- moneyline away : -140 (fair -131)
+- spread home 2.5: -102 (fair 105)
+- spread away -2.5: -112 (fair -105)
 - total over 38.5: -105 (fair 103)
 - total under 38.5: -111 (fair -103)
 ## Memphis @ Louisiana Tech  2027-01-02T20:30:00Z
