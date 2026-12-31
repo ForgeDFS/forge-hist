@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-31 07:42 UTC: 11 games, 76 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-31 09:32 UTC: 11 games, 76 props
 
 ## Florida @ Nebraska  2026-12-31T17:00:00Z
 - moneyline home : 112 (fair 119)

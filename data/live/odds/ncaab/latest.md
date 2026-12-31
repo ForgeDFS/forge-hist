@@ -1,4 +1,4 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2026-12-31 07:42 UTC: 28 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2026-12-31 09:32 UTC: 28 games, 0 props
 
 ## Troy @ Appalachian State  2026-12-31T18:00:00Z
 - moneyline home : -459 (fair -378)
@@ -21,20 +21,6 @@
 - spread away 7.0: -109 (fair -101)
 - total over 150.0: -105 (fair 104)
 - total under 150.0: -115 (fair -104)
-## North Carolina A&T @ Elon  2026-12-31T19:00:00Z
-- moneyline home : -278 (fair -243)
-- moneyline away : 230 (fair 243)
-- spread home -6.5: -106 (fair 102)
-- spread away 6.5: -110 (fair -102)
-- total over 146.0: -110 (fair 100)
-- total under 146.0: -110 (fair 100)
-## Arkansas State @ James Madison  2026-12-31T19:00:00Z
-- moneyline home : -155 (fair -141)
-- moneyline away : 132 (fair 141)
-- spread home -3.5: 100 (fair 108)
-- spread away 3.5: -117 (fair -108)
-- total over 163.0: -108 (fair 102)
-- total under 163.0: -112 (fair -102)
 ## Campbell @ NC Wilmington  2026-12-31T19:00:00Z
 - moneyline home : -381 (fair -322)
 - moneyline away : 306 (fair 322)
@@ -49,20 +35,27 @@
 - spread away 13.5: -111 (fair -103)
 - total over 140.0: -111 (fair -101)
 - total under 140.0: -109 (fair 101)
+## North Carolina A&T @ Elon  2026-12-31T19:00:00Z
+- moneyline home : -278 (fair -243)
+- moneyline away : 230 (fair 243)
+- spread home -6.5: -106 (fair 102)
+- spread away 6.5: -110 (fair -102)
+- total over 146.0: -110 (fair 100)
+- total under 146.0: -110 (fair 100)
 ## Drexel @ William & Mary  2026-12-31T19:00:00Z
-- moneyline home : -519 (fair -419)
-- moneyline away : 400 (fair 419)
-- spread home -9.5: -111 (fair -103)
-- spread away 9.5: -105 (fair 103)
-- total over 153.5: -115 (fair -104)
+- moneyline home : -504 (fair -409)
+- moneyline away : 390 (fair 409)
+- spread home -9.5: -108 (fair 100)
+- spread away 9.5: -108 (fair 100)
+- total over 153.5: -114 (fair -104)
 - total under 153.5: -106 (fair 104)
-## UL - Lafayette @ Georgia Southern  2026-12-31T20:00:00Z
-- moneyline home : -117 (fair -108)
-- moneyline away : 100 (fair 108)
-- spread home -1.5: -106 (fair 102)
-- spread away 1.5: -110 (fair -102)
-- total over 140.0: -111 (fair -101)
-- total under 140.0: -109 (fair 101)
+## Arkansas State @ James Madison  2026-12-31T19:00:00Z
+- moneyline home : -155 (fair -141)
+- moneyline away : 132 (fair 141)
+- spread home -3.5: 100 (fair 108)
+- spread away 3.5: -117 (fair -108)
+- total over 163.0: -108 (fair 102)
+- total under 163.0: -112 (fair -102)
 ## Louisiana Tech @ Coastal Carolina  2026-12-31T20:00:00Z
 - moneyline home : -101 (fair 107)
 - moneyline away : -116 (fair -107)
@@ -70,20 +63,13 @@
 - spread away -1.5: -105 (fair 103)
 - total over 135.5: -114 (fair -104)
 - total under 135.5: -106 (fair 104)
-## Northern Arizona @ Weber State  2026-12-31T21:00:00Z
-- moneyline home : 157 (fair 167)
-- moneyline away : -185 (fair -167)
-- spread home 4.0: -105 (fair 103)
-- spread away -4.0: -112 (fair -103)
-- total over 153.0: -110 (fair 100)
-- total under 153.0: -110 (fair 100)
-## Cal State Bakersfield @ Utah Valley  2026-12-31T21:00:00Z
-- moneyline home : -243 (fair -215)
-- moneyline away : 203 (fair 215)
-- spread home -5.5: -114 (fair -105)
-- spread away 5.5: -102 (fair 105)
-- total over 153.0: -105 (fair 105)
-- total under 153.0: -116 (fair -105)
+## UL - Lafayette @ Georgia Southern  2026-12-31T20:00:00Z
+- moneyline home : -117 (fair -108)
+- moneyline away : 100 (fair 108)
+- spread home -1.5: -106 (fair 102)
+- spread away 1.5: -110 (fair -102)
+- total over 140.0: -111 (fair -101)
+- total under 140.0: -109 (fair 101)
 ## South Alabama @ Marshall  2026-12-31T21:00:00Z
 - moneyline home : -395 (fair -332)
 - moneyline away : 316 (fair 332)
@@ -91,13 +77,6 @@
 - spread away 8.5: -106 (fair 102)
 - total over 145.5: -120 (fair -109)
 - total under 145.5: -101 (fair 109)
-## Florida International @ New Mexico State  2026-12-31T21:00:00Z
-- moneyline home : -139 (fair -127)
-- moneyline away : 119 (fair 127)
-- spread home -3.0: 101 (fair 108)
-- spread away 3.0: -117 (fair -108)
-- total over 153.5: -100 (fair 110)
-- total under 153.5: -121 (fair -110)
 ## Portland State @ Montana State  2026-12-31T21:00:00Z
 - moneyline home : -321 (fair -276)
 - moneyline away : 262 (fair 276)
@@ -105,6 +84,20 @@
 - spread away 7.0: 102 (fair 110)
 - total over 149.0: -121 (fair -110)
 - total under 149.0: -100 (fair 110)
+## Cal State Bakersfield @ Utah Valley  2026-12-31T21:00:00Z
+- moneyline home : -243 (fair -215)
+- moneyline away : 203 (fair 215)
+- spread home -5.5: -114 (fair -105)
+- spread away 5.5: -102 (fair 105)
+- total over 153.0: -105 (fair 105)
+- total under 153.0: -116 (fair -105)
+## Florida International @ New Mexico State  2026-12-31T21:00:00Z
+- moneyline home : -139 (fair -127)
+- moneyline away : 119 (fair 127)
+- spread home -3.0: 101 (fair 108)
+- spread away 3.0: -117 (fair -108)
+- total over 153.5: -100 (fair 110)
+- total under 153.5: -121 (fair -110)
 ## Northeastern @ College of Charleston  2026-12-31T21:00:00Z
 - moneyline home : -334 (fair -286)
 - moneyline away : 272 (fair 286)
@@ -112,6 +105,13 @@
 - spread away 7.5: -105 (fair 103)
 - total over 163.0: -109 (fair 101)
 - total under 163.0: -111 (fair -101)
+## Northern Arizona @ Weber State  2026-12-31T21:00:00Z
+- moneyline home : 151 (fair 161)
+- moneyline away : -178 (fair -161)
+- spread home 4.0: -108 (fair 100)
+- spread away -4.0: -108 (fair 100)
+- total over 153.0: -111 (fair -101)
+- total under 153.0: -109 (fair 101)
 ## SE Missouri State @ Eastern Illinois  2026-12-31T21:30:00Z
 - moneyline home : 152 (fair 162)
 - moneyline away : -179 (fair -162)
@@ -119,13 +119,6 @@
 - spread away -4.5: -104 (fair 104)
 - total over 141.0: -118 (fair -107)
 - total under 141.0: -103 (fair 107)
-## Southern Utah @ Eastern Washington  2026-12-31T22:00:00Z
-- moneyline home : -243 (fair -215)
-- moneyline away : 203 (fair 215)
-- spread home -6.0: -102 (fair 106)
-- spread away 6.0: -115 (fair -106)
-- total over 151.5: -115 (fair -104)
-- total under 151.5: -105 (fair 104)
 ## UC San Diego @ CS Fullerton  2026-12-31T22:00:00Z
 - moneyline home : -249 (fair -220)
 - moneyline away : 208 (fair 220)
@@ -140,6 +133,13 @@
 - spread away 1.5: -116 (fair -107)
 - total over 161.5: -109 (fair 101)
 - total under 161.5: -111 (fair -101)
+## Southern Utah @ Eastern Washington  2026-12-31T22:00:00Z
+- moneyline home : -242 (fair -214)
+- moneyline away : 202 (fair 214)
+- spread home -6.0: -101 (fair 106)
+- spread away 6.0: -115 (fair -106)
+- total over 151.5: -101 (fair 109)
+- total under 151.5: -120 (fair -109)
 ## Marquette @ Creighton  2026-12-31T22:00:00Z
 - moneyline home : -124 (fair -115)
 - moneyline away : 107 (fair 115)
@@ -169,10 +169,10 @@
 - total over 144.0: -108 (fair 102)
 - total under 144.0: -112 (fair -102)
 ## Cornell @ Gonzaga  2027-01-01T01:00:00Z
-- spread home -33.0: 100 (fair 108)
-- spread away 33.0: -117 (fair -108)
-- total over 167.0: -107 (fair 103)
-- total under 167.0: -113 (fair -103)
+- spread home -33.0: 101 (fair 109)
+- spread away 33.0: -118 (fair -109)
+- total over 167.0: -104 (fair 105)
+- total under 167.0: -116 (fair -105)
 ## North Texas @ Wichita State  2027-01-01T01:00:00Z
 - moneyline home : -518 (fair -418)
 - moneyline away : 399 (fair 418)
