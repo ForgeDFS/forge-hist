@@ -1,23 +1,11 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-31 19:56 UTC: 8 games, 472 props
+# NHL ([None]) Pinnacle no-vig, read 2026-12-31 21:55 UTC: 7 games, 358 props
 
-## Away Goals (8 Games) @ Home Goals (8 Games)  2026-12-31T19:06:00Z
-- moneyline home : -118 (fair -109)
-- moneyline away : 101 (fair 109)
-- total over 50.5: -103 (fair 105)
-- total under 50.5: -113 (fair -105)
-## St. Louis Blues @ Vegas Golden Knights  2026-12-31T20:07:00Z
-- moneyline home : -160 (fair -150)
-- moneyline away : 144 (fair 150)
-- spread home -1.5: 153 (fair 161)
-- spread away 1.5: -174 (fair -161)
-- total over 6.5: -117 (fair -110)
-- total under 6.5: 104 (fair 110)
 ## Colorado Avalanche @ Utah Mammoth  2026-12-31T23:24:00Z
-- moneyline home : 117 (fair 122)
-- moneyline away : -129 (fair -122)
-- spread home 1.5: -223 (fair -202)
-- spread away -1.5: 193 (fair 202)
-- total over 6.5: -115 (fair -108)
+- moneyline home : 118 (fair 124)
+- moneyline away : -131 (fair -124)
+- spread home 1.5: -221 (fair -200)
+- spread away -1.5: 191 (fair 200)
+- total over 6.5: -114 (fair -108)
 - total under 6.5: 102 (fair 108)
 ## Winnipeg Jets @ Calgary Flames  2027-01-01T01:07:00Z
 - moneyline home : 121 (fair 127)
@@ -35,11 +23,11 @@
 - total under 6.0: -104 (fair 102)
 ## Florida Panthers @ Nashville Predators  2027-01-01T19:07:00Z
 - moneyline home : 111 (fair 116)
-- moneyline away : -122 (fair -116)
-- spread home 1.5: -238 (fair -215)
-- spread away -1.5: 205 (fair 215)
-- total over 6.0: -110 (fair -103)
-- total under 6.0: -104 (fair 103)
+- moneyline away : -123 (fair -116)
+- spread home 1.5: -234 (fair -212)
+- spread away -1.5: 202 (fair 212)
+- total over 6.0: -111 (fair -104)
+- total under 6.0: -103 (fair 104)
 ## Boston Bruins @ Chicago Blackhawks  2027-01-01T20:07:00Z
 - moneyline home : 133 (fair 139)
 - moneyline away : -148 (fair -139)
@@ -47,6 +35,13 @@
 - spread away -1.5: 170 (fair 178)
 - total over 6.0: -115 (fair -107)
 - total under 6.0: 100 (fair 107)
+## Philadelphia Flyers @ San Jose Sharks  2027-01-01T21:07:00Z
+- moneyline home : -105 (fair 100)
+- moneyline away : -105 (fair 100)
+- spread home -1.5: 228 (fair 241)
+- spread away 1.5: -275 (fair -241)
+- total over 6.0: -117 (fair -110)
+- total under 6.0: 104 (fair 110)
 ## New Jersey Devils @ Anaheim Ducks  2027-01-01T21:07:00Z
 - moneyline home : 128 (fair 133)
 - moneyline away : -141 (fair -133)
