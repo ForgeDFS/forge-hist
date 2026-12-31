@@ -1,20 +1,19 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-30 23:43 UTC: 12 games, 76 props
+# NCAAF ([None]) Pinnacle no-vig, read 2026-12-31 01:07 UTC: 11 games, 76 props
 
-## Miami Florida @ Utah  2026-12-31T00:30:00Z
 ## Florida @ Nebraska  2026-12-31T17:00:00Z
-- moneyline home : 112 (fair 119)
-- moneyline away : -127 (fair -119)
-- spread home 2.5: -110 (fair -103)
-- spread away -2.5: -104 (fair 103)
+- moneyline home : 114 (fair 120)
+- moneyline away : -128 (fair -120)
+- spread home 2.5: -109 (fair -102)
+- spread away -2.5: -105 (fair 102)
 - total over 47.0: -106 (fair 102)
 - total under 47.0: -110 (fair -102)
 ## SMU @ UCLA  2026-12-31T19:00:00Z
-- moneyline home : -300 (fair -258)
-- moneyline away : 244 (fair 258)
-- spread home -7.5: -111 (fair -103)
-- spread away 7.5: -105 (fair 103)
-- total over 49.0: -108 (fair 101)
-- total under 49.0: -111 (fair -101)
+- moneyline home : -324 (fair -276)
+- moneyline away : 261 (fair 276)
+- spread home -9.0: -107 (fair 101)
+- spread away 9.0: -109 (fair -101)
+- total over 49.0: -107 (fair 102)
+- total under 49.0: -111 (fair -102)
 ## USC @ Mississippi  2026-12-31T20:45:00Z
 - moneyline home : -177 (fair -163)
 - moneyline away : 155 (fair 163)
