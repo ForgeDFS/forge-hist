@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2027-01-01 01:46 UTC: 7 games, 76 props
+# NCAAF ([None]) Pinnacle no-vig, read 2027-01-01 03:56 UTC: 7 games, 76 props
 
 ## Iowa @ Notre Dame  2027-01-01T17:00:00Z
 - moneyline home : -384 (fair -326)
