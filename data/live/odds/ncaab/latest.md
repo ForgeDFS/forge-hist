@@ -1,33 +1,12 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2027-01-01 16:26 UTC: 12 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2027-01-01 16:48 UTC: 12 games, 0 props
 
 ## Niagara @ Sacred Heart  2027-01-01T19:00:00Z
-- moneyline home : -228 (fair -202)
-- moneyline away : 191 (fair 202)
-- spread home -6.0: -101 (fair 107)
-- spread away 6.0: -116 (fair -107)
+- moneyline home : -232 (fair -206)
+- moneyline away : 195 (fair 206)
+- spread home -6.0: -102 (fair 105)
+- spread away 6.0: -114 (fair -105)
 - total over 154.0: -107 (fair 103)
 - total under 154.0: -113 (fair -103)
-## Gardner Webb @ Winthrop  2027-01-01T19:00:00Z
-- moneyline home : -252 (fair -222)
-- moneyline away : 210 (fair 222)
-- spread home -5.5: -116 (fair -107)
-- spread away 5.5: -100 (fair 107)
-- total over 157.5: -107 (fair 103)
-- total under 157.5: -113 (fair -103)
-## Merrimack @ Manhattan  2027-01-01T19:00:00Z
-- moneyline home : 152 (fair 162)
-- moneyline away : -179 (fair -162)
-- spread home 4.0: -108 (fair 100)
-- spread away -4.0: -108 (fair 100)
-- total over 134.5: -105 (fair 104)
-- total under 134.5: -115 (fair -104)
-## Canisius @ Marist  2027-01-01T19:00:00Z
-- moneyline home : -880 (fair -639)
-- moneyline away : 612 (fair 639)
-- spread home -13.5: -103 (fair 105)
-- spread away 13.5: -113 (fair -105)
-- total over 131.0: -111 (fair -101)
-- total under 131.0: -109 (fair 101)
 ## St. Peter's @ Quinnipiac  2027-01-01T19:00:00Z
 - moneyline home : -164 (fair -149)
 - moneyline away : 140 (fair 149)
@@ -35,6 +14,13 @@
 - spread away 3.5: -109 (fair -101)
 - total over 131.5: -101 (fair 109)
 - total under 131.5: -120 (fair -109)
+## Gardner Webb @ Winthrop  2027-01-01T19:00:00Z
+- moneyline home : -252 (fair -222)
+- moneyline away : 210 (fair 222)
+- spread home -5.5: -115 (fair -106)
+- spread away 5.5: -102 (fair 106)
+- total over 155.0: -111 (fair -101)
+- total under 155.0: -109 (fair 101)
 ## NC Asheville @ USC Upstate  2027-01-01T19:00:00Z
 - moneyline home : -107 (fair 101)
 - moneyline away : -109 (fair -101)
@@ -42,6 +28,20 @@
 - spread away 1.0: -114 (fair -105)
 - total over 144.5: -107 (fair 103)
 - total under 144.5: -113 (fair -103)
+## Canisius @ Marist  2027-01-01T19:00:00Z
+- moneyline home : -880 (fair -639)
+- moneyline away : 612 (fair 639)
+- spread home -13.5: -103 (fair 105)
+- spread away 13.5: -113 (fair -105)
+- total over 131.0: -111 (fair -101)
+- total under 131.0: -109 (fair 101)
+## Merrimack @ Manhattan  2027-01-01T19:00:00Z
+- moneyline home : 151 (fair 161)
+- moneyline away : -178 (fair -161)
+- spread home 4.0: -109 (fair -101)
+- spread away -4.0: -107 (fair 101)
+- total over 133.5: -111 (fair -101)
+- total under 133.5: -109 (fair 101)
 ## Iona @ Siena  2027-01-01T20:00:00Z
 - moneyline home : -353 (fair -301)
 - moneyline away : 286 (fair 301)
@@ -49,13 +49,6 @@
 - spread away 8.0: -106 (fair 102)
 - total over 164.5: -113 (fair -103)
 - total under 164.5: -107 (fair 103)
-## Drake @ Murray State  2027-01-01T21:00:00Z
-- moneyline home : -1910 (fair -1077)
-- moneyline away : 1033 (fair 1077)
-- spread home -16.0: -112 (fair -104)
-- spread away 16.0: -104 (fair 104)
-- total over 156.0: -105 (fair 104)
-- total under 156.0: -115 (fair -104)
 ## Presbyterian @ Radford  2027-01-01T21:00:00Z
 - moneyline home : -129 (fair -118)
 - moneyline away : 110 (fair 118)
@@ -63,6 +56,20 @@
 - spread away 2.0: -110 (fair -102)
 - total over 139.0: -118 (fair -107)
 - total under 139.0: -103 (fair 107)
+## Drake @ Murray State  2027-01-01T21:00:00Z
+- moneyline home : -1910 (fair -1077)
+- moneyline away : 1033 (fair 1077)
+- spread home -16.0: -112 (fair -104)
+- spread away 16.0: -104 (fair 104)
+- total over 156.0: -105 (fair 104)
+- total under 156.0: -115 (fair -104)
+## Charleston Southern @ Longwood  2027-01-01T22:00:00Z
+- moneyline home : -183 (fair -165)
+- moneyline away : 155 (fair 165)
+- spread home -4.0: -111 (fair -103)
+- spread away 4.0: -105 (fair 103)
+- total over 162.0: -114 (fair -103)
+- total under 162.0: -107 (fair 103)
 ## Illinois Chicago @ Belmont  2027-01-01T22:00:00Z
 - moneyline home : 108 (fair 116)
 - moneyline away : -126 (fair -116)
@@ -70,13 +77,6 @@
 - spread away -2.0: -103 (fair 105)
 - total over 135.0: -109 (fair 101)
 - total under 135.0: -111 (fair -101)
-## Charleston Southern @ Longwood  2027-01-01T22:00:00Z
-- moneyline home : -181 (fair -164)
-- moneyline away : 154 (fair 164)
-- spread home -4.0: -110 (fair -102)
-- spread away 4.0: -106 (fair 102)
-- total over 162.0: -100 (fair 110)
-- total under 162.0: -121 (fair -110)
 ## Fairfield @ Rider  2027-01-02T00:00:00Z
 - moneyline home : 382 (fair 401)
 - moneyline away : -492 (fair -401)
