@@ -1,9 +1,65 @@
 {
- "read_utc": "2027-01-01 18:56",
+ "read_utc": "2027-01-01 20:56",
  "league": [
   null
  ],
  "games": [
+  {
+   "away": "Oklahoma",
+   "home": "Wisconsin",
+   "start": "2027-01-02T17:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": 106,
+     "fair_prob": 0.4718,
+     "fair_american": 112
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": -119,
+     "fair_prob": 0.5282,
+     "fair_american": -112
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": 2.5,
+     "american": -116,
+     "fair_prob": 0.5203,
+     "fair_american": -108
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": -2.5,
+     "american": 102,
+     "fair_prob": 0.4797,
+     "fair_american": 108
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 38.0,
+     "american": -107,
+     "fair_prob": 0.4978,
+     "fair_american": 101
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 38.0,
+     "american": -109,
+     "fair_prob": 0.5022,
+     "fair_american": -101
+    }
+   ],
+   "props": []
+  },
   {
    "away": "Iowa State",
    "home": "LSU",
@@ -61,60 +117,313 @@
    "props": []
   },
   {
-   "away": "Ohio",
-   "home": "North Dakota State",
-   "start": "2027-01-02T21:30:00Z",
+   "away": "Texas",
+   "home": "Wake Forest",
+   "start": "2027-01-02T21:00:00Z",
    "lines": [
     {
      "type": "moneyline",
      "side": "home",
      "points": null,
-     "american": -410,
-     "fair_prob": 0.7711,
-     "fair_american": -337
+     "american": 144,
+     "fair_prob": 0.3981,
+     "fair_american": 151
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
-     "american": 319,
-     "fair_prob": 0.2289,
-     "fair_american": 337
+     "american": -163,
+     "fair_prob": 0.6019,
+     "fair_american": -151
     },
     {
      "type": "spread",
      "side": "home",
-     "points": -10.5,
+     "points": 3.0,
+     "american": -105,
+     "fair_prob": 0.4955,
+     "fair_american": 102
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": -3.0,
+     "american": -109,
+     "fair_prob": 0.5045,
+     "fair_american": -102
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 49.5,
      "american": -101,
      "fair_prob": 0.4834,
      "fair_american": 107
     },
     {
-     "type": "spread",
-     "side": "away",
-     "points": 10.5,
+     "type": "total",
+     "side": "under",
+     "points": 49.5,
      "american": -116,
      "fair_prob": 0.5166,
      "fair_american": -107
+    }
+   ],
+   "props": [
+    {
+     "desc": "Cam Coleman Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Over",
+     "points": 36.5,
+     "american": -114,
+     "fair_prob": 0.5,
+     "fair_american": 100
     },
     {
-     "type": "total",
-     "side": "over",
-     "points": 44.0,
-     "american": -105,
-     "fair_prob": 0.4912,
+     "desc": "Cam Coleman Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Under",
+     "points": 36.5,
+     "american": -114,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "desc": "Arch Manning Total Rushing Yards",
+     "units": "Rushing Yards",
+     "outcome": "Over",
+     "points": 19.5,
+     "american": -118,
+     "fair_prob": 0.5061,
+     "fair_american": -102
+    },
+    {
+     "desc": "Arch Manning Total Rushing Yards",
+     "units": "Rushing Yards",
+     "outcome": "Under",
+     "points": 19.5,
+     "american": -112,
+     "fair_prob": 0.4939,
+     "fair_american": 102
+    },
+    {
+     "desc": "Arch Manning Total Touchdown Passes",
+     "units": "Touchdown Passes",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -108,
+     "fair_prob": 0.4858,
+     "fair_american": 106
+    },
+    {
+     "desc": "Arch Manning Total Touchdown Passes",
+     "units": "Touchdown Passes",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": -122,
+     "fair_prob": 0.5142,
+     "fair_american": -106
+    },
+    {
+     "desc": "Deuce Lawrence Total Rushing Yards",
+     "units": "Rushing Yards",
+     "outcome": "Over",
+     "points": 48.5,
+     "american": -114,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "desc": "Deuce Lawrence Total Rushing Yards",
+     "units": "Rushing Yards",
+     "outcome": "Under",
+     "points": 48.5,
+     "american": -114,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "desc": "Derrek Cooper Total Rushing Yards",
+     "units": "Rushing Yards",
+     "outcome": "Over",
+     "points": 58.5,
+     "american": -142,
+     "fair_prob": 0.5485,
+     "fair_american": -121
+    },
+    {
+     "desc": "Derrek Cooper Total Rushing Yards",
+     "units": "Rushing Yards",
+     "outcome": "Under",
+     "points": 58.5,
+     "american": 107,
+     "fair_prob": 0.4515,
+     "fair_american": 121
+    },
+    {
+     "desc": "Carlos Hernandez Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Over",
+     "points": 92.5,
+     "american": -114,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "desc": "Carlos Hernandez Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Under",
+     "points": 92.5,
+     "american": -114,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "desc": "Ryan Wingo Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Over",
+     "points": 68.5,
+     "american": -114,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "desc": "Ryan Wingo Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Under",
+     "points": 68.5,
+     "american": -114,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "desc": "Emmett Mosley Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Over",
+     "points": 44.5,
+     "american": -114,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "desc": "Emmett Mosley Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Under",
+     "points": 44.5,
+     "american": -114,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "desc": "Deuce Lawrence Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Over",
+     "points": 14.5,
+     "american": -118,
+     "fair_prob": 0.5061,
+     "fair_american": -102
+    },
+    {
+     "desc": "Deuce Lawrence Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Under",
+     "points": 14.5,
+     "american": -112,
+     "fair_prob": 0.4939,
+     "fair_american": 102
+    },
+    {
+     "desc": "Gio Lopez Total Touchdown Passes",
+     "units": "Touchdown Passes",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": 126,
+     "fair_prob": 0.4149,
+     "fair_american": 141
+    },
+    {
+     "desc": "Gio Lopez Total Touchdown Passes",
+     "units": "Touchdown Passes",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": -166,
+     "fair_prob": 0.5851,
+     "fair_american": -141
+    },
+    {
+     "desc": "Jack Foley Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Over",
+     "points": 32.5,
+     "american": -114,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "desc": "Jack Foley Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Under",
+     "points": 32.5,
+     "american": -114,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "desc": "Antonio Meeks Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Over",
+     "points": 22.5,
+     "american": -114,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "desc": "Antonio Meeks Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Under",
+     "points": 22.5,
+     "american": -114,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "desc": "Kam Shanks Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Over",
+     "points": 12.5,
+     "american": -110,
+     "fair_prob": 0.4899,
      "fair_american": 104
     },
     {
-     "type": "total",
-     "side": "under",
-     "points": 44.0,
-     "american": -113,
-     "fair_prob": 0.5088,
+     "desc": "Kam Shanks Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Under",
+     "points": 12.5,
+     "american": -120,
+     "fair_prob": 0.5101,
      "fair_american": -104
+    },
+    {
+     "desc": "Arch Manning Total Passing Yards",
+     "units": "Passing Yards",
+     "outcome": "Over",
+     "points": 237.5,
+     "american": -116,
+     "fair_prob": 0.502,
+     "fair_american": -101
+    },
+    {
+     "desc": "Arch Manning Total Passing Yards",
+     "units": "Passing Yards",
+     "outcome": "Under",
+     "points": 237.5,
+     "american": -114,
+     "fair_prob": 0.498,
+     "fair_american": 101
     }
-   ],
-   "props": []
+   ]
   },
   {
    "away": "Memphis",
@@ -141,33 +450,89 @@
      "type": "spread",
      "side": "home",
      "points": 10.5,
-     "american": 101,
-     "fair_prob": 0.4789,
-     "fair_american": 109
+     "american": -100,
+     "fair_prob": 0.4812,
+     "fair_american": 108
     },
     {
      "type": "spread",
      "side": "away",
      "points": -10.5,
-     "american": -118,
-     "fair_prob": 0.5211,
-     "fair_american": -109
+     "american": -117,
+     "fair_prob": 0.5188,
+     "fair_american": -108
     },
     {
      "type": "total",
      "side": "over",
      "points": 55.0,
-     "american": -106,
-     "fair_prob": 0.4934,
-     "fair_american": 103
+     "american": -107,
+     "fair_prob": 0.4956,
+     "fair_american": 102
     },
     {
      "type": "total",
      "side": "under",
      "points": 55.0,
-     "american": -112,
-     "fair_prob": 0.5066,
-     "fair_american": -103
+     "american": -111,
+     "fair_prob": 0.5044,
+     "fair_american": -102
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "Ohio",
+   "home": "North Dakota State",
+   "start": "2027-01-02T21:30:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -410,
+     "fair_prob": 0.7707,
+     "fair_american": -336
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 318,
+     "fair_prob": 0.2293,
+     "fair_american": 336
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -10.5,
+     "american": -100,
+     "fair_prob": 0.4821,
+     "fair_american": 107
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 10.5,
+     "american": -116,
+     "fair_prob": 0.5179,
+     "fair_american": -107
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 44.0,
+     "american": -104,
+     "fair_prob": 0.488,
+     "fair_american": 105
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 44.0,
+     "american": -115,
+     "fair_prob": 0.512,
+     "fair_american": -105
     }
    ],
    "props": []
@@ -181,249 +546,123 @@
      "type": "moneyline",
      "side": "home",
      "points": null,
-     "american": -897,
-     "fair_prob": 0.8776,
-     "fair_american": -717
+     "american": -1018,
+     "fair_prob": 0.8885,
+     "fair_american": -797
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
-     "american": 697,
-     "fair_prob": 0.1224,
-     "fair_american": 717
+     "american": 775,
+     "fair_prob": 0.1115,
+     "fair_american": 797
     },
     {
      "type": "spread",
      "side": "home",
      "points": -17.5,
-     "american": -112,
-     "fair_prob": 0.515,
-     "fair_american": -106
+     "american": -122,
+     "fair_prob": 0.5369,
+     "fair_american": -116
     },
     {
      "type": "spread",
      "side": "away",
      "points": 17.5,
-     "american": 101,
-     "fair_prob": 0.485,
-     "fair_american": 106
+     "american": 111,
+     "fair_prob": 0.4631,
+     "fair_american": 116
     },
     {
      "type": "total",
      "side": "over",
-     "points": 49.5,
-     "american": -110,
-     "fair_prob": 0.5068,
-     "fair_american": -103
+     "points": 48.5,
+     "american": -108,
+     "fair_prob": 0.5046,
+     "fair_american": -102
     },
     {
      "type": "total",
      "side": "under",
-     "points": 49.5,
+     "points": 48.5,
      "american": -104,
-     "fair_prob": 0.4932,
-     "fair_american": 103
+     "fair_prob": 0.4954,
+     "fair_american": 102
     }
    ],
    "props": [
     {
-     "desc": "Gunner Stockton Total Rushing Yards",
-     "units": "Rushing Yards",
+     "desc": "Lawson Luckie Total Receiving Yards",
+     "units": "Receiving Yards",
      "outcome": "Over",
-     "points": 23.5,
-     "american": -122,
-     "fair_prob": 0.5199,
-     "fair_american": -108
+     "points": 14.5,
+     "american": -112,
+     "fair_prob": 0.5,
+     "fair_american": 100
     },
     {
-     "desc": "Gunner Stockton Total Rushing Yards",
-     "units": "Rushing Yards",
+     "desc": "Lawson Luckie Total Receiving Yards",
+     "units": "Receiving Yards",
      "outcome": "Under",
-     "points": 23.5,
+     "points": 14.5,
+     "american": -112,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "desc": "Isiah Canion Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Over",
+     "points": 26.5,
      "american": -103,
      "fair_prob": 0.4801,
      "fair_american": 108
     },
     {
-     "desc": "London Humphreys Total Receiving Yards",
-     "units": "Receiving Yards",
-     "outcome": "Over",
-     "points": 12.5,
-     "american": -112,
-     "fair_prob": 0.5,
-     "fair_american": 100
-    },
-    {
-     "desc": "London Humphreys Total Receiving Yards",
+     "desc": "Isiah Canion Total Receiving Yards",
      "units": "Receiving Yards",
      "outcome": "Under",
-     "points": 12.5,
-     "american": -112,
-     "fair_prob": 0.5,
-     "fair_american": 100
+     "points": 26.5,
+     "american": -122,
+     "fair_prob": 0.5199,
+     "fair_american": -108
     },
     {
-     "desc": "LJ Martin Total Rushing Yards",
-     "units": "Rushing Yards",
+     "desc": "Gunner Stockton Total Passing Yards",
+     "units": "Passing Yards",
      "outcome": "Over",
-     "points": 47.5,
-     "american": -107,
-     "fair_prob": 0.4895,
-     "fair_american": 104
+     "points": 220.5,
+     "american": -110,
+     "fair_prob": 0.4958,
+     "fair_american": 102
     },
     {
-     "desc": "LJ Martin Total Rushing Yards",
-     "units": "Rushing Yards",
+     "desc": "Gunner Stockton Total Passing Yards",
+     "units": "Passing Yards",
      "outcome": "Under",
-     "points": 47.5,
-     "american": -117,
-     "fair_prob": 0.5105,
-     "fair_american": -104
-    },
-    {
-     "desc": "Dwight Phillips Total Rushing Yards",
-     "units": "Rushing Yards",
-     "outcome": "Over",
-     "points": 43.5,
-     "american": -113,
-     "fair_prob": 0.5021,
-     "fair_american": -101
-    },
-    {
-     "desc": "Dwight Phillips Total Rushing Yards",
-     "units": "Rushing Yards",
-     "outcome": "Under",
-     "points": 43.5,
-     "american": -111,
-     "fair_prob": 0.4979,
-     "fair_american": 101
-    },
-    {
-     "desc": "Jojo Phillips Total Receiving Yards",
-     "units": "Receiving Yards",
-     "outcome": "Over",
-     "points": 12.5,
-     "american": -115,
-     "fair_prob": 0.5063,
-     "fair_american": -103
-    },
-    {
-     "desc": "Jojo Phillips Total Receiving Yards",
-     "units": "Receiving Yards",
-     "outcome": "Under",
-     "points": 12.5,
-     "american": -109,
-     "fair_prob": 0.4937,
-     "fair_american": 103
-    },
-    {
-     "desc": "Talyn Taylor Total Receiving Yards",
-     "units": "Receiving Yards",
-     "outcome": "Over",
-     "points": 52.5,
-     "american": -118,
-     "fair_prob": 0.5127,
-     "fair_american": -105
-    },
-    {
-     "desc": "Talyn Taylor Total Receiving Yards",
-     "units": "Receiving Yards",
-     "outcome": "Under",
-     "points": 52.5,
-     "american": -106,
-     "fair_prob": 0.4873,
-     "fair_american": 105
+     "points": 220.5,
+     "american": -114,
+     "fair_prob": 0.5042,
+     "fair_american": -102
     },
     {
      "desc": "Kyler Kasper Total Receiving Yards",
      "units": "Receiving Yards",
      "outcome": "Over",
      "points": 40.5,
-     "american": -112,
-     "fair_prob": 0.5,
-     "fair_american": 100
+     "american": -114,
+     "fair_prob": 0.5042,
+     "fair_american": -102
     },
     {
      "desc": "Kyler Kasper Total Receiving Yards",
      "units": "Receiving Yards",
      "outcome": "Under",
      "points": 40.5,
-     "american": -112,
-     "fair_prob": 0.5,
-     "fair_american": 100
-    },
-    {
-     "desc": "Bear Bachmeier Total Rushing Yards",
-     "units": "Rushing Yards",
-     "outcome": "Over",
-     "points": 42.5,
-     "american": -115,
-     "fair_prob": 0.5063,
-     "fair_american": -103
-    },
-    {
-     "desc": "Bear Bachmeier Total Rushing Yards",
-     "units": "Rushing Yards",
-     "outcome": "Under",
-     "points": 42.5,
-     "american": -109,
-     "fair_prob": 0.4937,
-     "fair_american": 103
-    },
-    {
-     "desc": "Craig Dandridge Total Receiving Yards",
-     "units": "Receiving Yards",
-     "outcome": "Over",
-     "points": 35.5,
-     "american": -112,
-     "fair_prob": 0.5,
-     "fair_american": 100
-    },
-    {
-     "desc": "Craig Dandridge Total Receiving Yards",
-     "units": "Receiving Yards",
-     "outcome": "Under",
-     "points": 35.5,
-     "american": -112,
-     "fair_prob": 0.5,
-     "fair_american": 100
-    },
-    {
-     "desc": "Lawson Luckie Total Receiving Yards",
-     "units": "Receiving Yards",
-     "outcome": "Over",
-     "points": 14.5,
-     "american": -112,
-     "fair_prob": 0.5,
-     "fair_american": 100
-    },
-    {
-     "desc": "Lawson Luckie Total Receiving Yards",
-     "units": "Receiving Yards",
-     "outcome": "Under",
-     "points": 14.5,
-     "american": -112,
-     "fair_prob": 0.5,
-     "fair_american": 100
-    },
-    {
-     "desc": "Walker Lyons Total Receiving Yards",
-     "units": "Receiving Yards",
-     "outcome": "Over",
-     "points": 40.5,
-     "american": -112,
-     "fair_prob": 0.5,
-     "fair_american": 100
-    },
-    {
-     "desc": "Walker Lyons Total Receiving Yards",
-     "units": "Receiving Yards",
-     "outcome": "Under",
-     "points": 40.5,
-     "american": -112,
-     "fair_prob": 0.5,
-     "fair_american": 100
+     "american": -110,
+     "fair_prob": 0.4958,
+     "fair_american": 102
     },
     {
      "desc": "Bear Bachmeier Total Touchdown Passes",
@@ -444,58 +683,58 @@
      "fair_american": 165
     },
     {
-     "desc": "Gunner Stockton Total Passing Yards",
-     "units": "Passing Yards",
+     "desc": "Talyn Taylor Total Receiving Yards",
+     "units": "Receiving Yards",
      "outcome": "Over",
-     "points": 220.5,
+     "points": 52.5,
+     "american": -118,
+     "fair_prob": 0.5127,
+     "fair_american": -105
+    },
+    {
+     "desc": "Talyn Taylor Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Under",
+     "points": 52.5,
+     "american": -106,
+     "fair_prob": 0.4873,
+     "fair_american": 105
+    },
+    {
+     "desc": "LJ Martin Total Rushing Yards",
+     "units": "Rushing Yards",
+     "outcome": "Over",
+     "points": 49.5,
+     "american": -108,
+     "fair_prob": 0.4916,
+     "fair_american": 103
+    },
+    {
+     "desc": "LJ Martin Total Rushing Yards",
+     "units": "Rushing Yards",
+     "outcome": "Under",
+     "points": 49.5,
+     "american": -116,
+     "fair_prob": 0.5084,
+     "fair_american": -103
+    },
+    {
+     "desc": "Craig Dandridge Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Over",
+     "points": 35.5,
      "american": -112,
      "fair_prob": 0.5,
      "fair_american": 100
     },
     {
-     "desc": "Gunner Stockton Total Passing Yards",
-     "units": "Passing Yards",
+     "desc": "Craig Dandridge Total Receiving Yards",
+     "units": "Receiving Yards",
      "outcome": "Under",
-     "points": 220.5,
+     "points": 35.5,
      "american": -112,
      "fair_prob": 0.5,
      "fair_american": 100
-    },
-    {
-     "desc": "Gunner Stockton Total Touchdown Passes",
-     "units": "Touchdown Passes",
-     "outcome": "Over",
-     "points": 1.5,
-     "american": -143,
-     "fair_prob": 0.5574,
-     "fair_american": -126
-    },
-    {
-     "desc": "Gunner Stockton Total Touchdown Passes",
-     "units": "Touchdown Passes",
-     "outcome": "Under",
-     "points": 1.5,
-     "american": 114,
-     "fair_prob": 0.4426,
-     "fair_american": 126
-    },
-    {
-     "desc": "Isiah Canion Total Receiving Yards",
-     "units": "Receiving Yards",
-     "outcome": "Over",
-     "points": 26.5,
-     "american": 103,
-     "fair_prob": 0.4665,
-     "fair_american": 114
-    },
-    {
-     "desc": "Isiah Canion Total Receiving Yards",
-     "units": "Receiving Yards",
-     "outcome": "Under",
-     "points": 26.5,
-     "american": -129,
-     "fair_prob": 0.5335,
-     "fair_american": -114
     },
     {
      "desc": "Legend Glasker Total Receiving Yards",
@@ -520,18 +759,144 @@
      "units": "Passing Yards",
      "outcome": "Over",
      "points": 178.5,
-     "american": -130,
-     "fair_prob": 0.5343,
-     "fair_american": -115
+     "american": -124,
+     "fair_prob": 0.523,
+     "fair_american": -110
     },
     {
      "desc": "Bear Bachmeier Total Passing Yards",
      "units": "Passing Yards",
      "outcome": "Under",
      "points": 178.5,
-     "american": 103,
-     "fair_prob": 0.4657,
-     "fair_american": 115
+     "american": -102,
+     "fair_prob": 0.477,
+     "fair_american": 110
+    },
+    {
+     "desc": "Gunner Stockton Total Touchdown Passes",
+     "units": "Touchdown Passes",
+     "outcome": "Over",
+     "points": 1.5,
+     "american": -145,
+     "fair_prob": 0.5599,
+     "fair_american": -127
+    },
+    {
+     "desc": "Gunner Stockton Total Touchdown Passes",
+     "units": "Touchdown Passes",
+     "outcome": "Under",
+     "points": 1.5,
+     "american": 115,
+     "fair_prob": 0.4401,
+     "fair_american": 127
+    },
+    {
+     "desc": "Bear Bachmeier Total Rushing Yards",
+     "units": "Rushing Yards",
+     "outcome": "Over",
+     "points": 42.5,
+     "american": -138,
+     "fair_prob": 0.5491,
+     "fair_american": -122
+    },
+    {
+     "desc": "Bear Bachmeier Total Rushing Yards",
+     "units": "Rushing Yards",
+     "outcome": "Under",
+     "points": 42.5,
+     "american": 110,
+     "fair_prob": 0.4509,
+     "fair_american": 122
+    },
+    {
+     "desc": "London Humphreys Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Over",
+     "points": 12.5,
+     "american": -112,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "desc": "London Humphreys Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Under",
+     "points": 12.5,
+     "american": -112,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "desc": "Gunner Stockton Total Rushing Yards",
+     "units": "Rushing Yards",
+     "outcome": "Over",
+     "points": 23.5,
+     "american": -122,
+     "fair_prob": 0.5199,
+     "fair_american": -108
+    },
+    {
+     "desc": "Gunner Stockton Total Rushing Yards",
+     "units": "Rushing Yards",
+     "outcome": "Under",
+     "points": 23.5,
+     "american": -103,
+     "fair_prob": 0.4801,
+     "fair_american": 108
+    },
+    {
+     "desc": "Jojo Phillips Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Over",
+     "points": 12.5,
+     "american": -115,
+     "fair_prob": 0.5063,
+     "fair_american": -103
+    },
+    {
+     "desc": "Jojo Phillips Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Under",
+     "points": 12.5,
+     "american": -109,
+     "fair_prob": 0.4937,
+     "fair_american": 103
+    },
+    {
+     "desc": "Walker Lyons Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Over",
+     "points": 40.5,
+     "american": -112,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "desc": "Walker Lyons Total Receiving Yards",
+     "units": "Receiving Yards",
+     "outcome": "Under",
+     "points": 40.5,
+     "american": -112,
+     "fair_prob": 0.5,
+     "fair_american": 100
+    },
+    {
+     "desc": "Dwight Phillips Total Rushing Yards",
+     "units": "Rushing Yards",
+     "outcome": "Over",
+     "points": 43.5,
+     "american": -141,
+     "fair_prob": 0.5536,
+     "fair_american": -124
+    },
+    {
+     "desc": "Dwight Phillips Total Rushing Yards",
+     "units": "Rushing Yards",
+     "outcome": "Under",
+     "points": 43.5,
+     "american": 112,
+     "fair_prob": 0.4464,
+     "fair_american": 124
     },
     {
      "desc": "Nate Frazier Total Rushing Yards",
@@ -552,62 +917,6 @@
      "fair_american": 100
     }
    ]
-  },
-  {
-   "away": "Oklahoma",
-   "home": "Wisconsin",
-   "start": "2027-01-02T17:00:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": 110,
-     "fair_prob": 0.4624,
-     "fair_american": 116
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": -124,
-     "fair_prob": 0.5376,
-     "fair_american": -116
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": 2.5,
-     "american": -116,
-     "fair_prob": 0.5203,
-     "fair_american": -108
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": -2.5,
-     "american": 102,
-     "fair_prob": 0.4797,
-     "fair_american": 108
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 38.0,
-     "american": -105,
-     "fair_prob": 0.4933,
-     "fair_american": 103
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 38.0,
-     "american": -111,
-     "fair_prob": 0.5067,
-     "fair_american": -103
-    }
-   ],
-   "props": []
   }
  ]
 }
