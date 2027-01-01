@@ -1,12 +1,12 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2027-01-01 23:02 UTC: 6 games, 30 props
+# NCAAF ([None]) Pinnacle no-vig, read 2027-01-01 23:49 UTC: 6 games, 32 props
 
 ## Oklahoma @ Wisconsin  2027-01-02T17:00:00Z
 - moneyline home : 102 (fair 108)
 - moneyline away : -115 (fair -108)
 - spread home 1.0: -104 (fair 103)
 - spread away -1.0: -110 (fair -103)
-- total over 38.0: -107 (fair 101)
-- total under 38.0: -109 (fair -101)
+- total over 38.0: -113 (fair -105)
+- total under 38.0: -103 (fair 105)
 ## Memphis @ Louisiana Tech  2027-01-02T20:30:00Z
 - moneyline home : 346 (fair 365)
 - moneyline away : -453 (fair -365)
