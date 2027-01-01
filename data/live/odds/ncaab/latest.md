@@ -1,4 +1,4 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2027-01-01 07:06 UTC: 8 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2027-01-01 09:46 UTC: 8 games, 0 props
 
 ## Merrimack @ Manhattan  2027-01-01T19:00:00Z
 - moneyline home : 151 (fair 161)
@@ -17,24 +17,24 @@
 ## St. Peter's @ Quinnipiac  2027-01-01T19:00:00Z
 - moneyline home : -168 (fair -152)
 - moneyline away : 143 (fair 152)
-- spread home -3.5: -111 (fair -103)
-- spread away 3.5: -105 (fair 103)
-- total over 131.5: -107 (fair 103)
-- total under 131.5: -113 (fair -103)
+- spread home -3.5: -110 (fair -102)
+- spread away 3.5: -106 (fair 102)
+- total over 131.5: -102 (fair 108)
+- total under 131.5: -119 (fair -108)
 ## Canisius @ Marist  2027-01-01T19:00:00Z
-- moneyline home : -860 (fair -628)
-- moneyline away : 601 (fair 628)
-- spread home -12.5: -114 (fair -105)
-- spread away 12.5: -103 (fair 105)
-- total over 131.0: -115 (fair -104)
+- moneyline home : -834 (fair -613)
+- moneyline away : 587 (fair 613)
+- spread home -12.5: -110 (fair -102)
+- spread away 12.5: -106 (fair 102)
+- total over 131.0: -114 (fair -104)
 - total under 131.0: -106 (fair 104)
 ## Iona @ Siena  2027-01-01T20:00:00Z
-- moneyline home : -377 (fair -319)
-- moneyline away : 303 (fair 319)
+- moneyline home : -376 (fair -318)
+- moneyline away : 303 (fair 318)
 - spread home -8.0: -116 (fair -107)
 - spread away 8.0: -101 (fair 107)
-- total over 162.5: -112 (fair -102)
-- total under 162.5: -108 (fair 102)
+- total over 162.5: -109 (fair 101)
+- total under 162.5: -111 (fair -101)
 ## Drake @ Murray State  2027-01-01T21:00:00Z
 - moneyline home : -1969 (fair -1096)
 - moneyline away : 1052 (fair 1096)
