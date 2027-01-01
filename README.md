@@ -1,3 +1,2 @@
-# forge-hist
-Public DraftKings draft-group salary lists (public data) collected for historical DFS research: which players were offered, at what salary,
-for which games. No strategy, lineups or results live here. `tools/scan.py` + the `scan` workflow; output in `data/`.
+# Sports data files
+Sports data collected from public sources, with the scripts and scheduled jobs that collect it. The files are in `data/`, the scripts in `tools/`.
