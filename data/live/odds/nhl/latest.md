@@ -1,17 +1,10 @@
-# NHL ([None]) Pinnacle no-vig, read 2026-12-31 23:42 UTC: 6 games, 240 props
+# NHL ([None]) Pinnacle no-vig, read 2027-01-01 01:46 UTC: 6 games, 120 props
 
-## Winnipeg Jets @ Calgary Flames  2027-01-01T01:07:00Z
-- moneyline home : 121 (fair 127)
-- moneyline away : -134 (fair -127)
-- spread home 1.5: -213 (fair -194)
-- spread away -1.5: 185 (fair 194)
-- total over 6.5: 105 (fair 111)
-- total under 6.5: -118 (fair -111)
 ## New York Rangers @ Dallas Stars  2027-01-01T02:07:00Z
-- moneyline home : -131 (fair -124)
-- moneyline away : 118 (fair 124)
-- spread home -1.5: 184 (fair 193)
-- spread away 1.5: -212 (fair -193)
+- moneyline home : -129 (fair -122)
+- moneyline away : 117 (fair 122)
+- spread home -1.5: 186 (fair 195)
+- spread away 1.5: -214 (fair -195)
 - total over 6.0: -109 (fair -103)
 - total under 6.0: -103 (fair 103)
 ## Florida Panthers @ Nashville Predators  2027-01-01T19:07:00Z
@@ -22,10 +15,10 @@
 - total over 6.0: -111 (fair -104)
 - total under 6.0: -103 (fair 104)
 ## Boston Bruins @ Chicago Blackhawks  2027-01-01T20:07:00Z
-- moneyline home : 133 (fair 139)
-- moneyline away : -148 (fair -139)
-- spread home 1.5: -195 (fair -178)
-- spread away -1.5: 170 (fair 178)
+- moneyline home : 132 (fair 138)
+- moneyline away : -146 (fair -138)
+- spread home 1.5: -197 (fair -180)
+- spread away -1.5: 171 (fair 180)
 - total over 6.0: -115 (fair -107)
 - total under 6.0: 100 (fair 107)
 ## New Jersey Devils @ Anaheim Ducks  2027-01-01T21:07:00Z
@@ -42,3 +35,10 @@
 - spread away 1.5: -275 (fair -241)
 - total over 6.0: -117 (fair -110)
 - total under 6.0: 104 (fair 110)
+## Minnesota Wild @ Pittsburgh Penguins  2027-01-01T23:07:00Z
+- moneyline home : 172 (fair 179)
+- moneyline away : -193 (fair -179)
+- spread home 1.5: -147 (fair -137)
+- spread away -1.5: 130 (fair 137)
+- total over 6.5: -107 (fair 100)
+- total under 6.5: -107 (fair 100)

@@ -1,12 +1,5 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2026-12-31 23:42 UTC: 8 games, 76 props
+# NCAAF ([None]) Pinnacle no-vig, read 2027-01-01 01:46 UTC: 7 games, 76 props
 
-## Baylor @ Missouri  2027-01-01T00:30:00Z
-- moneyline home : -163 (fair -153)
-- moneyline away : 147 (fair 153)
-- spread home -3.5: -103 (fair 103)
-- spread away 3.5: -109 (fair -103)
-- total over 46.0: -112 (fair -103)
-- total under 46.0: -105 (fair 103)
 ## Iowa @ Notre Dame  2027-01-01T17:00:00Z
 - moneyline home : -384 (fair -326)
 - moneyline away : 311 (fair 326)
@@ -15,12 +8,12 @@
 - total over 43.5: -108 (fair 100)
 - total under 43.5: -108 (fair 100)
 ## BYU @ Georgia  2027-01-01T21:00:00Z
-- moneyline home : -868 (fair -634)
+- moneyline home : -869 (fair -634)
 - moneyline away : 607 (fair 634)
-- spread home -17.5: -108 (fair -101)
-- spread away 17.5: -106 (fair 101)
-- total over 49.5: -115 (fair -106)
-- total under 49.5: -102 (fair 106)
+- spread home -17.5: -107 (fair 100)
+- spread away 17.5: -107 (fair 100)
+- total over 49.5: -114 (fair -105)
+- total under 49.5: -102 (fair 105)
 ## Texas @ Wake Forest  2027-01-02T01:00:00Z
 - moneyline home : 148 (fair 156)
 - moneyline away : -169 (fair -156)
@@ -36,12 +29,12 @@
 - total over 38.5: -105 (fair 103)
 - total under 38.5: -111 (fair -103)
 ## Memphis @ Louisiana Tech  2027-01-02T20:30:00Z
-- moneyline home : 333 (fair 352)
-- moneyline away : -432 (fair -352)
-- spread home 10.5: -106 (fair 102)
-- spread away -10.5: -110 (fair -102)
-- total over 55.0: -113 (fair -104)
-- total under 55.0: -105 (fair 104)
+- moneyline home : 335 (fair 354)
+- moneyline away : -435 (fair -354)
+- spread home 10.5: -105 (fair 103)
+- spread away -10.5: -111 (fair -103)
+- total over 55.0: -106 (fair 103)
+- total under 55.0: -112 (fair -103)
 ## Ohio @ North Dakota State  2027-01-02T21:30:00Z
 - moneyline home : -410 (fair -337)
 - moneyline away : 319 (fair 337)
@@ -50,9 +43,9 @@
 - total over 44.0: -105 (fair 104)
 - total under 44.0: -113 (fair -104)
 ## Iowa State @ LSU  2027-01-03T00:30:00Z
-- moneyline home : -261 (fair -228)
-- moneyline away : 216 (fair 228)
-- spread home -7.0: -103 (fair 105)
-- spread away 7.0: -113 (fair -105)
+- moneyline home : -264 (fair -231)
+- moneyline away : 218 (fair 231)
+- spread home -7.0: -105 (fair 103)
+- spread away 7.0: -111 (fair -103)
 - total over 52.5: -112 (fair -103)
 - total under 52.5: -106 (fair 103)
