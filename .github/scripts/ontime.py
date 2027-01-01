@@ -36,6 +36,9 @@ def hold(aims, at, t):
     if not any(a['at'] == at and a.get('sport') == 'nba' and a.get('check') == 'T-90m' for a in aims) or (HOLD[0] and (t - HOLD[0]).total_seconds() < 5 * 3600): return
     try: start_check(fd_hold='1'); HOLD[0] = t; print(t.strftime('%H:%M:%SZ'), 'machine kept for the FanDuel updates')
     except Exception as e: print('hold failed:', str(e)[:100])
+def sports(P, aims, at, t):
+    # (2027-01-01) NBA and NFL checks each have their own line (lockcheck.yml input sport), so neither waits for the other; from the plan's split_from on (forge-os tools/pulse.py SPLIT_FROM, None = one check for both)
+    s = P.get('split_from'); return sorted({a['sport'] for a in aims if a['at'] == at}) if s and t >= ts(s) else ['']
 def inbox_watch():
     # (2026-11-25, one source of truth) a new entries upload from Drew (forge-os inbox/dkentries) starts the public news/fill job within ~1 min
     if time.time() - LAST['inbox'] < 60: return
@@ -86,7 +89,7 @@ except Exception as e: st = dict(started=now().strftime('%Y-%m-%dT%H:%MZ'), key=
 print(st)
 while now() < end:
     try: P_ = plan_full(); aims = P_['aims']; LOCKS = P_.get('locks', [])
-    except Exception as e: print('plan read failed:', e); aims = []; LOCKS = []
+    except Exception as e: print('plan read failed:', e); P_ = {}; aims = []; LOCKS = []
     try: watch(LOCKS)
     except Exception as e: print('watch failed:', str(e)[:120])
     try: inbox_watch()
@@ -96,7 +99,10 @@ while now() < end:
     for at in due:
         lag = (t - ts(at)).total_seconds() / 60
         if 0 <= lag <= 10:   # its time has come (allow up to 10 min, e.g. right after a restart)
-            try: start_check(); print(t.strftime('%H:%M:%SZ'), 'started lock check for', at)
+            try:
+                for s in sports(P_, aims, at, t):
+                    if (at, s) not in fired: start_check(**(dict(sport=s) if s else {})); fired.add((at, s))
+                print(t.strftime('%H:%M:%SZ'), 'started lock check for', at)
             except Exception as e: print('dispatch failed:', at, e); continue
             fired.add(at); hold(aims, at, t)
         elif lag > 10: fired.add(at)

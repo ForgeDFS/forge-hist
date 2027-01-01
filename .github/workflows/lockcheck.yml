@@ -7,6 +7,7 @@ on:
       test_hours: { description: "test: run the NFL check for slates locking within this many hours", default: "" }
       fd_now: { description: "1 = only the FanDuel update, now", default: "" }
       fd_hold: { description: "1 = only the FanDuel updates, waiting for every tipoff of the next 340 min (takes a runner early, so a full queue cannot delay them)", default: "" }
+      sport: { description: "nba or nfl = only that sport's checks, in a line of its own; empty = both in one line (before 2027-01-02)", default: "" }
 permissions: { contents: read }
 jobs:
   # (2026-12-29) the last FanDuel NBA update before a tipoff (forge-os tools/fd_last.sh): a job of its own, no queue, so a slow or stuck check never holds it back
@@ -29,7 +30,7 @@ jobs:
           echo done
   lockcheck:
     if: ${{ github.event.inputs.fd_now != '1' && github.event.inputs.fd_hold != '1' }}
-    concurrency: { group: lockcheck, cancel-in-progress: false }
+    concurrency: { group: "lockcheck${{ github.event.inputs.sport }}", cancel-in-progress: false }   # (2027-01-01) one line per sport: on 12/31 an NFL check waited behind an NBA check
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -38,6 +39,7 @@ jobs:
           GH_TOKEN: ${{ secrets.FORGE_OS_TOKEN }}
           ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
           TEST_H: ${{ github.event.inputs.test_hours }}
+          CHECK_SPORT: ${{ github.event.inputs.sport }}
         run: |
           if [ -z "$GH_TOKEN" ]; then echo "secret FORGE_OS_TOKEN not set"; exit 0; fi
           case "$TEST_H" in ''|*[!0-9]*) ;; *) export ONTIME_TEST=1 SLATES_ONLY_H="$TEST_H";; esac
