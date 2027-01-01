@@ -1,4 +1,4 @@
-# NCAAF ([None]) Pinnacle no-vig, read 2027-01-01 09:46 UTC: 7 games, 76 props
+# NCAAF ([None]) Pinnacle no-vig, read 2027-01-01 12:29 UTC: 7 games, 76 props
 
 ## Iowa @ Notre Dame  2027-01-01T17:00:00Z
 - moneyline home : -383 (fair -325)
@@ -8,8 +8,8 @@
 - total over 44.0: -102 (fair 105)
 - total under 44.0: -114 (fair -105)
 ## BYU @ Georgia  2027-01-01T21:00:00Z
-- moneyline home : -882 (fair -641)
-- moneyline away : 614 (fair 641)
+- moneyline home : -883 (fair -642)
+- moneyline away : 615 (fair 642)
 - spread home -17.5: -108 (fair -101)
 - spread away 17.5: -106 (fair 101)
 - total over 49.5: -106 (fair 102)
