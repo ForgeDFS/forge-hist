@@ -1,33 +1,33 @@
-# NCAAB ([None]) Pinnacle no-vig, read 2027-01-01 06:05 UTC: 8 games, 0 props
+# NCAAB ([None]) Pinnacle no-vig, read 2027-01-01 07:06 UTC: 8 games, 0 props
 
 ## Merrimack @ Manhattan  2027-01-01T19:00:00Z
-- moneyline home : 153 (fair 163)
-- moneyline away : -181 (fair -163)
-- spread home 4.0: -107 (fair 101)
-- spread away -4.0: -109 (fair -101)
-- total over 134.5: -110 (fair 100)
-- total under 134.5: -110 (fair 100)
-## Canisius @ Marist  2027-01-01T19:00:00Z
-- moneyline home : -778 (fair -581)
-- moneyline away : 556 (fair 581)
-- spread home -11.5: -117 (fair -108)
-- spread away 11.5: 100 (fair 108)
-- total over 131.0: -112 (fair -102)
-- total under 131.0: -108 (fair 102)
+- moneyline home : 151 (fair 161)
+- moneyline away : -178 (fair -161)
+- spread home 4.0: -109 (fair -101)
+- spread away -4.0: -107 (fair 101)
+- total over 134.5: -103 (fair 106)
+- total under 134.5: -117 (fair -106)
+## Niagara @ Sacred Heart  2027-01-01T19:00:00Z
+- moneyline home : -200 (fair -179)
+- moneyline away : 169 (fair 179)
+- spread home -4.5: -115 (fair -106)
+- spread away 4.5: -101 (fair 106)
+- total over 152.5: -110 (fair 100)
+- total under 152.5: -110 (fair 100)
 ## St. Peter's @ Quinnipiac  2027-01-01T19:00:00Z
 - moneyline home : -168 (fair -152)
 - moneyline away : 143 (fair 152)
 - spread home -3.5: -111 (fair -103)
 - spread away 3.5: -105 (fair 103)
-- total over 132.5: -107 (fair 103)
-- total under 132.5: -113 (fair -103)
-## Niagara @ Sacred Heart  2027-01-01T19:00:00Z
-- moneyline home : -200 (fair -179)
-- moneyline away : 169 (fair 179)
-- spread home -4.5: -117 (fair -108)
-- spread away 4.5: 100 (fair 108)
-- total over 154.5: -105 (fair 104)
-- total under 154.5: -115 (fair -104)
+- total over 131.5: -107 (fair 103)
+- total under 131.5: -113 (fair -103)
+## Canisius @ Marist  2027-01-01T19:00:00Z
+- moneyline home : -860 (fair -628)
+- moneyline away : 601 (fair 628)
+- spread home -12.5: -114 (fair -105)
+- spread away 12.5: -103 (fair 105)
+- total over 131.0: -115 (fair -104)
+- total under 131.0: -106 (fair 104)
 ## Iona @ Siena  2027-01-01T20:00:00Z
 - moneyline home : -377 (fair -319)
 - moneyline away : 303 (fair 319)

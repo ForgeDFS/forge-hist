@@ -1,5 +1,5 @@
 {
- "read_utc": "2027-01-01 06:05",
+ "read_utc": "2027-01-01 07:06",
  "league": [
   null
  ],
@@ -61,62 +61,6 @@
    "props": []
   },
   {
-   "away": "Fairfield",
-   "home": "Rider",
-   "start": "2027-01-02T00:00:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": 380,
-     "fair_prob": 0.2006,
-     "fair_american": 399
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": -489,
-     "fair_prob": 0.7994,
-     "fair_american": -399
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": 9.5,
-     "american": -114,
-     "fair_prob": 0.5122,
-     "fair_american": -105
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": -9.5,
-     "american": -103,
-     "fair_prob": 0.4878,
-     "fair_american": 105
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 139.5,
-     "american": -111,
-     "fair_prob": 0.5022,
-     "fair_american": -101
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 139.5,
-     "american": -109,
-     "fair_prob": 0.4978,
-     "fair_american": 101
-    }
-   ],
-   "props": []
-  },
-  {
    "away": "Merrimack",
    "home": "Manhattan",
    "start": "2027-01-01T19:00:00Z",
@@ -125,38 +69,94 @@
      "type": "moneyline",
      "side": "home",
      "points": null,
-     "american": 153,
-     "fair_prob": 0.3803,
-     "fair_american": 163
+     "american": 151,
+     "fair_prob": 0.3836,
+     "fair_american": 161
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
-     "american": -181,
-     "fair_prob": 0.6197,
-     "fair_american": -163
+     "american": -178,
+     "fair_prob": 0.6164,
+     "fair_american": -161
     },
     {
      "type": "spread",
      "side": "home",
      "points": 4.0,
-     "american": -107,
-     "fair_prob": 0.4978,
-     "fair_american": 101
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": -4.0,
      "american": -109,
      "fair_prob": 0.5022,
      "fair_american": -101
     },
     {
+     "type": "spread",
+     "side": "away",
+     "points": -4.0,
+     "american": -107,
+     "fair_prob": 0.4978,
+     "fair_american": 101
+    },
+    {
      "type": "total",
      "side": "over",
      "points": 134.5,
+     "american": -103,
+     "fair_prob": 0.4848,
+     "fair_american": 106
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 134.5,
+     "american": -117,
+     "fair_prob": 0.5152,
+     "fair_american": -106
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "Niagara",
+   "home": "Sacred Heart",
+   "start": "2027-01-01T19:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -200,
+     "fair_prob": 0.642,
+     "fair_american": -179
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 169,
+     "fair_prob": 0.358,
+     "fair_american": 179
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -4.5,
+     "american": -115,
+     "fair_prob": 0.5156,
+     "fair_american": -106
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 4.5,
+     "american": -101,
+     "fair_prob": 0.4844,
+     "fair_american": 106
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 152.5,
      "american": -110,
      "fair_prob": 0.5,
      "fair_american": 100
@@ -164,10 +164,66 @@
     {
      "type": "total",
      "side": "under",
-     "points": 134.5,
+     "points": 152.5,
      "american": -110,
      "fair_prob": 0.5,
      "fair_american": 100
+    }
+   ],
+   "props": []
+  },
+  {
+   "away": "St. Peter's",
+   "home": "Quinnipiac",
+   "start": "2027-01-01T19:00:00Z",
+   "lines": [
+    {
+     "type": "moneyline",
+     "side": "home",
+     "points": null,
+     "american": -168,
+     "fair_prob": 0.6037,
+     "fair_american": -152
+    },
+    {
+     "type": "moneyline",
+     "side": "away",
+     "points": null,
+     "american": 143,
+     "fair_prob": 0.3963,
+     "fair_american": 152
+    },
+    {
+     "type": "spread",
+     "side": "home",
+     "points": -3.5,
+     "american": -111,
+     "fair_prob": 0.5067,
+     "fair_american": -103
+    },
+    {
+     "type": "spread",
+     "side": "away",
+     "points": 3.5,
+     "american": -105,
+     "fair_prob": 0.4933,
+     "fair_american": 103
+    },
+    {
+     "type": "total",
+     "side": "over",
+     "points": 131.5,
+     "american": -107,
+     "fair_prob": 0.4935,
+     "fair_american": 103
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 131.5,
+     "american": -113,
+     "fair_prob": 0.5065,
+     "fair_american": -103
     }
    ],
    "props": []
@@ -229,57 +285,57 @@
    "props": []
   },
   {
-   "away": "Canisius",
-   "home": "Marist",
-   "start": "2027-01-01T19:00:00Z",
+   "away": "Fairfield",
+   "home": "Rider",
+   "start": "2027-01-02T00:00:00Z",
    "lines": [
     {
      "type": "moneyline",
      "side": "home",
      "points": null,
-     "american": -778,
-     "fair_prob": 0.8532,
-     "fair_american": -581
+     "american": 380,
+     "fair_prob": 0.2006,
+     "fair_american": 399
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
-     "american": 556,
-     "fair_prob": 0.1468,
-     "fair_american": 581
+     "american": -489,
+     "fair_prob": 0.7994,
+     "fair_american": -399
     },
     {
      "type": "spread",
      "side": "home",
-     "points": -11.5,
-     "american": -117,
-     "fair_prob": 0.5188,
-     "fair_american": -108
+     "points": 9.5,
+     "american": -114,
+     "fair_prob": 0.5122,
+     "fair_american": -105
     },
     {
      "type": "spread",
      "side": "away",
-     "points": 11.5,
-     "american": 100,
-     "fair_prob": 0.4812,
-     "fair_american": 108
+     "points": -9.5,
+     "american": -103,
+     "fair_prob": 0.4878,
+     "fair_american": 105
     },
     {
      "type": "total",
      "side": "over",
-     "points": 131.0,
-     "american": -112,
-     "fair_prob": 0.5043,
-     "fair_american": -102
+     "points": 139.5,
+     "american": -111,
+     "fair_prob": 0.5022,
+     "fair_american": -101
     },
     {
      "type": "total",
      "side": "under",
-     "points": 131.0,
-     "american": -108,
-     "fair_prob": 0.4957,
-     "fair_american": 102
+     "points": 139.5,
+     "american": -109,
+     "fair_prob": 0.4978,
+     "fair_american": 101
     }
    ],
    "props": []
@@ -341,113 +397,57 @@
    "props": []
   },
   {
-   "away": "St. Peter's",
-   "home": "Quinnipiac",
+   "away": "Canisius",
+   "home": "Marist",
    "start": "2027-01-01T19:00:00Z",
    "lines": [
     {
      "type": "moneyline",
      "side": "home",
      "points": null,
-     "american": -168,
-     "fair_prob": 0.6037,
-     "fair_american": -152
+     "american": -860,
+     "fair_prob": 0.8626,
+     "fair_american": -628
     },
     {
      "type": "moneyline",
      "side": "away",
      "points": null,
-     "american": 143,
-     "fair_prob": 0.3963,
-     "fair_american": 152
+     "american": 601,
+     "fair_prob": 0.1374,
+     "fair_american": 628
     },
     {
      "type": "spread",
      "side": "home",
-     "points": -3.5,
-     "american": -111,
-     "fair_prob": 0.5067,
-     "fair_american": -103
+     "points": -12.5,
+     "american": -114,
+     "fair_prob": 0.5122,
+     "fair_american": -105
     },
     {
      "type": "spread",
      "side": "away",
-     "points": 3.5,
-     "american": -105,
-     "fair_prob": 0.4933,
-     "fair_american": 103
+     "points": 12.5,
+     "american": -103,
+     "fair_prob": 0.4878,
+     "fair_american": 105
     },
     {
      "type": "total",
      "side": "over",
-     "points": 132.5,
-     "american": -107,
-     "fair_prob": 0.4935,
-     "fair_american": 103
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 132.5,
-     "american": -113,
-     "fair_prob": 0.5065,
-     "fair_american": -103
-    }
-   ],
-   "props": []
-  },
-  {
-   "away": "Niagara",
-   "home": "Sacred Heart",
-   "start": "2027-01-01T19:00:00Z",
-   "lines": [
-    {
-     "type": "moneyline",
-     "side": "home",
-     "points": null,
-     "american": -200,
-     "fair_prob": 0.642,
-     "fair_american": -179
-    },
-    {
-     "type": "moneyline",
-     "side": "away",
-     "points": null,
-     "american": 169,
-     "fair_prob": 0.358,
-     "fair_american": 179
-    },
-    {
-     "type": "spread",
-     "side": "home",
-     "points": -4.5,
-     "american": -117,
-     "fair_prob": 0.5188,
-     "fair_american": -108
-    },
-    {
-     "type": "spread",
-     "side": "away",
-     "points": 4.5,
-     "american": 100,
-     "fair_prob": 0.4812,
-     "fair_american": 108
-    },
-    {
-     "type": "total",
-     "side": "over",
-     "points": 154.5,
-     "american": -105,
-     "fair_prob": 0.4892,
-     "fair_american": 104
-    },
-    {
-     "type": "total",
-     "side": "under",
-     "points": 154.5,
+     "points": 131.0,
      "american": -115,
-     "fair_prob": 0.5108,
+     "fair_prob": 0.5097,
      "fair_american": -104
+    },
+    {
+     "type": "total",
+     "side": "under",
+     "points": 131.0,
+     "american": -106,
+     "fair_prob": 0.4903,
+     "fair_american": 104
     }
    ],
    "props": []
